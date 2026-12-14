@@ -1,0 +1,249 @@
+All_Genome/
+├── Homo_sapiens/
+│   ├── GRCh38.p14/
+│   │   ├── FusionDataBase/
+│   │   │   ├── Annotation/
+│   │   │   │   ├── Human.GRCh38p14_Ensembl.R116.Genes.annotation3
+│   │   │   │   └── Human.GRCh38p14_Ensembl.R116.annotation3
+│   │   │   ├── Build/
+│   │   │   │   ├── Homo_sapiens.GRCh38.116.gtf
+│   │   │   │   ├── Homo_sapiens.GRCh38.116.primary_assembly.gtf
+│   │   │   │   ├── build_GRCh38_R116.log
+│   │   │   │   ├── build_GRCh38_R116.oscript
+│   │   │   │   ├── fasta_contigs.txt
+│   │   │   │   ├── gtf_contigs.txt
+│   │   │   │   └── gtf_not_in_fasta.txt
+│   │   │   ├── Fusion/
+│   │   │   ├── GenomeBrowser/
+│   │   │   │   └── GeneModels/
+│   │   │   ├── GenomeIndex/
+│   │   │   └── ReferenceLibrary/
+│   │   │       ├── Human.GRCh38p14.dreflib1
+│   │   │       ├── Human.GRCh38p14.dreflib1.mmf2
+│   │   │       ├── Human.GRCh38p14.gindex1
+│   │   │       ├── Human.GRCh38p14_Ensembl.R116_Fusion.dreflib2
+│   │   │       ├── Human.GRCh38p14_Ensembl.R116_Fusion.dreflib2.mmf2
+│   │   │       ├── Human.GRCh38p14_Ensembl.R116_Fusion.tindex1
+│   │   │       └── Human.GRCh38p14_GeneModels/
+│   │   │           ├── Ensembl.R116.gmodel2
+│   │   │           ├── Human.GRCh38p14_Ensembl.R116.dreflib2
+│   │   │           ├── Human.GRCh38p14_Ensembl.R116.dreflib2.mmf2
+│   │   │           └── Human.GRCh38p14_Ensembl.R116.tindex1
+│   │   ├── Homo_sapiens.GRCh38.116.gtf
+│   │   ├── Homo_sapiens.GRCh38.116.gtf.gz
+│   │   ├── Homo_sapiens.GRCh38.dna.primary_assembly.fa
+│   │   ├── fromGTFget/
+│   │   │   ├── getcode.ipynb
+│   │   │   └── gtf_full_features.csv
+│   │   ├── hisat2index/
+│   │   │   ├── GRCh38.1.ht2
+│   │   │   ├── GRCh38.2.ht2
+│   │   │   ├── GRCh38.3.ht2
+│   │   │   ├── GRCh38.4.ht2
+│   │   │   ├── GRCh38.5.ht2
+│   │   │   ├── GRCh38.6.ht2
+│   │   │   ├── GRCh38.7.ht2
+│   │   │   ├── GRCh38.8.ht2
+│   │   │   ├── genome.exon
+│   │   │   ├── genome.ss
+│   │   │   └── hisat2_build.log
+│   │   └── oshelltofusionmap/
+│   │       └── build_FusionMap_GRCh38_R116.sh
+│   └── GRCh38_gencode/
+│       ├── fasta/
+│       │   ├── genome.fa
+│       │   └── genome.fa.fai
+│       ├── genes/
+│       │   └── genes.gtf
+│       ├── reference.json
+│       └── star/
+│           ├── Genome
+│           ├── Log.out
+│           ├── SA
+│           ├── SAindex
+│           ├── chrLength.txt
+│           ├── chrName.txt
+│           ├── chrNameLength.txt
+│           ├── chrStart.txt
+│           ├── exonGeTrInfo.tab
+│           ├── exonInfo.tab
+│           ├── geneInfo.tab
+│           ├── genomeParameters.txt
+│           ├── sjdbInfo.txt
+│           ├── sjdbList.fromGTF.out.tab
+│           ├── sjdbList.out.tab
+│           └── transcriptInfo.tab
+├── Macaca_mulatta/
+│   └── Macaca_mulatta.Mmul_10.dna.toplevel/
+│       ├── Cellranger/
+│       │   ├── EnsembleID_geneName.txt
+│       │   ├── Macaca_mulatta.Mmul_10.105.modified.filtered.gtf
+│       │   ├── Macaca_mulatta.Mmul_10.105.modified.gtf
+│       │   ├── Macaca_mulatta.Mmul_10.dna.toplevel.modified.fa
+│       │   ├── Macaca_mulatta.Mt.gene.txt
+│       │   └── refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/
+│       │       ├── extras/
+│       │       │   └── telemetry/
+│       │       │       └── mkref_success_2025-09-23T15_26_46Z1179398607.json
+│       │       ├── fasta/
+│       │       │   ├── genome.fa
+│       │       │   └── genome.fa.fai
+│       │       ├── genes/
+│       │       │   └── genes.gtf.gz
+│       │       ├── reference.json
+│       │       └── star/
+│       │           ├── Genome
+│       │           ├── SA
+│       │           ├── SAindex
+│       │           ├── chrLength.txt
+│       │           ├── chrName.txt
+│       │           ├── chrNameLength.txt
+│       │           ├── chrStart.txt
+│       │           ├── exonGeTrInfo.tab
+│       │           ├── exonInfo.tab
+│       │           ├── geneInfo.tab
+│       │           ├── genomeParameters.txt
+│       │           ├── sjdbInfo.txt
+│       │           ├── sjdbList.fromGTF.out.tab
+│       │           ├── sjdbList.out.tab
+│       │           └── transcriptInfo.tab
+│       ├── Huada/
+│       │   ├── EnsembleID_geneName.txt
+│       │   ├── Macaca_mulatta.Mmul_10.105.modified.filtered.gtf
+│       │   ├── Macaca_mulatta.Mmul_10.105.modified.gtf
+│       │   ├── Macaca_mulatta.Mmul_10.dna.toplevel.modified.fa
+│       │   ├── Macaca_mulatta.Mt.gene.txt
+│       │   └── refdata-Macaca_mulatta_Mmul_10_dna_toplevel/
+│       │       ├── Genome
+│       │       ├── SA
+│       │       ├── SAindex
+│       │       ├── chrLength.txt
+│       │       ├── chrName.txt
+│       │       ├── chrNameLength.txt
+│       │       ├── chrStart.txt
+│       │       ├── exonGeTrInfo.tab
+│       │       ├── exonInfo.tab
+│       │       ├── geneInfo.tab
+│       │       ├── genomeParameters.txt
+│       │       ├── mtgene.list
+│       │       ├── ref.json
+│       │       ├── sjdbInfo.txt
+│       │       ├── sjdbList.fromGTF.out.tab
+│       │       ├── sjdbList.out.tab
+│       │       └── transcriptInfo.tab
+│       ├── Macaca_mulatta.Mmul_10.105.gtf
+│       ├── Macaca_mulatta.Mmul_10.105_with_chr.gtf
+│       ├── Macaca_mulatta.Mmul_10.dna.toplevel.fa
+│       └── fromGTFget/
+│           └── gtf_full_features.csv
+├── Mus_musculus/
+│   └── GRCm39.115/
+│       ├── FusionDataBase/
+│       │   ├── Fusion/
+│       │   │   ├── FusionGeneBlackList20140722.txt
+│       │   │   ├── FusionGeneFamilyList20131217.txt
+│       │   │   └── FusionGeneParalogueList20131217.txt
+│       │   ├── GenomeBrowser/
+│       │   │   └── GeneModels/
+│       │   ├── GenomeIndex/
+│       │   ├── Mus_musculus.GRCm39.105.gtf
+│       │   ├── Mus_musculus.GRCm39.dna_sm.primary_assembly.fa
+│       │   ├── ReferenceLibrary/
+│       │   │   ├── Mouse.dreflib1
+│       │   │   ├── Mouse.dreflib1.mmf2
+│       │   │   ├── Mouse.gindex1
+│       │   │   ├── Mouse_GeneModels/
+│       │   │   │   ├── MouseGeneModel.gmodel2
+│       │   │   │   ├── Mouse_MouseGeneModel.dreflib2
+│       │   │   │   ├── Mouse_MouseGeneModel.dreflib2.mmf2
+│       │   │   │   └── Mouse_MouseGeneModel.tindex1
+│       │   │   ├── Mouse_MouseGeneModel_Fusion.dreflib2
+│       │   │   ├── Mouse_MouseGeneModel_Fusion.dreflib2.mmf2
+│       │   │   └── Mouse_MouseGeneModel_Fusion.tindex1
+│       │   ├── run.geneModel.sh
+│       │   └── run.reference.library.sh
+│       ├── Mus_musculus.GRCm39.115.gtf
+│       ├── Mus_musculus.GRCm39.115.gtf.gz
+│       ├── Mus_musculus.GRCm39.dna.toplevel.fa
+│       ├── Mus_musculus.GRCm39.dna.toplevel.fa.fai
+│       ├── fromGTFget/
+│       │   ├── getcode.ipynb
+│       │   └── gtf_full_features.csv
+│       └── hisat2index/
+│           ├── GRCm39.1.ht2
+│           ├── GRCm39.2.ht2
+│           ├── GRCm39.3.ht2
+│           ├── GRCm39.4.ht2
+│           ├── GRCm39.5.ht2
+│           ├── GRCm39.6.ht2
+│           ├── GRCm39.7.ht2
+│           ├── GRCm39.8.ht2
+│           ├── genome.exon
+│           ├── genome.ss
+│           └── hisat2_build.log
+├── Mycoplasma_hyorhinis/
+│   ├── GCF_000383515.1_ASM38351v1_genomic.fa
+│   ├── GCF_000383515.1_ASM38351v1_genomic.gff
+│   ├── bowtie2Index/
+│   │   ├── GCF_000383515.1_ASM38351v1_genomic.fa
+│   │   ├── Myco.1.bt2
+│   │   ├── Myco.2.bt2
+│   │   ├── Myco.3.bt2
+│   │   ├── Myco.4.bt2
+│   │   ├── Myco.rev.1.bt2
+│   │   ├── Myco.rev.2.bt2
+│   │   ├── build.sh
+│   │   └── log.txt
+│   ├── bowtieIndex/
+│   │   ├── Build.index.sh
+│   │   ├── GCF_000383515.1_ASM38351v1_genomic.fa
+│   │   ├── MycopHyor.1.ebwt
+│   │   ├── MycopHyor.2.ebwt
+│   │   ├── MycopHyor.3.ebwt
+│   │   ├── MycopHyor.4.ebwt
+│   │   ├── MycopHyor.rev.1.ebwt
+│   │   └── MycopHyor.rev.2.ebwt
+│   └── hisat2Index/
+│       ├── GCF_000383515.1_ASM38351v1_genomic.fa
+│       ├── MycopHyor.1.ht2
+│       ├── MycopHyor.2.ht2
+│       ├── MycopHyor.3.ht2
+│       ├── MycopHyor.4.ht2
+│       ├── MycopHyor.5.ht2
+│       ├── MycopHyor.6.ht2
+│       ├── MycopHyor.7.ht2
+│       └── MycopHyor.8.ht2
+├── Zokor/
+│   ├── zokor.genome.v2.1.fasta
+│   └── zokor.genome.v2.1.gff.to.gtf.addGeneName.gtf
+└── rRNA/
+    └── SortMeRNA/
+        ├── bowtie/
+        │   ├── Build.index.sh
+        │   ├── rRNA.1.ebwt
+        │   ├── rRNA.2.ebwt
+        │   ├── rRNA.3.ebwt
+        │   ├── rRNA.4.ebwt
+        │   ├── rRNA.fasta
+        │   ├── rRNA.rev.1.ebwt
+        │   └── rRNA.rev.2.ebwt
+        ├── hisat2index/
+        │   ├── build_index.sh
+        │   ├── rRNA.fasta
+        │   ├── rRNAGenome.1.ht2
+        │   ├── rRNAGenome.2.ht2
+        │   ├── rRNAGenome.3.ht2
+        │   ├── rRNAGenome.4.ht2
+        │   ├── rRNAGenome.5.ht2
+        │   ├── rRNAGenome.6.ht2
+        │   ├── rRNAGenome.7.ht2
+        │   └── rRNAGenome.8.ht2
+        ├── rRNA.fasta
+        ├── rfam-5.8s-database-id98.fasta
+        ├── rfam-5s-database-id98.fasta
+        ├── silva-arc-16s-id95.fasta
+        ├── silva-arc-23s-id98.fasta
+        ├── silva-bac-16s-id90.fasta
+        ├── silva-bac-23s-id98.fasta
+        ├── silva-euk-18s-id95.fasta
+        └── silva-euk-28s-id98.fasta

@@ -1,0 +1,199 @@
+﻿path,bytes,category,meaning
+Homo_sapiens/GRCh38.p14/FusionDataBase/Annotation/Human.GRCh38p14_Ensembl.R116.Genes.annotation3,17096573,OmicSoft注释库,编译后的注释数据库；Genes命名为基因级注释，其余文件对应构建日志中的转录本级注释。
+Homo_sapiens/GRCh38.p14/FusionDataBase/Annotation/Human.GRCh38p14_Ensembl.R116.annotation3,157538168,OmicSoft注释库,编译后的注释数据库；Genes命名为基因级注释，其余文件对应构建日志中的转录本级注释。
+Homo_sapiens/GRCh38.p14/FusionDataBase/Build/Homo_sapiens.GRCh38.116.gtf,4659761880,原始GTF,对应组装与Ensembl发布版本的注释；gz为压缩副本，Build中的同名GTF为构建工作副本。
+Homo_sapiens/GRCh38.p14/FusionDataBase/Build/Homo_sapiens.GRCh38.116.primary_assembly.gtf,4659761880,FASTA兼容GTF,按FASTA中存在的contig筛选出的Ensembl 116注释，供人类FusionMap基因模型使用。
+Homo_sapiens/GRCh38.p14/FusionDataBase/Build/build_GRCh38_R116.log,4836,构建日志,记录工具命令、参数和构建进度；用于追溯现有参考来源。
+Homo_sapiens/GRCh38.p14/FusionDataBase/Build/build_GRCh38_R116.oscript,658,OmicSoft构建脚本,调用BuildReferenceLibrary和BuildGeneModel，记录参考名称、基因模型及构建参数。
+Homo_sapiens/GRCh38.p14/FusionDataBase/Build/fasta_contigs.txt,1923,参考兼容性记录,从FASTA标题提取并排序去重的contig名称。
+Homo_sapiens/GRCh38.p14/FusionDataBase/Build/gtf_contigs.txt,559,参考兼容性记录,从GTF第一列提取并排序去重的contig名称。
+Homo_sapiens/GRCh38.p14/FusionDataBase/Build/gtf_not_in_fasta.txt,0,参考兼容性记录,GTF中存在而FASTA中没有的contig差集；本次盘点该文件为0字节。
+Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14.dreflib1,1162414982,OmicSoft基因组库,OmicSoft/FusionMap的基因组参考序列库；mmf2为其伴随缓存文件。
+Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14.dreflib1.mmf2,1162408704,OmicSoft基因组库,OmicSoft/FusionMap的基因组参考序列库；mmf2为其伴随缓存文件。
+Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14.gindex1,5005224801,OmicSoft基因组索引,与dreflib1配套的基因组搜索索引，由BuildReferenceLibrary生成。
+Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_Ensembl.R116_Fusion.dreflib2,574378666,OmicSoft基因模型库,与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。
+Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_Ensembl.R116_Fusion.dreflib2.mmf2,549808632,OmicSoft基因模型库,与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。
+Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_Ensembl.R116_Fusion.tindex1,2991214049,OmicSoft转录本索引,与基因模型参考库配套的转录本搜索索引。
+Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_GeneModels/Ensembl.R116.gmodel2,126620678,OmicSoft基因模型,编译后的基因/转录本模型，供该OmicSoft/FusionMap参考使用。
+Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_GeneModels/Human.GRCh38p14_Ensembl.R116.dreflib2,578793593,OmicSoft基因模型库,与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。
+Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_GeneModels/Human.GRCh38p14_Ensembl.R116.dreflib2.mmf2,549808632,OmicSoft基因模型库,与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。
+Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_GeneModels/Human.GRCh38p14_Ensembl.R116.tindex1,2991214049,OmicSoft转录本索引,与基因模型参考库配套的转录本搜索索引。
+Homo_sapiens/GRCh38.p14/Homo_sapiens.GRCh38.116.gtf,4659761880,原始GTF,对应组装与Ensembl发布版本的注释；gz为压缩副本，Build中的同名GTF为构建工作副本。
+Homo_sapiens/GRCh38.p14/Homo_sapiens.GRCh38.116.gtf.gz,141121632,原始GTF,对应组装与Ensembl发布版本的注释；gz为压缩副本，Build中的同名GTF为构建工作副本。
+Homo_sapiens/GRCh38.p14/Homo_sapiens.GRCh38.dna.primary_assembly.fa,3151425851,参考FASTA,对应物种和组装版本的原始参考序列；primary_assembly或toplevel由文件名标明。
+Homo_sapiens/GRCh38.p14/fromGTFget/getcode.ipynb,5670,注释提取代码,记录读取GTF、选取gene记录并导出注释表的Notebook。
+Homo_sapiens/GRCh38.p14/fromGTFget/gtf_full_features.csv,2226697,注释派生表,fromGTFget导出的gene级CSV；脚本选择seqid、gene_id、feature_type、gene_name，便于映射和统计。
+Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.1.ht2,1829592433,HISAT2索引,HISAT2参考索引的分片1；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.2.ht2,741384568,HISAT2索引,HISAT2参考索引的分片2；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.3.ht2,11384,HISAT2索引,HISAT2参考索引的分片3；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.4.ht2,737156939,HISAT2索引,HISAT2参考索引的分片4；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.5.ht2,1861073111,HISAT2索引,HISAT2参考索引的分片5；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.6.ht2,751356652,HISAT2索引,HISAT2参考索引的分片6；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.7.ht2,22152432,HISAT2索引,HISAT2参考索引的分片7；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.8.ht2,4141329,HISAT2索引,HISAT2参考索引的分片8；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Homo_sapiens/GRCh38.p14/hisat2index/genome.exon,9362529,HISAT2注释输入,由GTF提取的外显子信息，作为注释感知索引构建的输入。
+Homo_sapiens/GRCh38.p14/hisat2index/genome.ss,15967962,HISAT2注释输入,由GTF提取的剪接位点信息，作为--ss构建输入。
+Homo_sapiens/GRCh38.p14/hisat2index/hisat2_build.log,16261,构建日志,记录工具命令、参数和构建进度；用于追溯现有参考来源。
+Homo_sapiens/GRCh38.p14/oshelltofusionmap/build_FusionMap_GRCh38_R116.sh,5830,构建脚本,人类FusionMap参考总流程：解压GTF、检查contig、筛选兼容注释、生成OmicScript并调用OShell。
+Homo_sapiens/GRCh38_gencode/fasta/genome.fa,3151417447,封装参考FASTA,已纳入该工具参考包的最终FASTA；与此包的GTF和STAR索引配套。
+Homo_sapiens/GRCh38_gencode/fasta/genome.fa.fai,6482,FASTA索引,FASTA随机访问索引，记录每条序列长度、文件偏移及行宽；与对应FASTA一起保存。
+Homo_sapiens/GRCh38_gencode/genes/genes.gtf,876077365,封装参考GTF,该参考包实际使用的注释；恒河猴来自修改并筛选的Ensembl 105，人类GENCODE分支来自v44。
+Homo_sapiens/GRCh38_gencode/reference.json,447,参考包元数据,参考包生成器、输入FASTA/GTF、参考版本、线程/内存设置及历史哈希。字段名以原文件为准。
+Homo_sapiens/GRCh38_gencode/star/Genome,3195483425,STAR索引与元数据,STAR编码后的参考序列主体；由原始FASTA建立。
+Homo_sapiens/GRCh38_gencode/star/Log.out,22938,构建日志,记录工具命令、参数和构建进度；用于追溯现有参考来源。
+Homo_sapiens/GRCh38_gencode/star/SA,8577420270,STAR索引与元数据,STAR后缀数组，支持序列匹配；与同目录的Genome和SAindex配套。
+Homo_sapiens/GRCh38_gencode/star/SAindex,1565873619,STAR索引与元数据,STAR后缀数组的前缀查找结构，用于加速索引定位。
+Homo_sapiens/GRCh38_gencode/star/chrLength.txt,1200,STAR索引与元数据,与chrName.txt顺序对应的染色体/contig长度。
+Homo_sapiens/GRCh38_gencode/star/chrName.txt,1997,STAR索引与元数据,索引内染色体/contig名称列表，反映实际使用的序列命名。
+Homo_sapiens/GRCh38_gencode/star/chrNameLength.txt,3197,STAR索引与元数据,名称和长度的对照表，便于检查参考序列。
+Homo_sapiens/GRCh38_gencode/star/chrStart.txt,2132,STAR索引与元数据,各染色体/contig在STAR拼接坐标空间中的起始位置。
+Homo_sapiens/GRCh38_gencode/star/exonGeTrInfo.tab,28008992,STAR索引与元数据,外显子与基因、转录本的关联信息。
+Homo_sapiens/GRCh38_gencode/star/exonInfo.tab,12310862,STAR索引与元数据,外显子的内部坐标/归属信息。
+Homo_sapiens/GRCh38_gencode/star/geneInfo.tab,1438008,STAR索引与元数据,由注释生成的基因信息内部表。
+Homo_sapiens/GRCh38_gencode/star/genomeParameters.txt,718,STAR索引与元数据,构建STAR索引时保存的参数、软件格式版本及输入来源。
+Homo_sapiens/GRCh38_gencode/star/sjdbInfo.txt,8319893,STAR索引与元数据,注释剪接位点数据库的内部信息。
+Homo_sapiens/GRCh38_gencode/star/sjdbList.fromGTF.out.tab,8970150,STAR索引与元数据,从GTF注释提取的剪接位点及其关联信息。
+Homo_sapiens/GRCh38_gencode/star/sjdbList.out.tab,7350492,STAR索引与元数据,用于索引构建的剪接位点列表。
+Homo_sapiens/GRCh38_gencode/star/transcriptInfo.tab,6016100,STAR索引与元数据,由注释生成的转录本信息内部表。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/EnsembleID_geneName.txt,1061523,基因ID映射,从原始GTF的gene记录提取ID与gene_name两列；缺少名称时用ID回填。文件名沿用原始拼写。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/Macaca_mulatta.Mmul_10.105.modified.filtered.gtf,523182289,筛选GTF,染色体命名统一后，经cellranger mkgtf按17类gene_biotype保留的注释。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/Macaca_mulatta.Mmul_10.105.modified.gtf,531993623,命名统一GTF,染色体名称与chr风格FASTA对应；modified文件的处理规则由脚本查实，with_chr为同类命名衍生文件。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/Macaca_mulatta.Mmul_10.dna.toplevel.modified.fa,3020945703,命名统一后的FASTA,构建脚本统一FASTA标题与染色体命名后的序列文件；数字/X/Y加chr，MT改为chrM。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/Macaca_mulatta.Mt.gene.txt,59,线粒体基因列表,从chrM注释提取的线粒体gene_name，用于线粒体表达比例等质量控制。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/extras/telemetry/mkref_success_2025-09-23T15_26_46Z1179398607.json,425,构建完成记录,Cell Ranger生成的mkref完成事件元数据，不参与比对或定量。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/fasta/genome.fa,3020945703,封装参考FASTA,已纳入该工具参考包的最终FASTA；与此包的GTF和STAR索引配套。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/fasta/genome.fa.fai,111127,FASTA索引,FASTA随机访问索引，记录每条序列长度、文件偏移及行宽；与对应FASTA一起保存。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/genes/genes.gtf.gz,19964273,封装参考GTF,该参考包实际使用的注释；恒河猴来自修改并筛选的Ensembl 105，人类GENCODE分支来自v44。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/reference.json,481,参考包元数据,参考包生成器、输入FASTA/GTF、参考版本、线程/内存设置及历史哈希。字段名以原文件为准。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/Genome,3678702042,STAR索引与元数据,STAR编码后的参考序列主体；由原始FASTA建立。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/SA,8449016457,STAR索引与元数据,STAR后缀数组，支持序列匹配；与同目录的Genome和SAindex配套。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/SAindex,1565873619,STAR索引与元数据,STAR后缀数组的前缀查找结构，用于加速索引定位。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/chrLength.txt,17344,STAR索引与元数据,与chrName.txt顺序对应的染色体/contig长度。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/chrName.txt,43834,STAR索引与元数据,索引内染色体/contig名称列表，反映实际使用的序列命名。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/chrNameLength.txt,61178,STAR索引与元数据,名称和长度的对照表，便于检查参考序列。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/chrStart.txt,32326,STAR索引与元数据,各染色体/contig在STAR拼接坐标空间中的起始位置。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/exonGeTrInfo.tab,20543397,STAR索引与元数据,外显子与基因、转录本的关联信息。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/exonInfo.tab,9251505,STAR索引与元数据,外显子的内部坐标/归属信息。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/geneInfo.tab,1156920,STAR索引与元数据,由注释生成的基因信息内部表。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/genomeParameters.txt,1827,STAR索引与元数据,构建STAR索引时保存的参数、软件格式版本及输入来源。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/sjdbInfo.txt,6613633,STAR索引与元数据,注释剪接位点数据库的内部信息。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/sjdbList.fromGTF.out.tab,7095656,STAR索引与元数据,从GTF注释提取的剪接位点及其关联信息。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/sjdbList.out.tab,5830181,STAR索引与元数据,用于索引构建的剪接位点列表。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/transcriptInfo.tab,3748722,STAR索引与元数据,由注释生成的转录本信息内部表。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/EnsembleID_geneName.txt,1061523,基因ID映射,从原始GTF的gene记录提取ID与gene_name两列；缺少名称时用ID回填。文件名沿用原始拼写。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/Macaca_mulatta.Mmul_10.105.modified.filtered.gtf,523182289,筛选GTF,染色体命名统一后，经cellranger mkgtf按17类gene_biotype保留的注释。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/Macaca_mulatta.Mmul_10.105.modified.gtf,531993623,命名统一GTF,染色体名称与chr风格FASTA对应；modified文件的处理规则由脚本查实，with_chr为同类命名衍生文件。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/Macaca_mulatta.Mmul_10.dna.toplevel.modified.fa,3020945703,命名统一后的FASTA,构建脚本统一FASTA标题与染色体命名后的序列文件；数字/X/Y加chr，MT改为chrM。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/Macaca_mulatta.Mt.gene.txt,59,线粒体基因列表,从chrM注释提取的线粒体gene_name，用于线粒体表达比例等质量控制。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/Genome,3678250438,STAR索引与元数据,STAR编码后的参考序列主体；由原始FASTA建立。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/SA,24598200845,STAR索引与元数据,STAR后缀数组，支持序列匹配；与同目录的Genome和SAindex配套。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/SAindex,1565873619,STAR索引与元数据,STAR后缀数组的前缀查找结构，用于加速索引定位。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/chrLength.txt,17344,STAR索引与元数据,与chrName.txt顺序对应的染色体/contig长度。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/chrName.txt,43834,STAR索引与元数据,索引内染色体/contig名称列表，反映实际使用的序列命名。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/chrNameLength.txt,61178,STAR索引与元数据,名称和长度的对照表，便于检查参考序列。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/chrStart.txt,32326,STAR索引与元数据,各染色体/contig在STAR拼接坐标空间中的起始位置。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/exonGeTrInfo.tab,20543397,STAR索引与元数据,外显子与基因、转录本的关联信息。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/exonInfo.tab,9251505,STAR索引与元数据,外显子的内部坐标/归属信息。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/geneInfo.tab,1156920,STAR索引与元数据,由注释生成的基因信息内部表。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/genomeParameters.txt,1394,STAR索引与元数据,构建STAR索引时保存的参数、软件格式版本及输入来源。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/mtgene.list,59,线粒体基因列表,从chrM注释提取的线粒体gene_name，用于线粒体表达比例等质量控制。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/ref.json,719,DNBC参考元数据,DNBC4tools使用的物种、FASTA、GTF、索引目录及线粒体相关配置。公开说明使用相对路径。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/sjdbInfo.txt,6613632,STAR索引与元数据,注释剪接位点数据库的内部信息。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/sjdbList.fromGTF.out.tab,7095656,STAR索引与元数据,从GTF注释提取的剪接位点及其关联信息。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/sjdbList.out.tab,5830181,STAR索引与元数据,用于索引构建的剪接位点列表。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/transcriptInfo.tab,3748722,STAR索引与元数据,由注释生成的转录本信息内部表。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Macaca_mulatta.Mmul_10.105.gtf,527719634,原始GTF,对应组装与Ensembl发布版本的注释；gz为压缩副本，Build中的同名GTF为构建工作副本。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Macaca_mulatta.Mmul_10.105_with_chr.gtf,531993767,命名统一GTF,染色体名称与chr风格FASTA对应；modified文件的处理规则由脚本查实，with_chr为同类命名衍生文件。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Macaca_mulatta.Mmul_10.dna.toplevel.fa,3021121685,参考FASTA,对应物种和组装版本的原始参考序列；primary_assembly或toplevel由文件名标明。
+Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/fromGTFget/gtf_full_features.csv,1125021,注释派生表,fromGTFget导出的gene级CSV；脚本选择seqid、gene_id、feature_type、gene_name，便于映射和统计。
+Mus_musculus/GRCm39.115/FusionDataBase/Fusion/FusionGeneBlackList20140722.txt,239521,FusionMap配套名单,融合结果筛选使用的历史黑名单；日期保留在文件名中。
+Mus_musculus/GRCm39.115/FusionDataBase/Fusion/FusionGeneFamilyList20131217.txt,147540,FusionMap配套名单,历史基因家族对照，用于融合结果解释或筛选。
+Mus_musculus/GRCm39.115/FusionDataBase/Fusion/FusionGeneParalogueList20131217.txt,592208,FusionMap配套名单,历史旁系同源基因对照，用于融合结果解释或筛选。
+Mus_musculus/GRCm39.115/FusionDataBase/Mus_musculus.GRCm39.105.gtf,858193862,历史GTF,小鼠Ensembl release 105注释，用于此FusionMap历史分支；不是外层目录的release 115。
+Mus_musculus/GRCm39.115/FusionDataBase/Mus_musculus.GRCm39.dna_sm.primary_assembly.fa,2773696866,软屏蔽参考FASTA,软屏蔽的主组装序列，作为该FusionMap历史参考的输入；独立于外层目录的新版注释。
+Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse.dreflib1,1023086062,OmicSoft基因组库,OmicSoft/FusionMap的基因组参考序列库；mmf2为其伴随缓存文件。
+Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse.dreflib1.mmf2,1023084144,OmicSoft基因组库,OmicSoft/FusionMap的基因组参考序列库；mmf2为其伴随缓存文件。
+Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse.gindex1,4613231585,OmicSoft基因组索引,与dreflib1配套的基因组搜索索引，由BuildReferenceLibrary生成。
+Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_GeneModels/MouseGeneModel.gmodel2,26064557,OmicSoft基因模型,编译后的基因/转录本模型，供该OmicSoft/FusionMap参考使用。
+Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_GeneModels/Mouse_MouseGeneModel.dreflib2,99233139,OmicSoft基因模型库,与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。
+Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_GeneModels/Mouse_MouseGeneModel.dreflib2.mmf2,92507256,OmicSoft基因模型库,与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。
+Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_GeneModels/Mouse_MouseGeneModel.tindex1,1394434345,OmicSoft转录本索引,与基因模型参考库配套的转录本搜索索引。
+Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_MouseGeneModel_Fusion.dreflib2,98347206,OmicSoft基因模型库,与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。
+Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_MouseGeneModel_Fusion.dreflib2.mmf2,92507256,OmicSoft基因模型库,与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。
+Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_MouseGeneModel_Fusion.tindex1,1394434345,OmicSoft转录本索引,与基因模型参考库配套的转录本搜索索引。
+Mus_musculus/GRCm39.115/FusionDataBase/run.geneModel.sh,322,历史构建脚本,小鼠FusionMap基因模型构建命令；输入为release 105 GTF，历史绝对路径不写入公开文档。
+Mus_musculus/GRCm39.115/FusionDataBase/run.reference.library.sh,327,历史构建脚本,小鼠FusionMap基因组参考库构建命令；输入软屏蔽FASTA。
+Mus_musculus/GRCm39.115/Mus_musculus.GRCm39.115.gtf,1126734772,原始GTF,对应组装与Ensembl发布版本的注释；gz为压缩副本，Build中的同名GTF为构建工作副本。
+Mus_musculus/GRCm39.115/Mus_musculus.GRCm39.115.gtf.gz,41681142,原始GTF,对应组装与Ensembl发布版本的注释；gz为压缩副本，Build中的同名GTF为构建工作副本。
+Mus_musculus/GRCm39.115/Mus_musculus.GRCm39.dna.toplevel.fa,2773696683,参考FASTA,对应物种和组装版本的原始参考序列；primary_assembly或toplevel由文件名标明。
+Mus_musculus/GRCm39.115/Mus_musculus.GRCm39.dna.toplevel.fa.fai,1967,FASTA索引,FASTA随机访问索引，记录每条序列长度、文件偏移及行宽；与对应FASTA一起保存。
+Mus_musculus/GRCm39.115/fromGTFget/getcode.ipynb,5965,注释提取代码,记录读取GTF、选取gene记录并导出注释表的Notebook。
+Mus_musculus/GRCm39.115/fromGTFget/gtf_full_features.csv,2679589,注释派生表,fromGTFget导出的gene级CSV；脚本选择seqid、gene_id、feature_type、gene_name，便于映射和统计。
+Mus_musculus/GRCm39.115/hisat2index/GRCm39.1.ht2,1643142505,HISAT2索引,HISAT2参考索引的分片1；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mus_musculus/GRCm39.115/hisat2index/GRCm39.2.ht2,665718780,HISAT2索引,HISAT2参考索引的分片2；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mus_musculus/GRCm39.115/hisat2index/GRCm39.3.ht2,3374,HISAT2索引,HISAT2参考索引的分片3；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mus_musculus/GRCm39.115/hisat2index/GRCm39.4.ht2,663655446,HISAT2索引,HISAT2参考索引的分片4；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mus_musculus/GRCm39.115/hisat2index/GRCm39.5.ht2,1627145169,HISAT2索引,HISAT2参考索引的分片5；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mus_musculus/GRCm39.115/hisat2index/GRCm39.6.ht2,676249400,HISAT2索引,HISAT2参考索引的分片6；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mus_musculus/GRCm39.115/hisat2index/GRCm39.7.ht2,15405572,HISAT2索引,HISAT2参考索引的分片7；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mus_musculus/GRCm39.115/hisat2index/GRCm39.8.ht2,3026050,HISAT2索引,HISAT2参考索引的分片8；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mus_musculus/GRCm39.115/hisat2index/genome.exon,8194523,HISAT2注释输入,由GTF提取的外显子信息，作为注释感知索引构建的输入。
+Mus_musculus/GRCm39.115/hisat2index/genome.ss,9462656,HISAT2注释输入,由GTF提取的剪接位点信息，作为--ss构建输入。
+Mus_musculus/GRCm39.115/hisat2index/hisat2_build.log,13873,构建日志,记录工具命令、参数和构建进度；用于追溯现有参考来源。
+Mycoplasma_hyorhinis/GCF_000383515.1_ASM38351v1_genomic.fa,819401,参考FASTA,猪鼻支原体ASM38351v1序列；索引子目录中的同名文件是对应构建输入副本。
+Mycoplasma_hyorhinis/GCF_000383515.1_ASM38351v1_genomic.gff,404907,原始GFF,猪鼻支原体ASM38351v1的基因组特征注释，与同名FASTA配套。
+Mycoplasma_hyorhinis/bowtie2Index/GCF_000383515.1_ASM38351v1_genomic.fa,819401,参考FASTA,猪鼻支原体ASM38351v1序列；索引子目录中的同名文件是对应构建输入副本。
+Mycoplasma_hyorhinis/bowtie2Index/Myco.1.bt2,4465728,Bowtie 2索引,Bowtie 2参考索引的分片1；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/bowtie2Index/Myco.2.bt2,201068,Bowtie 2索引,Bowtie 2参考索引的分片2；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/bowtie2Index/Myco.3.bt2,242,Bowtie 2索引,Bowtie 2参考索引的分片3；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/bowtie2Index/Myco.4.bt2,201061,Bowtie 2索引,Bowtie 2参考索引的分片4；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/bowtie2Index/Myco.rev.1.bt2,4465728,Bowtie 2索引,Bowtie 2参考索引的反向部分1；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/bowtie2Index/Myco.rev.2.bt2,201068,Bowtie 2索引,Bowtie 2参考索引的反向部分2；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/bowtie2Index/build.sh,57,构建脚本,保存该目录的Bowtie/Bowtie 2/HISAT2索引命令；按同目录实际索引前缀使用。
+Mycoplasma_hyorhinis/bowtie2Index/log.txt,5359,构建日志,记录工具命令、参数和构建进度；用于追溯现有参考来源。
+Mycoplasma_hyorhinis/bowtieIndex/Build.index.sh,61,构建脚本,保存该目录的Bowtie/Bowtie 2/HISAT2索引命令；按同目录实际索引前缀使用。
+Mycoplasma_hyorhinis/bowtieIndex/GCF_000383515.1_ASM38351v1_genomic.fa,819401,参考FASTA,猪鼻支原体ASM38351v1序列；索引子目录中的同名文件是对应构建输入副本。
+Mycoplasma_hyorhinis/bowtieIndex/MycopHyor.1.ebwt,4427520,Bowtie 1索引,Bowtie 1参考索引的分片1；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/bowtieIndex/MycopHyor.2.ebwt,100536,Bowtie 1索引,Bowtie 1参考索引的分片2；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/bowtieIndex/MycopHyor.3.ebwt,242,Bowtie 1索引,Bowtie 1参考索引的分片3；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/bowtieIndex/MycopHyor.4.ebwt,201061,Bowtie 1索引,Bowtie 1参考索引的分片4；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/bowtieIndex/MycopHyor.rev.1.ebwt,4427520,Bowtie 1索引,Bowtie 1参考索引的反向部分1；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/bowtieIndex/MycopHyor.rev.2.ebwt,100536,Bowtie 1索引,Bowtie 1参考索引的反向部分2；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/hisat2Index/GCF_000383515.1_ASM38351v1_genomic.fa,819401,参考FASTA,猪鼻支原体ASM38351v1序列；索引子目录中的同名文件是对应构建输入副本。
+Mycoplasma_hyorhinis/hisat2Index/MycopHyor.1.ht2,4465748,HISAT2索引,HISAT2参考索引的分片1；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/hisat2Index/MycopHyor.2.ht2,201068,HISAT2索引,HISAT2参考索引的分片2；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/hisat2Index/MycopHyor.3.ht2,242,HISAT2索引,HISAT2参考索引的分片3；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/hisat2Index/MycopHyor.4.ht2,201061,HISAT2索引,HISAT2参考索引的分片4；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/hisat2Index/MycopHyor.5.ht2,463433,HISAT2索引,HISAT2参考索引的分片5；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/hisat2Index/MycopHyor.6.ht2,202122,HISAT2索引,HISAT2参考索引的分片6；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/hisat2Index/MycopHyor.7.ht2,12,HISAT2索引,HISAT2参考索引的分片7；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Mycoplasma_hyorhinis/hisat2Index/MycopHyor.8.ht2,8,HISAT2索引,HISAT2参考索引的分片8；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+Zokor/zokor.genome.v2.1.fasta,2569555762,参考FASTA,鼢鼠v2.1组装序列，使用Scaffold命名，与同目录转换后的GTF配套。
+Zokor/zokor.genome.v2.1.gff.to.gtf.addGeneName.gtf,140965287,派生GTF,由GFF转换并补充gene_name字段的GTF；已观察到gene_name回填为gene_id的记录。
+rRNA/SortMeRNA/bowtie/Build.index.sh,29,构建脚本,保存该目录的Bowtie/Bowtie 2/HISAT2索引命令；按同目录实际索引前缀使用。
+rRNA/SortMeRNA/bowtie/rRNA.1.ebwt,30594648,Bowtie 1索引,Bowtie 1参考索引的分片1；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/bowtie/rRNA.2.ebwt,8575040,Bowtie 1索引,Bowtie 1参考索引的分片2；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/bowtie/rRNA.3.ebwt,1019735,Bowtie 1索引,Bowtie 1参考索引的分片3；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/bowtie/rRNA.4.ebwt,17150071,Bowtie 1索引,Bowtie 1参考索引的分片4；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/bowtie/rRNA.fasta,76005166,联合rRNA序列,联合rRNA参考；目录中8个RFAM/SILVA子库的总字节数与此文件相同，供rRNA识别及比对。
+rRNA/SortMeRNA/bowtie/rRNA.rev.1.ebwt,30594648,Bowtie 1索引,Bowtie 1参考索引的反向部分1；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/bowtie/rRNA.rev.2.ebwt,8575040,Bowtie 1索引,Bowtie 1参考索引的反向部分2；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/hisat2index/build_index.sh,441,构建脚本,保存该目录的Bowtie/Bowtie 2/HISAT2索引命令；按同目录实际索引前缀使用。
+rRNA/SortMeRNA/hisat2index/rRNA.fasta,76005166,联合rRNA序列,联合rRNA参考；目录中8个RFAM/SILVA子库的总字节数与此文件相同，供rRNA识别及比对。
+rRNA/SortMeRNA/hisat2index/rRNAGenome.1.ht2,33861356,HISAT2索引,HISAT2参考索引的分片1；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/hisat2index/rRNAGenome.2.ht2,17150076,HISAT2索引,HISAT2参考索引的分片2；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/hisat2index/rRNAGenome.3.ht2,1019735,HISAT2索引,HISAT2参考索引的分片3；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/hisat2index/rRNAGenome.4.ht2,17150071,HISAT2索引,HISAT2参考索引的分片4；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/hisat2index/rRNAGenome.5.ht2,895796249,HISAT2索引,HISAT2参考索引的分片5；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/hisat2index/rRNAGenome.6.ht2,17268120,HISAT2索引,HISAT2参考索引的分片6；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/hisat2index/rRNAGenome.7.ht2,12,HISAT2索引,HISAT2参考索引的分片7；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/hisat2index/rRNAGenome.8.ht2,8,HISAT2索引,HISAT2参考索引的分片8；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。
+rRNA/SortMeRNA/rRNA.fasta,76005166,联合rRNA序列,联合rRNA参考；目录中8个RFAM/SILVA子库的总字节数与此文件相同，供rRNA识别及比对。
+rRNA/SortMeRNA/rfam-5.8s-database-id98.fasta,2280449,rRNA子库,RFAM 5.8S rRNA子库，文件名标注id98聚类版本。
+rRNA/SortMeRNA/rfam-5s-database-id98.fasta,8525326,rRNA子库,RFAM 5S rRNA子库，文件名标注id98聚类版本。
+rRNA/SortMeRNA/silva-arc-16s-id95.fasta,3893959,rRNA子库,SILVA古菌16S rRNA子库，id95。
+rRNA/SortMeRNA/silva-arc-23s-id98.fasta,752022,rRNA子库,SILVA古菌23S rRNA子库，id98。
+rRNA/SortMeRNA/silva-bac-16s-id90.fasta,19437013,rRNA子库,SILVA细菌16S rRNA子库，id90。
+rRNA/SortMeRNA/silva-bac-23s-id98.fasta,12911743,rRNA子库,SILVA细菌23S rRNA子库，id98。
+rRNA/SortMeRNA/silva-euk-18s-id95.fasta,13259584,rRNA子库,SILVA真核18S rRNA子库，id95。
+rRNA/SortMeRNA/silva-euk-28s-id98.fasta,14945070,rRNA子库,SILVA真核28S rRNA子库，id98。

@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /assets/resources/skills/research-to-site/SKILL.md
+---
+{% include research_to_site_raw_skill.txt %}

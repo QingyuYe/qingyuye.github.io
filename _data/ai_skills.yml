@@ -1,0 +1,10 @@
+- id: research-to-site
+  name: Research to Site
+  version: 1.0.0
+  updated: '2026-12-15'
+  description: 将研究结果、详细方法、R/Python/Bash工具文档与参考资源整理成可维护的个人网站内容。
+  url: /resources/skills/research-to-site/
+  download: /assets/resources/skills/research-to-site-1.0.0.zip
+  entry_download: /assets/resources/skills/research-to-site/SKILL.md
+  file_count: 10
+  sha256: c958071826fa6530aaf123cc445508e060efbf9cbd4e57613ec17ee5aca2ccd3

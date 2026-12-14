@@ -1,0 +1,6 @@
+<div class="resource-intro"><span class="resource-eyebrow">Research Resources</span><p>文档、AI工作流、软件、参考配置与运行环境分区维护。按用途进入对应分区，文件提供适合其类型的预览或下载。</p></div>
+{% include resource_nav.html %}<div class="resource-section-grid">{% for section in site.data.resource_sections %}<a class="resource-section-card" href="{{ section.url | relative_url }}"><h2>{{ section.title | escape }}</h2><p>{{ section.description | escape }}</p><span>进入分区 →</span></a>{% endfor %}</div>
+<h2>AI工作流</h2>{% include ai_skill_cards.html %}
+<h2>参考库与构建说明</h2>{% include resource_collection_cards.html %}
+<h2 id="whispersbio">软件安装包</h2>{% include software_downloads.html %}<p><a href="{{ '/resources/software/' | relative_url }}">查看软件、源码与历史版本 →</a></p>
+<h2 id="files">文档与教程</h2><p><a href="{{ '/resources/documents/' | relative_url }}">进入文档分区</a>，阅读研究方法、操作教程和可下载的Markdown资料。</p><ul>{% assign resource_files = site.static_files | sort: "path" %}{% for file in resource_files %}{% assign extension = file.extname | downcase %}{% if file.path contains "/assets/resources/" %}{% if extension == ".pdf" or extension == ".docx" %}<li><a href="{{ file.path | relative_url }}" download>{{ file.path | split: "/" | last | escape }}</a></li>{% endif %}{% endif %}{% endfor %}</ul>

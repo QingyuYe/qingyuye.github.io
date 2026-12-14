@@ -1,9 +1,8 @@
 ---
 layout: whispersbio_document
-title: 文件资源
+title: 资源中心
 permalink: /resources/
 hide_sidebar: true
-tools_index: true
-document_include: whispersbio_documents/resources.html
 resource_index: true
+document_include: resource_hub.html
 ---

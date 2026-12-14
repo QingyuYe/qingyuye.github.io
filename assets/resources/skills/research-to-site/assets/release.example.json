@@ -1,0 +1,7 @@
+{
+  "repository": "owner/site",
+  "branch": "master",
+  "stage": "release",
+  "files": ["resources.md", "_data/resource_sections.yml"],
+  "message": "Organize site resources"
+}

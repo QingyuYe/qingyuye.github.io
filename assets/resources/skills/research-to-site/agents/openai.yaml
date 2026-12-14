@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research to Site"
+  short_description: "Document research and publish modular bioinformatics resources"
+  default_prompt: "Use $research-to-site to organize my research, reusable tools, and reference resources for my Jekyll website."

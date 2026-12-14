@@ -1,0 +1,1 @@
+<nav class="resource-nav" aria-label="资源分区"><a href="{{ '/resources/' | relative_url }}"{% if page.url == '/resources/' %} aria-current="page"{% endif %}>资源总览</a>{% for section in site.data.resource_sections %}<a href="{{ section.url | relative_url }}"{% if page.resource_category == section.id %} aria-current="page"{% endif %}>{{ section.title | escape }}</a>{% endfor %}</nav>

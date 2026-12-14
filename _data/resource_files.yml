@@ -1,0 +1,18 @@
+/assets/resources/skills/research-to-site-1.0.0.zip:
+  title: Research to Site · 完整Skill文件夹
+  category: skills
+  version: 1.0.0
+/assets/resources/documents/genome-reference-guide.md:
+  title: 多物种参考基因组资源的构建与文件说明
+  category: documents
+  article_url: /genome-reference-construction/
+/assets/resources/data/all-genome/All_Genome-tree.txt:
+  category: data
+/assets/resources/data/all-genome/All_Genome-files.csv:
+  category: data
+/assets/resources/data/all-genome/All_Genome-files.json:
+  category: data
+/assets/resources/skills/research-to-site/SKILL.md:
+  title: SKILL.md · Skill原文
+  category: skills
+  download_name: SKILL.md

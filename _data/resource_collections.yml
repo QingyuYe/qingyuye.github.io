@@ -1,0 +1,12 @@
+- id: all-genome
+  title: All_Genome · 多物种参考基因组
+  status: metadata_only
+  updated: '2026-12-15'
+  file_count: 198
+  logical_bytes: 142341530068
+  description: 原始FASTA/GTF、注释派生表和软件参考索引。当前提供构建说明、完整树和逐文件清单；云盘链接后续补充。
+  article_url: /genome-reference-construction/
+  download_url: ''
+  tree_url: /assets/resources/data/all-genome/All_Genome-tree.txt
+  csv_url: /assets/resources/data/all-genome/All_Genome-files.csv
+  manifest_url: /assets/resources/data/all-genome/All_Genome-files.json

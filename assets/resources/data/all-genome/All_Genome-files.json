@@ -1,0 +1,1197 @@
+{
+  "inventory_date": "2026-12-15",
+  "root": "All_Genome",
+  "file_count": 198,
+  "logical_bytes": 142341530068,
+  "checksum_status": "large_file_checksums_not_recomputed",
+  "files": [
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/Annotation/Human.GRCh38p14_Ensembl.R116.Genes.annotation3",
+      "bytes": 17096573,
+      "category": "OmicSoft注释库",
+      "meaning": "编译后的注释数据库；Genes命名为基因级注释，其余文件对应构建日志中的转录本级注释。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/Annotation/Human.GRCh38p14_Ensembl.R116.annotation3",
+      "bytes": 157538168,
+      "category": "OmicSoft注释库",
+      "meaning": "编译后的注释数据库；Genes命名为基因级注释，其余文件对应构建日志中的转录本级注释。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/Build/Homo_sapiens.GRCh38.116.gtf",
+      "bytes": 4659761880,
+      "category": "原始GTF",
+      "meaning": "对应组装与Ensembl发布版本的注释；gz为压缩副本，Build中的同名GTF为构建工作副本。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/Build/Homo_sapiens.GRCh38.116.primary_assembly.gtf",
+      "bytes": 4659761880,
+      "category": "FASTA兼容GTF",
+      "meaning": "按FASTA中存在的contig筛选出的Ensembl 116注释，供人类FusionMap基因模型使用。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/Build/build_GRCh38_R116.log",
+      "bytes": 4836,
+      "category": "构建日志",
+      "meaning": "记录工具命令、参数和构建进度；用于追溯现有参考来源。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/Build/build_GRCh38_R116.oscript",
+      "bytes": 658,
+      "category": "OmicSoft构建脚本",
+      "meaning": "调用BuildReferenceLibrary和BuildGeneModel，记录参考名称、基因模型及构建参数。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/Build/fasta_contigs.txt",
+      "bytes": 1923,
+      "category": "参考兼容性记录",
+      "meaning": "从FASTA标题提取并排序去重的contig名称。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/Build/gtf_contigs.txt",
+      "bytes": 559,
+      "category": "参考兼容性记录",
+      "meaning": "从GTF第一列提取并排序去重的contig名称。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/Build/gtf_not_in_fasta.txt",
+      "bytes": 0,
+      "category": "参考兼容性记录",
+      "meaning": "GTF中存在而FASTA中没有的contig差集；本次盘点该文件为0字节。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14.dreflib1",
+      "bytes": 1162414982,
+      "category": "OmicSoft基因组库",
+      "meaning": "OmicSoft/FusionMap的基因组参考序列库；mmf2为其伴随缓存文件。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14.dreflib1.mmf2",
+      "bytes": 1162408704,
+      "category": "OmicSoft基因组库",
+      "meaning": "OmicSoft/FusionMap的基因组参考序列库；mmf2为其伴随缓存文件。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14.gindex1",
+      "bytes": 5005224801,
+      "category": "OmicSoft基因组索引",
+      "meaning": "与dreflib1配套的基因组搜索索引，由BuildReferenceLibrary生成。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_Ensembl.R116_Fusion.dreflib2",
+      "bytes": 574378666,
+      "category": "OmicSoft基因模型库",
+      "meaning": "与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_Ensembl.R116_Fusion.dreflib2.mmf2",
+      "bytes": 549808632,
+      "category": "OmicSoft基因模型库",
+      "meaning": "与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_Ensembl.R116_Fusion.tindex1",
+      "bytes": 2991214049,
+      "category": "OmicSoft转录本索引",
+      "meaning": "与基因模型参考库配套的转录本搜索索引。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_GeneModels/Ensembl.R116.gmodel2",
+      "bytes": 126620678,
+      "category": "OmicSoft基因模型",
+      "meaning": "编译后的基因/转录本模型，供该OmicSoft/FusionMap参考使用。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_GeneModels/Human.GRCh38p14_Ensembl.R116.dreflib2",
+      "bytes": 578793593,
+      "category": "OmicSoft基因模型库",
+      "meaning": "与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_GeneModels/Human.GRCh38p14_Ensembl.R116.dreflib2.mmf2",
+      "bytes": 549808632,
+      "category": "OmicSoft基因模型库",
+      "meaning": "与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/FusionDataBase/ReferenceLibrary/Human.GRCh38p14_GeneModels/Human.GRCh38p14_Ensembl.R116.tindex1",
+      "bytes": 2991214049,
+      "category": "OmicSoft转录本索引",
+      "meaning": "与基因模型参考库配套的转录本搜索索引。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/Homo_sapiens.GRCh38.116.gtf",
+      "bytes": 4659761880,
+      "category": "原始GTF",
+      "meaning": "对应组装与Ensembl发布版本的注释；gz为压缩副本，Build中的同名GTF为构建工作副本。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/Homo_sapiens.GRCh38.116.gtf.gz",
+      "bytes": 141121632,
+      "category": "原始GTF",
+      "meaning": "对应组装与Ensembl发布版本的注释；gz为压缩副本，Build中的同名GTF为构建工作副本。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/Homo_sapiens.GRCh38.dna.primary_assembly.fa",
+      "bytes": 3151425851,
+      "category": "参考FASTA",
+      "meaning": "对应物种和组装版本的原始参考序列；primary_assembly或toplevel由文件名标明。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/fromGTFget/getcode.ipynb",
+      "bytes": 5670,
+      "category": "注释提取代码",
+      "meaning": "记录读取GTF、选取gene记录并导出注释表的Notebook。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/fromGTFget/gtf_full_features.csv",
+      "bytes": 2226697,
+      "category": "注释派生表",
+      "meaning": "fromGTFget导出的gene级CSV；脚本选择seqid、gene_id、feature_type、gene_name，便于映射和统计。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.1.ht2",
+      "bytes": 1829592433,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片1；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.2.ht2",
+      "bytes": 741384568,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片2；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.3.ht2",
+      "bytes": 11384,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片3；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.4.ht2",
+      "bytes": 737156939,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片4；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.5.ht2",
+      "bytes": 1861073111,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片5；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.6.ht2",
+      "bytes": 751356652,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片6；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.7.ht2",
+      "bytes": 22152432,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片7；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/hisat2index/GRCh38.8.ht2",
+      "bytes": 4141329,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片8；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/hisat2index/genome.exon",
+      "bytes": 9362529,
+      "category": "HISAT2注释输入",
+      "meaning": "由GTF提取的外显子信息，作为注释感知索引构建的输入。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/hisat2index/genome.ss",
+      "bytes": 15967962,
+      "category": "HISAT2注释输入",
+      "meaning": "由GTF提取的剪接位点信息，作为--ss构建输入。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/hisat2index/hisat2_build.log",
+      "bytes": 16261,
+      "category": "构建日志",
+      "meaning": "记录工具命令、参数和构建进度；用于追溯现有参考来源。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38.p14/oshelltofusionmap/build_FusionMap_GRCh38_R116.sh",
+      "bytes": 5830,
+      "category": "构建脚本",
+      "meaning": "人类FusionMap参考总流程：解压GTF、检查contig、筛选兼容注释、生成OmicScript并调用OShell。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/fasta/genome.fa",
+      "bytes": 3151417447,
+      "category": "封装参考FASTA",
+      "meaning": "已纳入该工具参考包的最终FASTA；与此包的GTF和STAR索引配套。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/fasta/genome.fa.fai",
+      "bytes": 6482,
+      "category": "FASTA索引",
+      "meaning": "FASTA随机访问索引，记录每条序列长度、文件偏移及行宽；与对应FASTA一起保存。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/genes/genes.gtf",
+      "bytes": 876077365,
+      "category": "封装参考GTF",
+      "meaning": "该参考包实际使用的注释；恒河猴来自修改并筛选的Ensembl 105，人类GENCODE分支来自v44。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/reference.json",
+      "bytes": 447,
+      "category": "参考包元数据",
+      "meaning": "参考包生成器、输入FASTA/GTF、参考版本、线程/内存设置及历史哈希。字段名以原文件为准。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/Genome",
+      "bytes": 3195483425,
+      "category": "STAR索引与元数据",
+      "meaning": "STAR编码后的参考序列主体；由原始FASTA建立。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/Log.out",
+      "bytes": 22938,
+      "category": "构建日志",
+      "meaning": "记录工具命令、参数和构建进度；用于追溯现有参考来源。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/SA",
+      "bytes": 8577420270,
+      "category": "STAR索引与元数据",
+      "meaning": "STAR后缀数组，支持序列匹配；与同目录的Genome和SAindex配套。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/SAindex",
+      "bytes": 1565873619,
+      "category": "STAR索引与元数据",
+      "meaning": "STAR后缀数组的前缀查找结构，用于加速索引定位。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/chrLength.txt",
+      "bytes": 1200,
+      "category": "STAR索引与元数据",
+      "meaning": "与chrName.txt顺序对应的染色体/contig长度。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/chrName.txt",
+      "bytes": 1997,
+      "category": "STAR索引与元数据",
+      "meaning": "索引内染色体/contig名称列表，反映实际使用的序列命名。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/chrNameLength.txt",
+      "bytes": 3197,
+      "category": "STAR索引与元数据",
+      "meaning": "名称和长度的对照表，便于检查参考序列。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/chrStart.txt",
+      "bytes": 2132,
+      "category": "STAR索引与元数据",
+      "meaning": "各染色体/contig在STAR拼接坐标空间中的起始位置。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/exonGeTrInfo.tab",
+      "bytes": 28008992,
+      "category": "STAR索引与元数据",
+      "meaning": "外显子与基因、转录本的关联信息。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/exonInfo.tab",
+      "bytes": 12310862,
+      "category": "STAR索引与元数据",
+      "meaning": "外显子的内部坐标/归属信息。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/geneInfo.tab",
+      "bytes": 1438008,
+      "category": "STAR索引与元数据",
+      "meaning": "由注释生成的基因信息内部表。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/genomeParameters.txt",
+      "bytes": 718,
+      "category": "STAR索引与元数据",
+      "meaning": "构建STAR索引时保存的参数、软件格式版本及输入来源。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/sjdbInfo.txt",
+      "bytes": 8319893,
+      "category": "STAR索引与元数据",
+      "meaning": "注释剪接位点数据库的内部信息。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/sjdbList.fromGTF.out.tab",
+      "bytes": 8970150,
+      "category": "STAR索引与元数据",
+      "meaning": "从GTF注释提取的剪接位点及其关联信息。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/sjdbList.out.tab",
+      "bytes": 7350492,
+      "category": "STAR索引与元数据",
+      "meaning": "用于索引构建的剪接位点列表。"
+    },
+    {
+      "path": "Homo_sapiens/GRCh38_gencode/star/transcriptInfo.tab",
+      "bytes": 6016100,
+      "category": "STAR索引与元数据",
+      "meaning": "由注释生成的转录本信息内部表。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/EnsembleID_geneName.txt",
+      "bytes": 1061523,
+      "category": "基因ID映射",
+      "meaning": "从原始GTF的gene记录提取ID与gene_name两列；缺少名称时用ID回填。文件名沿用原始拼写。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/Macaca_mulatta.Mmul_10.105.modified.filtered.gtf",
+      "bytes": 523182289,
+      "category": "筛选GTF",
+      "meaning": "染色体命名统一后，经cellranger mkgtf按17类gene_biotype保留的注释。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/Macaca_mulatta.Mmul_10.105.modified.gtf",
+      "bytes": 531993623,
+      "category": "命名统一GTF",
+      "meaning": "染色体名称与chr风格FASTA对应；modified文件的处理规则由脚本查实，with_chr为同类命名衍生文件。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/Macaca_mulatta.Mmul_10.dna.toplevel.modified.fa",
+      "bytes": 3020945703,
+      "category": "命名统一后的FASTA",
+      "meaning": "构建脚本统一FASTA标题与染色体命名后的序列文件；数字/X/Y加chr，MT改为chrM。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/Macaca_mulatta.Mt.gene.txt",
+      "bytes": 59,
+      "category": "线粒体基因列表",
+      "meaning": "从chrM注释提取的线粒体gene_name，用于线粒体表达比例等质量控制。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/extras/telemetry/mkref_success_2025-09-23T15_26_46Z1179398607.json",
+      "bytes": 425,
+      "category": "构建完成记录",
+      "meaning": "Cell Ranger生成的mkref完成事件元数据，不参与比对或定量。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/fasta/genome.fa",
+      "bytes": 3020945703,
+      "category": "封装参考FASTA",
+      "meaning": "已纳入该工具参考包的最终FASTA；与此包的GTF和STAR索引配套。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/fasta/genome.fa.fai",
+      "bytes": 111127,
+      "category": "FASTA索引",
+      "meaning": "FASTA随机访问索引，记录每条序列长度、文件偏移及行宽；与对应FASTA一起保存。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/genes/genes.gtf.gz",
+      "bytes": 19964273,
+      "category": "封装参考GTF",
+      "meaning": "该参考包实际使用的注释；恒河猴来自修改并筛选的Ensembl 105，人类GENCODE分支来自v44。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/reference.json",
+      "bytes": 481,
+      "category": "参考包元数据",
+      "meaning": "参考包生成器、输入FASTA/GTF、参考版本、线程/内存设置及历史哈希。字段名以原文件为准。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/Genome",
+      "bytes": 3678702042,
+      "category": "STAR索引与元数据",
+      "meaning": "STAR编码后的参考序列主体；由原始FASTA建立。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/SA",
+      "bytes": 8449016457,
+      "category": "STAR索引与元数据",
+      "meaning": "STAR后缀数组，支持序列匹配；与同目录的Genome和SAindex配套。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/SAindex",
+      "bytes": 1565873619,
+      "category": "STAR索引与元数据",
+      "meaning": "STAR后缀数组的前缀查找结构，用于加速索引定位。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/chrLength.txt",
+      "bytes": 17344,
+      "category": "STAR索引与元数据",
+      "meaning": "与chrName.txt顺序对应的染色体/contig长度。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/chrName.txt",
+      "bytes": 43834,
+      "category": "STAR索引与元数据",
+      "meaning": "索引内染色体/contig名称列表，反映实际使用的序列命名。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/chrNameLength.txt",
+      "bytes": 61178,
+      "category": "STAR索引与元数据",
+      "meaning": "名称和长度的对照表，便于检查参考序列。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/chrStart.txt",
+      "bytes": 32326,
+      "category": "STAR索引与元数据",
+      "meaning": "各染色体/contig在STAR拼接坐标空间中的起始位置。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/exonGeTrInfo.tab",
+      "bytes": 20543397,
+      "category": "STAR索引与元数据",
+      "meaning": "外显子与基因、转录本的关联信息。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/exonInfo.tab",
+      "bytes": 9251505,
+      "category": "STAR索引与元数据",
+      "meaning": "外显子的内部坐标/归属信息。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/geneInfo.tab",
+      "bytes": 1156920,
+      "category": "STAR索引与元数据",
+      "meaning": "由注释生成的基因信息内部表。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/genomeParameters.txt",
+      "bytes": 1827,
+      "category": "STAR索引与元数据",
+      "meaning": "构建STAR索引时保存的参数、软件格式版本及输入来源。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/sjdbInfo.txt",
+      "bytes": 6613633,
+      "category": "STAR索引与元数据",
+      "meaning": "注释剪接位点数据库的内部信息。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/sjdbList.fromGTF.out.tab",
+      "bytes": 7095656,
+      "category": "STAR索引与元数据",
+      "meaning": "从GTF注释提取的剪接位点及其关联信息。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/sjdbList.out.tab",
+      "bytes": 5830181,
+      "category": "STAR索引与元数据",
+      "meaning": "用于索引构建的剪接位点列表。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Cellranger/refdata-Macaca_mulatta.Mmul_10.dna.toplevel-1.0.0/star/transcriptInfo.tab",
+      "bytes": 3748722,
+      "category": "STAR索引与元数据",
+      "meaning": "由注释生成的转录本信息内部表。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/EnsembleID_geneName.txt",
+      "bytes": 1061523,
+      "category": "基因ID映射",
+      "meaning": "从原始GTF的gene记录提取ID与gene_name两列；缺少名称时用ID回填。文件名沿用原始拼写。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/Macaca_mulatta.Mmul_10.105.modified.filtered.gtf",
+      "bytes": 523182289,
+      "category": "筛选GTF",
+      "meaning": "染色体命名统一后，经cellranger mkgtf按17类gene_biotype保留的注释。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/Macaca_mulatta.Mmul_10.105.modified.gtf",
+      "bytes": 531993623,
+      "category": "命名统一GTF",
+      "meaning": "染色体名称与chr风格FASTA对应；modified文件的处理规则由脚本查实，with_chr为同类命名衍生文件。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/Macaca_mulatta.Mmul_10.dna.toplevel.modified.fa",
+      "bytes": 3020945703,
+      "category": "命名统一后的FASTA",
+      "meaning": "构建脚本统一FASTA标题与染色体命名后的序列文件；数字/X/Y加chr，MT改为chrM。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/Macaca_mulatta.Mt.gene.txt",
+      "bytes": 59,
+      "category": "线粒体基因列表",
+      "meaning": "从chrM注释提取的线粒体gene_name，用于线粒体表达比例等质量控制。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/Genome",
+      "bytes": 3678250438,
+      "category": "STAR索引与元数据",
+      "meaning": "STAR编码后的参考序列主体；由原始FASTA建立。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/SA",
+      "bytes": 24598200845,
+      "category": "STAR索引与元数据",
+      "meaning": "STAR后缀数组，支持序列匹配；与同目录的Genome和SAindex配套。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/SAindex",
+      "bytes": 1565873619,
+      "category": "STAR索引与元数据",
+      "meaning": "STAR后缀数组的前缀查找结构，用于加速索引定位。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/chrLength.txt",
+      "bytes": 17344,
+      "category": "STAR索引与元数据",
+      "meaning": "与chrName.txt顺序对应的染色体/contig长度。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/chrName.txt",
+      "bytes": 43834,
+      "category": "STAR索引与元数据",
+      "meaning": "索引内染色体/contig名称列表，反映实际使用的序列命名。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/chrNameLength.txt",
+      "bytes": 61178,
+      "category": "STAR索引与元数据",
+      "meaning": "名称和长度的对照表，便于检查参考序列。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/chrStart.txt",
+      "bytes": 32326,
+      "category": "STAR索引与元数据",
+      "meaning": "各染色体/contig在STAR拼接坐标空间中的起始位置。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/exonGeTrInfo.tab",
+      "bytes": 20543397,
+      "category": "STAR索引与元数据",
+      "meaning": "外显子与基因、转录本的关联信息。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/exonInfo.tab",
+      "bytes": 9251505,
+      "category": "STAR索引与元数据",
+      "meaning": "外显子的内部坐标/归属信息。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/geneInfo.tab",
+      "bytes": 1156920,
+      "category": "STAR索引与元数据",
+      "meaning": "由注释生成的基因信息内部表。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/genomeParameters.txt",
+      "bytes": 1394,
+      "category": "STAR索引与元数据",
+      "meaning": "构建STAR索引时保存的参数、软件格式版本及输入来源。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/mtgene.list",
+      "bytes": 59,
+      "category": "线粒体基因列表",
+      "meaning": "从chrM注释提取的线粒体gene_name，用于线粒体表达比例等质量控制。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/ref.json",
+      "bytes": 719,
+      "category": "DNBC参考元数据",
+      "meaning": "DNBC4tools使用的物种、FASTA、GTF、索引目录及线粒体相关配置。公开说明使用相对路径。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/sjdbInfo.txt",
+      "bytes": 6613632,
+      "category": "STAR索引与元数据",
+      "meaning": "注释剪接位点数据库的内部信息。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/sjdbList.fromGTF.out.tab",
+      "bytes": 7095656,
+      "category": "STAR索引与元数据",
+      "meaning": "从GTF注释提取的剪接位点及其关联信息。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/sjdbList.out.tab",
+      "bytes": 5830181,
+      "category": "STAR索引与元数据",
+      "meaning": "用于索引构建的剪接位点列表。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Huada/refdata-Macaca_mulatta_Mmul_10_dna_toplevel/transcriptInfo.tab",
+      "bytes": 3748722,
+      "category": "STAR索引与元数据",
+      "meaning": "由注释生成的转录本信息内部表。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Macaca_mulatta.Mmul_10.105.gtf",
+      "bytes": 527719634,
+      "category": "原始GTF",
+      "meaning": "对应组装与Ensembl发布版本的注释；gz为压缩副本，Build中的同名GTF为构建工作副本。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Macaca_mulatta.Mmul_10.105_with_chr.gtf",
+      "bytes": 531993767,
+      "category": "命名统一GTF",
+      "meaning": "染色体名称与chr风格FASTA对应；modified文件的处理规则由脚本查实，with_chr为同类命名衍生文件。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/Macaca_mulatta.Mmul_10.dna.toplevel.fa",
+      "bytes": 3021121685,
+      "category": "参考FASTA",
+      "meaning": "对应物种和组装版本的原始参考序列；primary_assembly或toplevel由文件名标明。"
+    },
+    {
+      "path": "Macaca_mulatta/Macaca_mulatta.Mmul_10.dna.toplevel/fromGTFget/gtf_full_features.csv",
+      "bytes": 1125021,
+      "category": "注释派生表",
+      "meaning": "fromGTFget导出的gene级CSV；脚本选择seqid、gene_id、feature_type、gene_name，便于映射和统计。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/Fusion/FusionGeneBlackList20140722.txt",
+      "bytes": 239521,
+      "category": "FusionMap配套名单",
+      "meaning": "融合结果筛选使用的历史黑名单；日期保留在文件名中。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/Fusion/FusionGeneFamilyList20131217.txt",
+      "bytes": 147540,
+      "category": "FusionMap配套名单",
+      "meaning": "历史基因家族对照，用于融合结果解释或筛选。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/Fusion/FusionGeneParalogueList20131217.txt",
+      "bytes": 592208,
+      "category": "FusionMap配套名单",
+      "meaning": "历史旁系同源基因对照，用于融合结果解释或筛选。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/Mus_musculus.GRCm39.105.gtf",
+      "bytes": 858193862,
+      "category": "历史GTF",
+      "meaning": "小鼠Ensembl release 105注释，用于此FusionMap历史分支；不是外层目录的release 115。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/Mus_musculus.GRCm39.dna_sm.primary_assembly.fa",
+      "bytes": 2773696866,
+      "category": "软屏蔽参考FASTA",
+      "meaning": "软屏蔽的主组装序列，作为该FusionMap历史参考的输入；独立于外层目录的新版注释。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse.dreflib1",
+      "bytes": 1023086062,
+      "category": "OmicSoft基因组库",
+      "meaning": "OmicSoft/FusionMap的基因组参考序列库；mmf2为其伴随缓存文件。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse.dreflib1.mmf2",
+      "bytes": 1023084144,
+      "category": "OmicSoft基因组库",
+      "meaning": "OmicSoft/FusionMap的基因组参考序列库；mmf2为其伴随缓存文件。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse.gindex1",
+      "bytes": 4613231585,
+      "category": "OmicSoft基因组索引",
+      "meaning": "与dreflib1配套的基因组搜索索引，由BuildReferenceLibrary生成。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_GeneModels/MouseGeneModel.gmodel2",
+      "bytes": 26064557,
+      "category": "OmicSoft基因模型",
+      "meaning": "编译后的基因/转录本模型，供该OmicSoft/FusionMap参考使用。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_GeneModels/Mouse_MouseGeneModel.dreflib2",
+      "bytes": 99233139,
+      "category": "OmicSoft基因模型库",
+      "meaning": "与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_GeneModels/Mouse_MouseGeneModel.dreflib2.mmf2",
+      "bytes": 92507256,
+      "category": "OmicSoft基因模型库",
+      "meaning": "与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_GeneModels/Mouse_MouseGeneModel.tindex1",
+      "bytes": 1394434345,
+      "category": "OmicSoft转录本索引",
+      "meaning": "与基因模型参考库配套的转录本搜索索引。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_MouseGeneModel_Fusion.dreflib2",
+      "bytes": 98347206,
+      "category": "OmicSoft基因模型库",
+      "meaning": "与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_MouseGeneModel_Fusion.dreflib2.mmf2",
+      "bytes": 92507256,
+      "category": "OmicSoft基因模型库",
+      "meaning": "与基因模型关联的参考序列库；Fusion后缀对应融合检测分支，mmf2为伴随缓存。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/ReferenceLibrary/Mouse_MouseGeneModel_Fusion.tindex1",
+      "bytes": 1394434345,
+      "category": "OmicSoft转录本索引",
+      "meaning": "与基因模型参考库配套的转录本搜索索引。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/run.geneModel.sh",
+      "bytes": 322,
+      "category": "历史构建脚本",
+      "meaning": "小鼠FusionMap基因模型构建命令；输入为release 105 GTF，历史绝对路径不写入公开文档。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/FusionDataBase/run.reference.library.sh",
+      "bytes": 327,
+      "category": "历史构建脚本",
+      "meaning": "小鼠FusionMap基因组参考库构建命令；输入软屏蔽FASTA。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/Mus_musculus.GRCm39.115.gtf",
+      "bytes": 1126734772,
+      "category": "原始GTF",
+      "meaning": "对应组装与Ensembl发布版本的注释；gz为压缩副本，Build中的同名GTF为构建工作副本。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/Mus_musculus.GRCm39.115.gtf.gz",
+      "bytes": 41681142,
+      "category": "原始GTF",
+      "meaning": "对应组装与Ensembl发布版本的注释；gz为压缩副本，Build中的同名GTF为构建工作副本。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/Mus_musculus.GRCm39.dna.toplevel.fa",
+      "bytes": 2773696683,
+      "category": "参考FASTA",
+      "meaning": "对应物种和组装版本的原始参考序列；primary_assembly或toplevel由文件名标明。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/Mus_musculus.GRCm39.dna.toplevel.fa.fai",
+      "bytes": 1967,
+      "category": "FASTA索引",
+      "meaning": "FASTA随机访问索引，记录每条序列长度、文件偏移及行宽；与对应FASTA一起保存。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/fromGTFget/getcode.ipynb",
+      "bytes": 5965,
+      "category": "注释提取代码",
+      "meaning": "记录读取GTF、选取gene记录并导出注释表的Notebook。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/fromGTFget/gtf_full_features.csv",
+      "bytes": 2679589,
+      "category": "注释派生表",
+      "meaning": "fromGTFget导出的gene级CSV；脚本选择seqid、gene_id、feature_type、gene_name，便于映射和统计。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/hisat2index/GRCm39.1.ht2",
+      "bytes": 1643142505,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片1；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/hisat2index/GRCm39.2.ht2",
+      "bytes": 665718780,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片2；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/hisat2index/GRCm39.3.ht2",
+      "bytes": 3374,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片3；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/hisat2index/GRCm39.4.ht2",
+      "bytes": 663655446,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片4；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/hisat2index/GRCm39.5.ht2",
+      "bytes": 1627145169,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片5；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/hisat2index/GRCm39.6.ht2",
+      "bytes": 676249400,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片6；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/hisat2index/GRCm39.7.ht2",
+      "bytes": 15405572,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片7；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/hisat2index/GRCm39.8.ht2",
+      "bytes": 3026050,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片8；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/hisat2index/genome.exon",
+      "bytes": 8194523,
+      "category": "HISAT2注释输入",
+      "meaning": "由GTF提取的外显子信息，作为注释感知索引构建的输入。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/hisat2index/genome.ss",
+      "bytes": 9462656,
+      "category": "HISAT2注释输入",
+      "meaning": "由GTF提取的剪接位点信息，作为--ss构建输入。"
+    },
+    {
+      "path": "Mus_musculus/GRCm39.115/hisat2index/hisat2_build.log",
+      "bytes": 13873,
+      "category": "构建日志",
+      "meaning": "记录工具命令、参数和构建进度；用于追溯现有参考来源。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/GCF_000383515.1_ASM38351v1_genomic.fa",
+      "bytes": 819401,
+      "category": "参考FASTA",
+      "meaning": "猪鼻支原体ASM38351v1序列；索引子目录中的同名文件是对应构建输入副本。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/GCF_000383515.1_ASM38351v1_genomic.gff",
+      "bytes": 404907,
+      "category": "原始GFF",
+      "meaning": "猪鼻支原体ASM38351v1的基因组特征注释，与同名FASTA配套。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtie2Index/GCF_000383515.1_ASM38351v1_genomic.fa",
+      "bytes": 819401,
+      "category": "参考FASTA",
+      "meaning": "猪鼻支原体ASM38351v1序列；索引子目录中的同名文件是对应构建输入副本。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtie2Index/Myco.1.bt2",
+      "bytes": 4465728,
+      "category": "Bowtie 2索引",
+      "meaning": "Bowtie 2参考索引的分片1；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtie2Index/Myco.2.bt2",
+      "bytes": 201068,
+      "category": "Bowtie 2索引",
+      "meaning": "Bowtie 2参考索引的分片2；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtie2Index/Myco.3.bt2",
+      "bytes": 242,
+      "category": "Bowtie 2索引",
+      "meaning": "Bowtie 2参考索引的分片3；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtie2Index/Myco.4.bt2",
+      "bytes": 201061,
+      "category": "Bowtie 2索引",
+      "meaning": "Bowtie 2参考索引的分片4；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtie2Index/Myco.rev.1.bt2",
+      "bytes": 4465728,
+      "category": "Bowtie 2索引",
+      "meaning": "Bowtie 2参考索引的反向部分1；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtie2Index/Myco.rev.2.bt2",
+      "bytes": 201068,
+      "category": "Bowtie 2索引",
+      "meaning": "Bowtie 2参考索引的反向部分2；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtie2Index/build.sh",
+      "bytes": 57,
+      "category": "构建脚本",
+      "meaning": "保存该目录的Bowtie/Bowtie 2/HISAT2索引命令；按同目录实际索引前缀使用。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtie2Index/log.txt",
+      "bytes": 5359,
+      "category": "构建日志",
+      "meaning": "记录工具命令、参数和构建进度；用于追溯现有参考来源。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtieIndex/Build.index.sh",
+      "bytes": 61,
+      "category": "构建脚本",
+      "meaning": "保存该目录的Bowtie/Bowtie 2/HISAT2索引命令；按同目录实际索引前缀使用。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtieIndex/GCF_000383515.1_ASM38351v1_genomic.fa",
+      "bytes": 819401,
+      "category": "参考FASTA",
+      "meaning": "猪鼻支原体ASM38351v1序列；索引子目录中的同名文件是对应构建输入副本。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtieIndex/MycopHyor.1.ebwt",
+      "bytes": 4427520,
+      "category": "Bowtie 1索引",
+      "meaning": "Bowtie 1参考索引的分片1；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtieIndex/MycopHyor.2.ebwt",
+      "bytes": 100536,
+      "category": "Bowtie 1索引",
+      "meaning": "Bowtie 1参考索引的分片2；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtieIndex/MycopHyor.3.ebwt",
+      "bytes": 242,
+      "category": "Bowtie 1索引",
+      "meaning": "Bowtie 1参考索引的分片3；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtieIndex/MycopHyor.4.ebwt",
+      "bytes": 201061,
+      "category": "Bowtie 1索引",
+      "meaning": "Bowtie 1参考索引的分片4；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtieIndex/MycopHyor.rev.1.ebwt",
+      "bytes": 4427520,
+      "category": "Bowtie 1索引",
+      "meaning": "Bowtie 1参考索引的反向部分1；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/bowtieIndex/MycopHyor.rev.2.ebwt",
+      "bytes": 100536,
+      "category": "Bowtie 1索引",
+      "meaning": "Bowtie 1参考索引的反向部分2；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/hisat2Index/GCF_000383515.1_ASM38351v1_genomic.fa",
+      "bytes": 819401,
+      "category": "参考FASTA",
+      "meaning": "猪鼻支原体ASM38351v1序列；索引子目录中的同名文件是对应构建输入副本。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/hisat2Index/MycopHyor.1.ht2",
+      "bytes": 4465748,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片1；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/hisat2Index/MycopHyor.2.ht2",
+      "bytes": 201068,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片2；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/hisat2Index/MycopHyor.3.ht2",
+      "bytes": 242,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片3；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/hisat2Index/MycopHyor.4.ht2",
+      "bytes": 201061,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片4；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/hisat2Index/MycopHyor.5.ht2",
+      "bytes": 463433,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片5；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/hisat2Index/MycopHyor.6.ht2",
+      "bytes": 202122,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片6；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/hisat2Index/MycopHyor.7.ht2",
+      "bytes": 12,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片7；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Mycoplasma_hyorhinis/hisat2Index/MycopHyor.8.ht2",
+      "bytes": 8,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片8；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "Zokor/zokor.genome.v2.1.fasta",
+      "bytes": 2569555762,
+      "category": "参考FASTA",
+      "meaning": "鼢鼠v2.1组装序列，使用Scaffold命名，与同目录转换后的GTF配套。"
+    },
+    {
+      "path": "Zokor/zokor.genome.v2.1.gff.to.gtf.addGeneName.gtf",
+      "bytes": 140965287,
+      "category": "派生GTF",
+      "meaning": "由GFF转换并补充gene_name字段的GTF；已观察到gene_name回填为gene_id的记录。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/bowtie/Build.index.sh",
+      "bytes": 29,
+      "category": "构建脚本",
+      "meaning": "保存该目录的Bowtie/Bowtie 2/HISAT2索引命令；按同目录实际索引前缀使用。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/bowtie/rRNA.1.ebwt",
+      "bytes": 30594648,
+      "category": "Bowtie 1索引",
+      "meaning": "Bowtie 1参考索引的分片1；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/bowtie/rRNA.2.ebwt",
+      "bytes": 8575040,
+      "category": "Bowtie 1索引",
+      "meaning": "Bowtie 1参考索引的分片2；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/bowtie/rRNA.3.ebwt",
+      "bytes": 1019735,
+      "category": "Bowtie 1索引",
+      "meaning": "Bowtie 1参考索引的分片3；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/bowtie/rRNA.4.ebwt",
+      "bytes": 17150071,
+      "category": "Bowtie 1索引",
+      "meaning": "Bowtie 1参考索引的分片4；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/bowtie/rRNA.fasta",
+      "bytes": 76005166,
+      "category": "联合rRNA序列",
+      "meaning": "联合rRNA参考；目录中8个RFAM/SILVA子库的总字节数与此文件相同，供rRNA识别及比对。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/bowtie/rRNA.rev.1.ebwt",
+      "bytes": 30594648,
+      "category": "Bowtie 1索引",
+      "meaning": "Bowtie 1参考索引的反向部分1；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/bowtie/rRNA.rev.2.ebwt",
+      "bytes": 8575040,
+      "category": "Bowtie 1索引",
+      "meaning": "Bowtie 1参考索引的反向部分2；共6个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/hisat2index/build_index.sh",
+      "bytes": 441,
+      "category": "构建脚本",
+      "meaning": "保存该目录的Bowtie/Bowtie 2/HISAT2索引命令；按同目录实际索引前缀使用。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/hisat2index/rRNA.fasta",
+      "bytes": 76005166,
+      "category": "联合rRNA序列",
+      "meaning": "联合rRNA参考；目录中8个RFAM/SILVA子库的总字节数与此文件相同，供rRNA识别及比对。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/hisat2index/rRNAGenome.1.ht2",
+      "bytes": 33861356,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片1；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/hisat2index/rRNAGenome.2.ht2",
+      "bytes": 17150076,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片2；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/hisat2index/rRNAGenome.3.ht2",
+      "bytes": 1019735,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片3；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/hisat2index/rRNAGenome.4.ht2",
+      "bytes": 17150071,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片4；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/hisat2index/rRNAGenome.5.ht2",
+      "bytes": 895796249,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片5；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/hisat2index/rRNAGenome.6.ht2",
+      "bytes": 17268120,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片6；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/hisat2index/rRNAGenome.7.ht2",
+      "bytes": 12,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片7；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/hisat2index/rRNAGenome.8.ht2",
+      "bytes": 8,
+      "category": "HISAT2索引",
+      "meaning": "HISAT2参考索引的分片8；共8个配套分片，调用时提供文件名前缀，不单独读取此文件。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/rRNA.fasta",
+      "bytes": 76005166,
+      "category": "联合rRNA序列",
+      "meaning": "联合rRNA参考；目录中8个RFAM/SILVA子库的总字节数与此文件相同，供rRNA识别及比对。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/rfam-5.8s-database-id98.fasta",
+      "bytes": 2280449,
+      "category": "rRNA子库",
+      "meaning": "RFAM 5.8S rRNA子库，文件名标注id98聚类版本。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/rfam-5s-database-id98.fasta",
+      "bytes": 8525326,
+      "category": "rRNA子库",
+      "meaning": "RFAM 5S rRNA子库，文件名标注id98聚类版本。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/silva-arc-16s-id95.fasta",
+      "bytes": 3893959,
+      "category": "rRNA子库",
+      "meaning": "SILVA古菌16S rRNA子库，id95。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/silva-arc-23s-id98.fasta",
+      "bytes": 752022,
+      "category": "rRNA子库",
+      "meaning": "SILVA古菌23S rRNA子库，id98。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/silva-bac-16s-id90.fasta",
+      "bytes": 19437013,
+      "category": "rRNA子库",
+      "meaning": "SILVA细菌16S rRNA子库，id90。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/silva-bac-23s-id98.fasta",
+      "bytes": 12911743,
+      "category": "rRNA子库",
+      "meaning": "SILVA细菌23S rRNA子库，id98。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/silva-euk-18s-id95.fasta",
+      "bytes": 13259584,
+      "category": "rRNA子库",
+      "meaning": "SILVA真核18S rRNA子库，id95。"
+    },
+    {
+      "path": "rRNA/SortMeRNA/silva-euk-28s-id98.fasta",
+      "bytes": 14945070,
+      "category": "rRNA子库",
+      "meaning": "SILVA真核28S rRNA子库，id98。"
+    }
+  ]
+}

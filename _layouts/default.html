@@ -26,6 +26,7 @@
 
   {% if page.tools_module or page.tools_index or page.resource_index %}<script src="{{ '/assets/js/whispersbio-tabs.js' | relative_url }}" defer></script>{% endif %}
 <script src="{{ '/assets/js/whispersbio-docs.js' | relative_url }}" defer></script>
+{% if page.resource_index or page.reference_article %}<link rel="stylesheet" href="{{ '/assets/css/resources-hub.css' | relative_url }}">{% endif %}
 </head>
 
 
@@ -102,7 +103,7 @@
 
         <a href="{{ '/resources/' | relative_url }}"
 
-           {% if page.url == '/resources/' %}aria-current="page"{% endif %}>
+           {% if page.url contains '/resources/' %}aria-current="page"{% endif %}>
 
           RESOURCES
 

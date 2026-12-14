@@ -1,0 +1,13 @@
+{%- assign resource_path = include.path | downcase -%}
+{%- assign resource_key = include.path -%}{%- assign resource_meta = site.data.resource_files[resource_key] -%}
+{%- assign resource_ext = include.ext | downcase -%}
+{%- if resource_meta.category -%}{{- resource_meta.category -}}
+{%- elsif resource_path contains "/assets/resources/skills/" -%}skills
+{%- elsif resource_path contains "/assets/resources/environments/" or resource_path contains "/conda-lock" or resource_path contains "/environment.yml" or resource_path contains "/environment.yaml" -%}environments
+{%- elsif resource_path contains "/assets/resources/documents/" -%}documents
+{%- elsif resource_path contains "/assets/resources/software/" or resource_path contains "/whispersbior_" or resource_path contains "/whispersbio-" -%}software
+{%- elsif resource_path contains "/assets/resources/data/" -%}data
+{%- elsif resource_ext == ".pdf" or resource_ext == ".docx" or resource_ext == ".doc" or resource_ext == ".pptx" or resource_ext == ".xlsx" or resource_ext == ".md" -%}documents
+{%- elsif resource_ext == ".whl" or resource_ext == ".r" or resource_ext == ".py" or resource_ext == ".sh" or resource_ext == ".bash" or resource_ext == ".ipynb" -%}software
+{%- elsif resource_ext == ".csv" or resource_ext == ".tsv" or resource_ext == ".json" or resource_ext == ".yaml" or resource_ext == ".yml" or resource_ext == ".toml" or resource_ext == ".ini" or resource_ext == ".cfg" or resource_ext == ".conf" or resource_ext == ".gtf" or resource_ext == ".gff" or resource_ext == ".bed" or resource_ext == ".fasta" or resource_ext == ".fa" -%}data
+{%- else -%}other{%- endif -%}
