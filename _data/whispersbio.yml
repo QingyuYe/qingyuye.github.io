@@ -8,8 +8,8 @@ packages:
   url: /assets/resources/WhispersBioR_0.2.0.tar.gz
   guide: /tools/r/
   description: 注释映射、富集计算与单细胞分析辅助函数
-  sha256: b77700d88d45076fbdc9ceb71ccd69c6c576d1023cb7b2cd790256e34961f049
-  size: 178.2 KB
+  sha256: cba6fa73911988d8baa7664678e7de1cb8b90ecdccc8748cd3549d987c2f1d46
+  size: 178.9 KB
 - name: whispersbio
   language: Python
   version: 0.2.0
@@ -17,7 +17,7 @@ packages:
   url: /assets/resources/whispersbio-0.2.0-py3-none-any.whl
   guide: /tools/python/
   description: 注释表处理、表型统计、结果展示及上游接口
-  sha256: 82f07db15ee7b863c45e6e6db310a39c50933a4db3fa60ba5357275bf588495e
+  sha256: 3cd265bc819ff6536052efa288f06b3b73fd89526d01b911457168f19218d267
   size: 97.2 KB
 - name: whispersbio-bash
   language: Bash
@@ -26,8 +26,8 @@ packages:
   url: /assets/resources/whispersbio-bash-0.2.0.tar.gz
   guide: /tools/bash/
   description: 上游软件调用、Conda运行、Slurm提交及文件校验
-  sha256: e8ced8e65255e9118c248a5265d8b33b908c08a1a66f54fd8904584935de1b3c
-  size: 2.4 KB
+  sha256: 2b892cf18f20c68bf787a6d332783fbdcaf0ae669b030b379d296ac0c668203c
+  size: 2.5 KB
 modules:
 - language: r
   slug: catalog
@@ -59,6 +59,12 @@ modules:
   url: /tools/r/singlecell/
   count: 25
   summary: 围绕单细胞对象，处理输入、质量检查、细胞注释和结果提取。
+- language: r
+  slug: statistics
+  title: 统计与纵向表型
+  url: /tools/r/statistics/
+  count: 1
+  summary: 整理表型与纵向数据，执行分组比较、效应量、多重校正和结果展示。
 - language: r
   slug: trajectory
   title: 发育轨迹分析
@@ -135,7 +141,7 @@ modules:
   slug: upstream
   title: 上游计算与任务管理
   url: /tools/bash/upstream/
-  count: 10
+  count: 11
   summary: 构建上游软件命令，组织环境运行、任务提交及文件校验。
 languages:
 - id: r

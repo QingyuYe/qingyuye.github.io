@@ -1,7 +1,7 @@
 r:
 - version: 0.2.0
   date: '2026-12-14'
-  description: 新增按任务归并的298个函数变体；增加函数查询、详情和精确版本加载；保留原生GO/KEGG接口。
+  description: 新增按任务归并的299个函数变体，包含共同背景下的基因集合重叠Fisher检验；增加函数查询、详情和精确版本加载；保留原生GO/KEGG接口。
 - version: 0.1.0
   date: '2026-12-14'
   description: 建立注释映射、富集计算、结果处理和批量分析接口。
@@ -15,4 +15,4 @@ python:
 bash:
 - version: 0.2.0
   date: '2026-12-14'
-  description: 首次提供Bash包：Cell Ranger、DNBC4tools、CellBender、HISAT2、Conda、Slurm及校验清单。
+  description: 首次提供11个Bash函数：上游工具、Conda、Slurm、校验清单、路径与文本行数；count/to_abs分别归为wb_count_lines/wb_abspath。
