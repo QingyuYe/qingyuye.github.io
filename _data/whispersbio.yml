@@ -25,33 +25,60 @@ modules:
   url: /tools/gtf/
   language: Python
   summary: GTF/GTF.gz解析、属性展开和特征筛选
+  languages:
+  - python
 - title: 基因标识转换模块
   slug: mapping
   url: /tools/mapping/
   language: R · Python
   summary: Symbol、Ensembl、Entrez映射与重复基因处理
+  languages:
+  - r
+  - python
 - title: 富集计算模块
   slug: enrichment
   url: /tools/enrichment/
   language: R
   summary: GO/KEGG富集、背景集合及输入映射
+  languages:
+  - r
 - title: 富集结果整理模块
   slug: results
   url: /tools/results/
   language: R · Python
   summary: 结果读取、统计阈值筛选与分类选取
+  languages:
+  - r
+  - python
 - title: 富集分类绘图模块
   slug: plotting
   url: /tools/plotting/
   language: R · Python
   summary: GO/KEGG分类图及可继续编辑的图形对象
+  languages:
+  - r
+  - python
 - title: 批量任务模块
   slug: batch
   url: /tools/batch/
   language: R · Python
   summary: 基因集或结果文件批处理与任务清单
+  languages:
+  - r
+  - python
 - title: 外部软件调用模块
   slug: external
   url: /tools/external/
   language: Python
   summary: Cell Ranger、DNBC4tools、HISAT2命令接口
+  languages:
+  - python
+languages:
+- id: all
+  label: 全部模块
+- id: r
+  label: R
+- id: python
+  label: Python
+- id: bash
+  label: Bash

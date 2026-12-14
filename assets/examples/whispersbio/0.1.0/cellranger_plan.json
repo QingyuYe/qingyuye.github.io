@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "cellranger",
+    "count",
+    "--id",
+    "sample01",
+    "--transcriptome",
+    "reference",
+    "--fastqs",
+    "fastqs",
+    "--create-bam",
+    "true",
+    "--include-introns",
+    "true",
+    "--localcores",
+    "8",
+    "--localmem",
+    "32"
+  ],
+  "command": "cellranger count --id sample01 --transcriptome reference --fastqs fastqs --create-bam true --include-introns true --localcores 8 --localmem 32",
+  "dry_run": true
+}

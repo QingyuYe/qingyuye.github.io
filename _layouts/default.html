@@ -1,83 +1,84 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang | default: 'zh-CN' }}">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  {% seo %}
-
-  <link rel="icon" href="{{ '/logo.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
-  <link rel="alternate" type="application/rss+xml"
-        title="{{ site.title | escape }}"
-        href="{{ '/feed.xml' | relative_url }}">
-</head>
-
-<body>
-  <div class="site-shell">
-
-    <header class="site-header">
-      <div class="site-identity">
-        <a class="site-title" href="{{ '/' | relative_url }}">
-          {{ site.title | escape }}
-        </a>
-
-        <p class="site-description">
-          {{ site.description | escape }}
-        </p>
-      </div>
-
-      <nav class="top-nav" aria-label="Main navigation">
-        <a href="{{ '/' | relative_url }}"
-           {% if page.url == '/' %}aria-current="page"{% endif %}>
-          HOME
-        </a>
-
-        <a href="{{ '/about/' | relative_url }}"
-           {% if page.url == '/about/' %}aria-current="page"{% endif %}>
-          ABOUT
-        </a>
-
-        <a href="{{ '/tags/' | relative_url }}"
-           {% if page.url == '/tags/' %}aria-current="page"{% endif %}>
-          TAGS
-        </a>
-
-        <a href="{{ '/tools/' | relative_url }}"
-           {% if page.url contains '/tools/' %}aria-current="page"{% endif %}>
-          TOOLS
-        </a>
-
-        <a href="{{ '/resources/' | relative_url }}"
-           {% if page.url == '/resources/' %}aria-current="page"{% endif %}>
-          RESOURCES
-        </a>
-      </nav>
-    </header>
-
-    <div class="site-grid{% if page.hide_sidebar %} site-grid-single{% endif %}">
-
-      <main class="main-content">
-        {{ content }}
-      </main>
-
-      {% unless page.hide_sidebar %}
-        <aside class="sidebar">
-          {% include sidebar.html %}
-        </aside>
-      {% endunless %}
-
-    </div>
-
-    <footer class="site-footer">
-      <span>© {{ site.time | date: '%Y' }} {{ site.author }}</span>
-      <span>
-        <a href="{{ '/' | relative_url }}">Home</a>
-        ·
-        <a href="https://github.com/QingyuYe">GitHub</a>
-      </span>
-    </footer>
-
-  </div>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'zh-CN' }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  {% seo %}
+
+  <link rel="icon" href="{{ '/logo.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+  <link rel="alternate" type="application/rss+xml"
+        title="{{ site.title | escape }}"
+        href="{{ '/feed.xml' | relative_url }}">
+  {% if page.tools_module or page.tools_index %}<script src="{{ '/assets/js/whispersbio-tabs.js' | relative_url }}" defer></script>{% endif %}
+</head>
+
+<body>
+  <div class="site-shell">
+
+    <header class="site-header">
+      <div class="site-identity">
+        <a class="site-title" href="{{ '/' | relative_url }}">
+          {{ site.title | escape }}
+        </a>
+
+        <p class="site-description">
+          {{ site.description | escape }}
+        </p>
+      </div>
+
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}"
+           {% if page.url == '/' %}aria-current="page"{% endif %}>
+          HOME
+        </a>
+
+        <a href="{{ '/about/' | relative_url }}"
+           {% if page.url == '/about/' %}aria-current="page"{% endif %}>
+          ABOUT
+        </a>
+
+        <a href="{{ '/tags/' | relative_url }}"
+           {% if page.url == '/tags/' %}aria-current="page"{% endif %}>
+          TAGS
+        </a>
+
+        <a href="{{ '/tools/' | relative_url }}"
+           {% if page.url contains '/tools/' %}aria-current="page"{% endif %}>
+          TOOLS
+        </a>
+
+        <a href="{{ '/resources/' | relative_url }}"
+           {% if page.url == '/resources/' %}aria-current="page"{% endif %}>
+          RESOURCES
+        </a>
+      </nav>
+    </header>
+
+    <div class="site-grid{% if page.hide_sidebar %} site-grid-single{% endif %}">
+
+      <main class="main-content">
+        {{ content }}
+      </main>
+
+      {% unless page.hide_sidebar %}
+        <aside class="sidebar">
+          {% include sidebar.html %}
+        </aside>
+      {% endunless %}
+
+    </div>
+
+    <footer class="site-footer">
+      <span>© {{ site.time | date: '%Y' }} {{ site.author }}</span>
+      <span>
+        <a href="{{ '/' | relative_url }}">Home</a>
+        ·
+        <a href="https://github.com/QingyuYe">GitHub</a>
+      </span>
+    </footer>
+
+  </div>
+</body>
+</html>

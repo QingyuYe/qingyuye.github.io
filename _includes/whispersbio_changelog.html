@@ -1,0 +1,9 @@
+<ol class="tools-changelog">
+{% for entry in site.data.whispersbio_changelog.entries %}{% if include.limit == nil or forloop.index <= include.limit %}
+  <li id="update-{{ entry.id }}"><div class="changelog-meta"><time datetime="{{ entry.date }}">{{ entry.date }}</time><span>v{{ entry.version }}</span><span class="type-badge">{{ entry.scope | escape }}</span></div><h3>{{ entry.title | escape }}</h3>
+    {% if entry.added %}<h4>新增</h4><ul>{% for item in entry.added %}<li>{{ item | escape }}</li>{% endfor %}</ul>{% endif %}
+    {% if entry.changed %}<h4>调整</h4><ul>{% for item in entry.changed %}<li>{{ item | escape }}</li>{% endfor %}</ul>{% endif %}
+    {% if entry.fixed %}<h4>修复</h4><ul>{% for item in entry.fixed %}<li>{{ item | escape }}</li>{% endfor %}</ul>{% endif %}
+  </li>
+{% endif %}{% endfor %}
+</ol>

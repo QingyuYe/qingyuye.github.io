@@ -1,0 +1,620 @@
+gtf:
+  title: GTF注释解析模块
+  tabs:
+  - id: overview
+    label: 功能说明
+    content: "## 模块职责\r\n\r\n从GTF读取基因组注释，按特征筛选并展开属性，返回可复用表格。\r\n\r\n新接口`read_gtf()`只返回DataFrame，不创建数据库或输出文件。支持普通及gzip GTF，保留原始记录，坐标保持GTF的1-based闭区间。重复属性键使用分号连接；属性列不得与固定列冲突。旧入口额外导出CSV。\r\
+      \n\r\n\r\n\r\n原函数基于gffutils创建并删除固定名称SQLite数据库；新版直接逐行解析，不再推断或合并具有相同ID的记录。因此记录数按输入行计算。"
+  - id: api
+    label: 函数参数
+    content: "## Python函数接口\r\n\r\n### `read_gtf`\r\n\r\n`read_gtf(path, feature_type='all', include_attributes=True, columns=None)`\r\
+      \n\r\nRead plain/gzipped GTF into a DataFrame; retain 1-based inclusive coordinates.\r\n\r\nAttributes are expanded\
+      \ into columns; repeated keys are joined with semicolons.\r\nInput rows are retained, without inferring or merging gene/transcript\
+      \ records.\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `path` | `必填` | 输入或输出文件路径；支持Path对象。 |\r\n| `feature_type`\
+      \ | `'all'` | GTF特征类型；all保留所有记录，gene/transcript/exon等按第三列筛选。 |\r\n| `include_attributes` | `True` | 是否将GTF属性展开为独立列。\
+      \ |\r\n| `columns` | `None` | 要保留的列；未知列报错。 |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n### `fromGTF_to_dataframe`\r\n\r\n`fromGTF_to_dataframe(GTF_path,\
+      \ result_path='.', feature_type='all', include_attributes=True, col=None)`\r\n\r\nLegacy GTF export; no longer creates\
+      \ or deletes a fixed SQLite file.\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `GTF_path` | `必填` | 旧入口的GTF输入路径。\
+      \ |\r\n| `result_path` | `'.'` | 旧入口的导出目录，写出gtf_full_features.csv。 |\r\n| `feature_type` | `'all'` | GTF特征类型；all保留所有记录，gene/transcript/exon等按第三列筛选。\
+      \ |\r\n| `include_attributes` | `True` | 是否将GTF属性展开为独立列。 |\r\n| `col` | `None` | 旧入口的保留列；无效列警告并忽略。 |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。"
+  - id: examples
+    label: 使用示例
+    content: '## 读取GTF中的gene记录
+
+
+      ```python
+
+      from whispersbio import read_gtf
+
+      genes = read_gtf("reference_demo.gtf", feature_type="gene", columns=["seqid", "feature_type", "start", "end", "gene_id",
+      "gene_name"])
+
+      print(genes)
+
+      ```
+
+      '
+  - id: demo
+    label: 演示结果
+    content: '## 输入与输出
+
+
+      教学GTF含2条gene记录和1条exon记录；按gene筛选后保留以下两行。
+
+
+      | seqid | feature_type | start | end | gene_id | gene_name |
+
+      | --- | --- | --- | --- | --- | --- |
+
+      | chr1 | gene | 1 | 100 | g1 | GENE_A |
+
+      | chr2 | gene | 201 | 350 | g2 | GENE_B |
+
+
+
+      下载：[输入GTF](/assets/examples/whispersbio/0.1.0/reference_demo.gtf) · [输出表](/assets/examples/whispersbio/0.1.0/gtf_result.csv)'
+mapping:
+  title: 基因标识转换模块
+  tabs:
+  - id: overview
+    label: 功能说明
+    content: "## 模块职责\r\n\r\n处理Ensembl、Symbol、Entrez等标识及映射歧义，保留可审计结果。\r\n\r\nPython的`map_gene_names()`返回`MappingResult`，包含`data`、`mapping`、`unmapped`、`duplicates`四个表。重复目标基因可以保留、取首行或按显式数值列总和选代表行，不直接修改输入。来源ID一对多默认报错，可显式选择first。旧入口返回转换后DataFrame。\r\
+      \n\r\nR的`load_orgdb()`返回明确选定的OrgDb；`map_gene_ids()`返回来源/目标两列表，保留一对多映射，无匹配时目标为NA。AnnotationHub必须明确选择资源编号。\r\n\r\n\r\n\
+      \r\n\r\n\r\n表达矩阵不能默认因同名基因直接求和或删行；应根据来源ID关系明确指定处理方式。"
+  - id: api
+    label: 函数参数
+    content: "## Python函数接口\r\n\r\n### `map_gene_names`\r\n\r\n`map_gene_names(data, column, mapping, source='gene_id', target='gene_name',\
+      \ duplicates='keep', unmapped='keep', value_columns=None, mapping_policy='error')`\r\n\r\nMap one data column without\
+      \ modifying the input.\r\n\r\nduplicates: keep/first/max_sum; unmapped: keep/drop/error.\r\nmapping_policy: error/first\
+      \ for one source mapping to multiple targets.\r\nmax_sum selects by explicit numeric value_columns, or all numeric columns.\r\
+      \n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `data` | `必填` | 输入DataFrame；函数内部复制，不修改原对象。 |\r\n| `column` | `必填`\
+      \ | 输入数据中待转换的基因列。 |\r\n| `mapping` | `必填` | 映射表DataFrame或CSV路径。 |\r\n| `source` | `'gene_id'` | 映射表中的来源标识列。 |\r\n| `target`\
+      \ | `'gene_name'` | 映射表中的目标标识列。 |\r\n| `duplicates` | `'keep'` | 转换后同名基因处理：keep、first或max_sum。 |\r\n| `unmapped` | `'keep'`\
+      \ | 无映射处理：keep、drop或error。 |\r\n| `value_columns` | `None` | max_sum选择保留行时使用的数值列；建议显式指定表达量列。 |\r\n| `mapping_policy`\
+      \ | `'error'` | 来源ID一对多时采用error或显式first。 |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n### `GeneName_Trans`\r\n\r\n`GeneName_Trans(df,\
+      \ oldName, map_df, Genefrom='gene_id', Geneto='gene_name', Delete_duplicates=False, outname=None, dup_outname=None)`\r\
+      \n\r\nLegacy mapping returns a DataFrame; duplicate mappings use the first match explicitly.\r\n\r\n| 参数 | 默认值 | 说明\
+      \ |\r\n| --- | --- | --- |\r\n| `df` | `必填` | 输入DataFrame。 |\r\n| `oldName` | `必填` | 旧入口的待转换基因列。 |\r\n| `map_df` | `必填`\
+      \ | 旧入口的映射表或CSV路径。 |\r\n| `Genefrom` | `'gene_id'` | 映射来源列。 |\r\n| `Geneto` | `'gene_name'` | 映射目标列。 |\r\n| `Delete_duplicates`\
+      \ | `False` | 是否按数值总和选取同名基因代表行。 |\r\n| `outname` | `None` | 可选转换数据CSV路径或文件名前缀。 |\r\n| `dup_outname` | `None` | 可选重复基因明细CSV路径。\
+      \ |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n## R函数接口\r\n\r\n### `load_orgdb`\r\n\r\n`load_orgdb(package = NULL, hub_id = NULL)`\r\
+      \n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `package` | `NULL` | 明确指定的已安装OrgDb包名。 |\r\n| `hub_id` | `NULL` |\
+      \ 一个明确的AnnotationHub资源编号，例如AH加数字；与package二选一。 |\r\n\r\n### `map_gene_ids`\r\n\r\n`map_gene_ids(genes, org_db, from_type\
+      \ = \"SYMBOL\", to_type = \"ENTREZID\", drop_unmapped = FALSE)`\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n\
+      | `genes` | `必填` | 基因标识向量；应与key_type/from_type一致。 |\r\n| `org_db` | `必填` | 已安装OrgDb包名，或已经加载的OrgDb对象。 |\r\n| `from_type`\
+      \ | `\"SYMBOL\"` | 来源注释标识类型，例如SYMBOL、ENSEMBL或ENTREZID。 |\r\n| `to_type` | `\"ENTREZID\"` | 目标注释标识类型；保留一对多映射。 |\r\n|\
+      \ `drop_unmapped` | `FALSE` | 是否移除目标ID为NA的行。 |"
+  - id: examples
+    label: 使用示例
+    content: '## 同名目标基因保留表达量较大的代表行
+
+
+      ```python
+
+      import pandas as pd
+
+      from whispersbio import map_gene_names
+
+      expression = pd.read_csv("mapping_input.csv")
+
+      mapping = pd.read_csv("mapping_table.csv")
+
+      result = map_gene_names(expression, "gene", mapping, duplicates="max_sum", value_columns=["sample1"])
+
+      print(result.data)
+
+      print(result.unmapped)
+
+      ```
+
+
+      ## R中的Symbol到Entrez转换
+
+
+      ```r
+
+      library(WhispersBioR)
+
+      db <- load_orgdb("org.Hs.eg.db")
+
+      map_gene_ids(c("TP53", "BRCA1", "EGFR"), db)
+
+      ```
+
+      '
+  - id: demo
+    label: 演示结果
+    content: '## 输入表
+
+
+      | gene | sample1 |
+
+      | --- | --- |
+
+      | g1 | 5 |
+
+      | g2 | 8 |
+
+      | g3 | 3 |
+
+      | missing | 2 |
+
+
+
+      ## 转换结果
+
+
+      `g1`和`g2`映射到同一目标，max_sum保留sample1较大的g2；未映射项按keep保留。
+
+
+      | gene | sample1 |
+
+      | --- | --- |
+
+      | GENE_A | 8 |
+
+      | GENE_B | 3 |
+
+      | missing | 2 |
+
+
+
+      未映射行：
+
+
+      | gene |
+
+      | --- |
+
+      | missing |
+
+
+
+      下载：[输入数据](/assets/examples/whispersbio/0.1.0/mapping_input.csv) · [映射表](/assets/examples/whispersbio/0.1.0/mapping_table.csv)
+      · [输出数据](/assets/examples/whispersbio/0.1.0/mapping_result.csv)'
+enrichment:
+  title: 富集计算模块
+  tabs:
+  - id: overview
+    label: 功能说明
+    content: "## 模块职责\r\n\r\n在R中执行GO和KEGG过度代表分析，并记录输入与背景映射。\r\n\r\n`enrich_go()`和`enrich_kegg()`返回clusterProfiler的`enrichResult`，底层无结果时可返回NULL。`run_enrichment()`返回`mapping`、`universe_mapping`、`GO`、`KEGG`。基因和背景使用一致的来源标识；一对多映射保留在审计表，送入计算的Entrez\
+      \ ID去重。\r\n\r\n默认收集较完整结果：`pvalue_cutoff=1`、`qvalue_cutoff=1`，BH校正，基因集大小10–500；展示阈值由结果整理模块单独控制。实际可检验范围仍受底层引擎的注释和缺失q值处理影响。默认GO\
+      \ ontology为ALL，KEGG输入格式为ncbi-geneid。\r\n\r\n\r\n\r\nGO使用已安装OrgDb；KEGG根据clusterProfiler配置访问相应资源。未设置代理、账号或服务器固定路径。旧脚本中的`Speciesname`未定义及AnnotationHub查询结果选择不明确，在新接口中改为显式参数。"
+  - id: api
+    label: 函数参数
+    content: "## R函数接口\r\n\r\n### `enrich_go`\r\n\r\n`enrich_go(genes, org_db, key_type = \"ENTREZID\", universe = NULL, ontology\
+      \ = \"ALL\", pvalue_cutoff = 1, qvalue_cutoff = 1, p_adjust_method = \"BH\", min_size = 10L, max_size = 500L, readable\
+      \ = TRUE)`\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `genes` | `必填` | 基因标识向量；应与key_type/from_type一致。 |\r\n\
+      | `org_db` | `必填` | 已安装OrgDb包名，或已经加载的OrgDb对象。 |\r\n| `key_type` | `\"ENTREZID\"` | 输入基因及背景所用的标识类型；GO为OrgDb键，KEGG为其支持的标识格式。\
+      \ |\r\n| `universe` | `NULL` | 实际可测试基因背景；必须与输入标识类型一致。NULL使用底层注释背景。 |\r\n| `ontology` | `\"ALL\"` | GO类别：ALL、BP、CC或MF。\
+      \ |\r\n| `pvalue_cutoff` | `1` | 传给富集引擎的P值阈值。 |\r\n| `qvalue_cutoff` | `1` | 传给富集引擎的q值阈值。 |\r\n| `p_adjust_method` |\
+      \ `\"BH\"` | 传给富集引擎的多重检验校正方法。 |\r\n| `min_size` | `10L` | 纳入检验的基因集合大小下限。 |\r\n| `max_size` | `500L` | 纳入检验的基因集合大小上限。\
+      \ |\r\n| `readable` | `TRUE` | GO结果是否转换为可读基因符号。 |\r\n\r\n### `enrich_kegg`\r\n\r\n`enrich_kegg(genes, organism, key_type\
+      \ = \"ncbi-geneid\", universe = NULL, pvalue_cutoff = 1, qvalue_cutoff = 1, p_adjust_method = \"BH\", min_size = 10L,\
+      \ max_size = 500L)`\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `genes` | `必填` | 基因标识向量；应与key_type/from_type一致。\
+      \ |\r\n| `organism` | `必填` | KEGG物种代码；例如hsa、mmu、mcc。 |\r\n| `key_type` | `\"ncbi-geneid\"` | 输入基因及背景所用的标识类型；GO为OrgDb键，KEGG为其支持的标识格式。\
+      \ |\r\n| `universe` | `NULL` | 实际可测试基因背景；必须与输入标识类型一致。NULL使用底层注释背景。 |\r\n| `pvalue_cutoff` | `1` | 传给富集引擎的P值阈值。 |\r\n\
+      | `qvalue_cutoff` | `1` | 传给富集引擎的q值阈值。 |\r\n| `p_adjust_method` | `\"BH\"` | 传给富集引擎的多重检验校正方法。 |\r\n| `min_size` | `10L`\
+      \ | 纳入检验的基因集合大小下限。 |\r\n| `max_size` | `500L` | 纳入检验的基因集合大小上限。 |\r\n\r\n### `run_enrichment`\r\n\r\n`run_enrichment(genes,\
+      \ org_db, organism = NULL, from_type = \"SYMBOL\", universe = NULL, run_go = TRUE, run_kegg = TRUE, ...)`\r\n\r\n| 参数\
+      \ | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `genes` | `必填` | 基因标识向量；应与key_type/from_type一致。 |\r\n| `org_db` | `必填` |\
+      \ 已安装OrgDb包名，或已经加载的OrgDb对象。 |\r\n| `organism` | `NULL` | KEGG物种代码；例如hsa、mmu、mcc。 |\r\n| `from_type` | `\"SYMBOL\"` |\
+      \ 来源注释标识类型，例如SYMBOL、ENSEMBL或ENTREZID。 |\r\n| `universe` | `NULL` | 实际可测试基因背景；必须与输入标识类型一致。NULL使用底层注释背景。 |\r\n| `run_go`\
+      \ | `TRUE` | 是否执行GO。 |\r\n| `run_kegg` | `TRUE` | 是否执行KEGG。 |\r\n| `...` | `必填` | 传递到下层富集函数的公共参数；具体见函数说明。 |"
+  - id: examples
+    label: 使用示例
+    content: '## 使用明确背景进行GO分析
+
+
+      ```r
+
+      library(WhispersBioR)
+
+      db <- load_orgdb("org.Hs.eg.db")
+
+      genes <- read.csv("go_genes.csv")$ENTREZID
+
+      background <- read.csv("go_background.csv")$ENTREZID
+
+      result <- enrich_go(genes, db, universe=background, min_size=1L)
+
+      head(as.data.frame(result))
+
+      ```
+
+
+      这里的`min_size=1`用于演示小规模输入；实际分析按研究设计设置集合大小。此示例仅执行本地GO，KEGG接口参数见“函数参数”选项卡。
+
+      '
+  - id: demo
+    label: 演示结果
+    content: '## 本地GO计算结果
+
+
+      本例为公开注释上的教学运行，使用9个预设Entrez ID和1007个背景ID；OrgDb版本为3.22.0。共有1103个返回条目，以下展示前5项。
+
+
+      | ID | Description | pvalue | p.adjust | Count |
+
+      | --- | --- | --- | --- | --- |
+
+      | GO:0006281 | DNA repair | 1.273e-13 | 1.013e-10 | 9 |
+
+      | GO:0006302 | double-strand break repair | 2.335e-13 | 1.013e-10 | 8 |
+
+      | GO:0006259 | DNA metabolic process | 2e-11 | 5.785e-09 | 9 |
+
+      | GO:0006974 | DNA damage response | 6.665e-11 | 1.446e-08 | 9 |
+
+      | GO:0006310 | DNA recombination | 1.188e-10 | 2.062e-08 | 7 |
+
+
+
+      下载：[输入基因](/assets/examples/whispersbio/0.1.0/go_genes.csv) · [背景基因](/assets/examples/whispersbio/0.1.0/go_background.csv)
+      · [示例结果](/assets/examples/whispersbio/0.1.0/go_demo.csv)
+
+
+      这里展示输入与计算接口，条目的统计值不作为任何研究结论。'
+results:
+  title: 富集结果整理模块
+  tabs:
+  - id: overview
+    label: 功能说明
+    content: "## 模块职责\r\n\r\n读取现有结果表，区分原始P、校正P与q值，筛选并选取代表条目。\r\n\r\nPython返回DataFrame，分类选择返回“分类名→DataFrame”字典；R返回data.frame，写出函数仅负责UTF-8\
+      \ CSV。结果文件须含ID与Description，启用的统计阈值必须有对应列。\r\n\r\n新接口默认`padj=0.05`，原始P和q值过滤关闭。None/NULL关闭该项；q值过滤启用时，缺失q值不通过。函数不会重算P值。分类先按条目频数选取，再按score升序选每类前n条。\r\
+      \n\r\n\r\n\r\nPython文本表自动识别逗号/制表符，避免原始文件扩展名为txt但内容为CSV时误读。"
+  - id: api
+    label: 函数参数
+    content: "## Python函数接口\r\n\r\n### `read_enrichment`\r\n\r\n`read_enrichment(table)`\r\n\r\nRead a CSV/TSV or copy a DataFrame;\
+      \ require ID and Description columns.\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `table` | `必填` | DataFrame或CSV/TSV结果文件；文本文件自动识别逗号或制表符。\
+      \ |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n### `filter_enrichment`\r\n\r\n`filter_enrichment(table, pvalue=None, padj=0.05,\
+      \ qvalue=None)`\r\n\r\nFilter existing statistical columns; None disables that filter, without recomputing P values.\r\
+      \n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `table` | `必填` | DataFrame或CSV/TSV结果文件；文本文件自动识别逗号或制表符。 |\r\n| `pvalue`\
+      \ | `None` | 原始P筛选上限；None/NULL不启用。 |\r\n| `padj` | `0.05` | p.adjust筛选上限；None/NULL不启用。 |\r\n| `qvalue` | `None` | qvalue筛选上限；None/NULL不启用；启用时缺失q值不通过。\
+      \ |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n### `select_categories`\r\n\r\n`select_categories(table, category='category', categories=None,\
+      \ n_categories=5, n_pathways=10, score='p.adjust')`\r\n\r\nSelect categories by frequency, then pathways by ascending\
+      \ statistical score.\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `table` | `必填` | DataFrame或CSV/TSV结果文件；文本文件自动识别逗号或制表符。\
+      \ |\r\n| `category` | `'category'` | KEGG分类列：category或subcategory。 |\r\n| `categories` | `None` | 指定分类名称或列表；None时按频数选前n_categories个。\
+      \ |\r\n| `n_categories` | `5` | 自动选择的分类数量。 |\r\n| `n_pathways` | `10` | 每类最多展示的通路数量。 |\r\n| `score` | `'p.adjust'` |\
+      \ 排序及-log10绘图的统计列；pvalue、p.adjust或qvalue等概率列。 |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n## R函数接口\r\n\r\n### `filter_enrichment`\r\
+      \n\r\n`filter_enrichment(result, pvalue = NULL, padj = 0.05, qvalue = NULL)`\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | ---\
+      \ | --- |\r\n| `result` | `必填` | 已有结果表或clusterProfiler对象。 |\r\n| `pvalue` | `NULL` | 原始P筛选上限；None/NULL不启用。 |\r\n| `padj`\
+      \ | `0.05` | p.adjust筛选上限；None/NULL不启用。 |\r\n| `qvalue` | `NULL` | qvalue筛选上限；None/NULL不启用；启用时缺失q值不通过。 |\r\n\r\n###\
+      \ `write_enrichment`\r\n\r\n`write_enrichment(result, path)`\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `result`\
+      \ | `必填` | 已有结果表或clusterProfiler对象。 |\r\n| `path` | `必填` | 输入或输出文件路径；支持Path对象。 |"
+  - id: examples
+    label: 使用示例
+    content: '## 区分校正P值和q值筛选
+
+
+      ```python
+
+      from whispersbio import read_enrichment, filter_enrichment
+
+      result = read_enrichment("enrichment_demo.csv")
+
+      selected = filter_enrichment(result, padj=0.05, qvalue=None)
+
+      print(selected[["ID", "Description", "p.adjust"]])
+
+      ```
+
+
+      ```r
+
+      result <- read.csv("enrichment_demo.csv", check.names=FALSE)
+
+      WhispersBioR::filter_enrichment(result, padj=0.05)
+
+      ```
+
+      '
+  - id: demo
+    label: 演示结果
+    content: '## 筛选结果
+
+
+      演示输入有4行，按p.adjust≤0.05保留3行；未重新计算P值。
+
+
+      | ID | Description | pvalue | p.adjust | qvalue |
+
+      | --- | --- | --- | --- | --- |
+
+      | demo01 | DNA repair | 0.0001 | 0.002 | 0.001 |
+
+      | demo02 | Protein processing | 0.001 | 0.01 | 0.008 |
+
+      | demo03 | Cell adhesion | 0.004 | 0.03 | 0.02 |
+
+
+
+      下载：[输入表](/assets/examples/whispersbio/0.1.0/enrichment_demo.csv) · [筛选表](/assets/examples/whispersbio/0.1.0/filtered_enrichment.csv)'
+plotting:
+  title: 富集分类绘图模块
+  tabs:
+  - id: overview
+    label: 功能说明
+    content: "## 模块职责\r\n\r\n将GO本体或KEGG分类转换为返回图形对象的独立可视化函数。\r\n\r\nPython新接口返回`PlotResult`：`filtered`、`selected`、`figures`、`files`。默认不写文件，提供outdir才导出选中表及PDF/PNG。GO按BP/CC/MF，KEGG按category/subcategory；可额外返回合并图。使用完图形后可由调用方关闭。\r\
+      \n\r\nR返回ggplot对象，由调用方决定保存路径与尺寸。全部新绘图使用Arial regular、6pt；Python在局部rc_context中设置样式，不修改会话全局风格。运行环境需提供Arial字体。\r\n\r\n\
+      score绘制为-log10，0概率以浮点最小正值截断，保证有限坐标；缺失score不显示。空筛选返回空Python图集合，R绘图函数明确报出无条目。\r\n\r\n\r\n\r\n旧入口保留`pcut=0.05,padjcut=1,qcut=1,credence=\"\
+      pvalue\"`。与新接口默认校正P筛选不同，调用时应明确选择口径。"
+  - id: api
+    label: 函数参数
+    content: "## Python函数接口\r\n\r\n### `plot_go_categories`\r\n\r\n`plot_go_categories(table, n_pathways=10, score='p.adjust',\
+      \ pvalue=None, padj=0.05, qvalue=None, outdir=None)`\r\n\r\nReturn separate GO BP/CC/MF plots and selected tables.\r\
+      \n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `table` | `必填` | DataFrame或CSV/TSV结果文件；文本文件自动识别逗号或制表符。 |\r\n| `n_pathways`\
+      \ | `10` | 每类最多展示的通路数量。 |\r\n| `score` | `'p.adjust'` | 排序及-log10绘图的统计列；pvalue、p.adjust或qvalue等概率列。 |\r\n| `pvalue`\
+      \ | `None` | 原始P筛选上限；None/NULL不启用。 |\r\n| `padj` | `0.05` | p.adjust筛选上限；None/NULL不启用。 |\r\n| `qvalue` | `None` | qvalue筛选上限；None/NULL不启用；启用时缺失q值不通过。\
+      \ |\r\n| `outdir` | `None` | 可选输出目录；None/NULL时保留内存结果。 |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n### `plot_kegg_categories`\r\
+      \n\r\n`plot_kegg_categories(table, category='category', categories=None, n_categories=5, n_pathways=10, score='p.adjust',\
+      \ pvalue=None, padj=0.05, qvalue=None, outdir=None, combined=True)`\r\n\r\nReturn KEGG category plots and selected tables;\
+      \ write files only if outdir is given.\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `table` | `必填` | DataFrame或CSV/TSV结果文件；文本文件自动识别逗号或制表符。\
+      \ |\r\n| `category` | `'category'` | KEGG分类列：category或subcategory。 |\r\n| `categories` | `None` | 指定分类名称或列表；None时按频数选前n_categories个。\
+      \ |\r\n| `n_categories` | `5` | 自动选择的分类数量。 |\r\n| `n_pathways` | `10` | 每类最多展示的通路数量。 |\r\n| `score` | `'p.adjust'` |\
+      \ 排序及-log10绘图的统计列；pvalue、p.adjust或qvalue等概率列。 |\r\n| `pvalue` | `None` | 原始P筛选上限；None/NULL不启用。 |\r\n| `padj` | `0.05`\
+      \ | p.adjust筛选上限；None/NULL不启用。 |\r\n| `qvalue` | `None` | qvalue筛选上限；None/NULL不启用；启用时缺失q值不通过。 |\r\n| `outdir` | `None`\
+      \ | 可选输出目录；None/NULL时保留内存结果。 |\r\n| `combined` | `True` | 是否额外生成KEGG分类合并图。 |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n### `process_GO_category`\r\
+      \n\r\n`process_GO_category(GOfile, pcut=0.05, padjcut=1, qcut=1, n_pathway=10, credence='pvalue', outdir='GO_barplot')`\r\
+      \n\r\nLegacy GO parameters; now returns PlotResult.\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `GOfile` |\
+      \ `必填` | GO结果文件。 |\r\n| `pcut` | `0.05` | 旧接口原始P阈值。 |\r\n| `padjcut` | `1` | 旧接口校正P阈值。 |\r\n| `qcut` | `1` | 旧接口q值阈值。\
+      \ |\r\n| `n_pathway` | `10` | 旧接口每类通路数。 |\r\n| `credence` | `'pvalue'` | 旧接口的排序和-log10绘图统计列。 |\r\n| `outdir` | `'GO_barplot'`\
+      \ | 可选输出目录；None/NULL时保留内存结果。 |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n### `process_KEGG_category`\r\n\r\n`process_KEGG_category(KEGGfile,\
+      \ pcut=0.05, padjcut=1, qcut=1, cat='category', specified=None, n_cat=5, n_pathway=10, credence='pvalue', outdir='KEGG_barplot_by_category')`\r\
+      \n\r\nLegacy KEGG parameters; now returns PlotResult as well as writing files.\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | ---\
+      \ | --- |\r\n| `KEGGfile` | `必填` | KEGG结果文件。 |\r\n| `pcut` | `0.05` | 旧接口原始P阈值。 |\r\n| `padjcut` | `1` | 旧接口校正P阈值。 |\r\
+      \n| `qcut` | `1` | 旧接口q值阈值。 |\r\n| `cat` | `'category'` | 旧接口KEGG分类列。 |\r\n| `specified` | `None` | 旧接口指定分类。 |\r\n|\
+      \ `n_cat` | `5` | 旧接口自动分类数。 |\r\n| `n_pathway` | `10` | 旧接口每类通路数。 |\r\n| `credence` | `'pvalue'` | 旧接口的排序和-log10绘图统计列。\
+      \ |\r\n| `outdir` | `'KEGG_barplot_by_category'` | 可选输出目录；None/NULL时保留内存结果。 |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n## R函数接口\r\
+      \n\r\n### `plot_enrichment`\r\n\r\n`plot_enrichment(result, score = \"p.adjust\", top = 10L, pvalue = NULL, padj = 0.05,\
+      \ qvalue = NULL)`\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `result` | `必填` | 已有结果表或clusterProfiler对象。 |\r\
+      \n| `score` | `\"p.adjust\"` | 排序及-log10绘图的统计列；pvalue、p.adjust或qvalue等概率列。 |\r\n| `top` | `10L` | R图中最多展示的条目数。 |\r\n\
+      | `pvalue` | `NULL` | 原始P筛选上限；None/NULL不启用。 |\r\n| `padj` | `0.05` | p.adjust筛选上限；None/NULL不启用。 |\r\n| `qvalue` | `NULL`\
+      \ | qvalue筛选上限；None/NULL不启用；启用时缺失q值不通过。 |"
+  - id: examples
+    label: 使用示例
+    content: '## KEGG分类图
+
+
+      ```python
+
+      from whispersbio import plot_kegg_categories
+
+      result = plot_kegg_categories("enrichment_demo.csv", n_pathways=8, outdir="plots/KEGG")
+
+      print(result.selected.keys())
+
+      ```
+
+
+      ## GO的BP/CC/MF分图
+
+
+      ```python
+
+      from whispersbio import plot_go_categories
+
+      result = plot_go_categories("enrichment_demo.csv", outdir="plots/GO")
+
+      ```
+
+
+      ## R返回可继续编辑的ggplot
+
+
+      ```r
+
+      result <- read.csv("enrichment_demo.csv", check.names=FALSE)
+
+      figure <- WhispersBioR::plot_enrichment(result, top=8)
+
+      print(figure)
+
+      ```
+
+      '
+  - id: demo
+    label: 演示结果
+    content: '## 分类图示例
+
+
+      下图使用随包提供的教学数据，字体均为Arial regular、6pt。
+
+
+      ### KEGG分类图
+
+
+      ![KEGG教学示例](/assets/examples/whispersbio/0.1.0/kegg_demo.png)
+
+
+      ### GO BP分图
+
+
+      ![GO教学示例](/assets/examples/whispersbio/0.1.0/go_demo.png)
+
+
+      下载：[演示结果表](/assets/examples/whispersbio/0.1.0/enrichment_demo.csv)'
+batch:
+  title: 批量任务模块
+  tabs:
+  - id: overview
+    label: 功能说明
+    content: "## 模块职责\r\n\r\n按具名基因集合或结果文件批量调用模块函数，保留每项状态和输出位置。\r\n\r\nR接收具名基因列表，返回每项的status/result/error。Python扫描输入目录一级，按不同后缀识别GO/KEGG结果，分别写入每个任务下的GO和KEGG目录，并返回批处理清单DataFrame、写出batch_manifest.csv。\r\
+      \n\r\n默认遇错终止；启用continue_on_error后记录失败并继续。Python批处理在保存后关闭图形；共用参数与KEGG专用分类选项分开传递。\r\n\r\n\r\n\r\n旧批处理入口的自导入与固定sys.path已移除，改为包内相对导入。"
+  - id: api
+    label: 函数参数
+    content: "## Python函数接口\r\n\r\n### `batch_plot_enrichment`\r\n\r\n`batch_plot_enrichment(input_dir, output_dir, go_suffix='.All.GO.list.txt',\
+      \ kegg_suffix='.All.KEGG.list.to.symbl.txt', continue_on_error=False, kegg_options=None, **kwargs)`\r\n\r\nPlot matching\
+      \ files nonrecursively; GO/KEGG use separate output folders.\r\n\r\nCommon plot keyword arguments: n_pathways, score,\
+      \ pvalue, padj, qvalue.\r\nErrors raise by default; continue_on_error=True records failures in the manifest.\r\n\r\n\
+      | 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `input_dir` | `必填` | 扫描目录，只扫描当前一级。 |\r\n| `output_dir` | `必填` | 输出目录；Cell\
+      \ Ranger中对应--output-dir。 |\r\n| `go_suffix` | `'.All.GO.list.txt'` | 识别GO文件的后缀。 |\r\n| `kegg_suffix` | `'.All.KEGG.list.to.symbl.txt'`\
+      \ | 识别KEGG文件的后缀，须与GO后缀不同。 |\r\n| `continue_on_error` | `False` | 遇错后是否继续，并保存失败记录。 |\r\n| `kegg_options` | `None` | 仅传递给KEGG绘图的分类/合并图选项字典。\
+      \ |\r\n| `kwargs` | `必填` | 公共绘图参数：n_pathways、score、pvalue、padj、qvalue。 |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n### `from_foldfile_to_enrich_analysis`\r\
+      \n\r\n`from_foldfile_to_enrich_analysis(indir, go_suffix='.All.GO.list.txt', kegg_suffix='.All.KEGG.list.to.symbl.txt',\
+      \ outdir='Enrich_Results', pcut=0.05, padjcut=1, qcut=1, n_cat=5, n_pathway=10, credence='pvalue', cat='category', specified=None)`\r\
+      \n\r\nLegacy directory entry; forwards common and KEGG-specific selections separately.\r\n\r\n| 参数 | 默认值 | 说明 |\r\n\
+      | --- | --- | --- |\r\n| `indir` | `必填` | 旧接口输入目录。 |\r\n| `go_suffix` | `'.All.GO.list.txt'` | 识别GO文件的后缀。 |\r\n| `kegg_suffix`\
+      \ | `'.All.KEGG.list.to.symbl.txt'` | 识别KEGG文件的后缀，须与GO后缀不同。 |\r\n| `outdir` | `'Enrich_Results'` | 可选输出目录；None/NULL时保留内存结果。\
+      \ |\r\n| `pcut` | `0.05` | 旧接口原始P阈值。 |\r\n| `padjcut` | `1` | 旧接口校正P阈值。 |\r\n| `qcut` | `1` | 旧接口q值阈值。 |\r\n| `n_cat`\
+      \ | `5` | 旧接口自动分类数。 |\r\n| `n_pathway` | `10` | 旧接口每类通路数。 |\r\n| `credence` | `'pvalue'` | 旧接口的排序和-log10绘图统计列。 |\r\n\
+      | `cat` | `'category'` | 旧接口KEGG分类列。 |\r\n| `specified` | `None` | 旧接口指定分类。 |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n## R函数接口\r\
+      \n\r\n### `batch_enrichment`\r\n\r\n`batch_enrichment(gene_sets, org_db, organism = NULL, from_type = \"SYMBOL\", universe\
+      \ = NULL, outdir = NULL, continue_on_error = FALSE, ...)`\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `gene_sets`\
+      \ | `必填` | 具有唯一名称的基因向量列表。 |\r\n| `org_db` | `必填` | 已安装OrgDb包名，或已经加载的OrgDb对象。 |\r\n| `organism` | `NULL` | KEGG物种代码；例如hsa、mmu、mcc。\
+      \ |\r\n| `from_type` | `\"SYMBOL\"` | 来源注释标识类型，例如SYMBOL、ENSEMBL或ENTREZID。 |\r\n| `universe` | `NULL` | 实际可测试基因背景；必须与输入标识类型一致。NULL使用底层注释背景。\
+      \ |\r\n| `outdir` | `NULL` | 可选输出目录；None/NULL时保留内存结果。 |\r\n| `continue_on_error` | `FALSE` | 遇错后是否继续，并保存失败记录。 |\r\n\
+      | `...` | `必填` | 传递到下层富集函数的公共参数；具体见函数说明。 |"
+  - id: examples
+    label: 使用示例
+    content: '## 按文件后缀批量绘图
+
+
+      将示例文件放在`results/`目录，GO与KEGG后缀分别对应函数默认值。
+
+
+      ```python
+
+      from whispersbio import batch_plot_enrichment
+
+      manifest = batch_plot_enrichment("results", "plots", continue_on_error=True)
+
+      print(manifest[["kind", "status", "selected", "output"]])
+
+      ```
+
+
+      ## R按具名基因集合批处理
+
+
+      ```r
+
+      sets <- list(group_A=c("TP53", "BRCA1", "EGFR"), group_B=c("BRCA2", "RAD51"))
+
+      db <- WhispersBioR::load_orgdb("org.Hs.eg.db")
+
+      results <- WhispersBioR::batch_enrichment(sets, db, run_kegg=FALSE)
+
+      ```
+
+      '
+  - id: demo
+    label: 演示结果
+    content: '## 批处理完成清单
+
+
+      示例目录各包含一个GO和KEGG文件。函数按后缀识别任务，分别生成输出目录。
+
+
+      | input | kind | status | selected | output |
+
+      | --- | --- | --- | --- | --- |
+
+      | results/demo.All.GO.list.txt | GO | ok | 3 | plots/demo/GO |
+
+      | results/demo.All.KEGG.list.to.symbl.txt | KEGG | ok | 3 | plots/demo/KEGG |
+
+
+
+      下载：[GO输入文件](/assets/examples/whispersbio/0.1.0/demo.All.GO.list.txt) · [KEGG输入文件](/assets/examples/whispersbio/0.1.0/demo.All.KEGG.list.to.symbl.txt)
+      · [任务清单](/assets/examples/whispersbio/0.1.0/batch_manifest.csv)'
+external:
+  title: 外部软件调用模块
+  tabs:
+  - id: overview
+    label: 功能说明
+    content: "## 模块职责\r\n\r\n通过结构化参数生成和调用测序上游工具命令。\r\n\r\n本模块在Python包中提供接口，工具仍由调用者安装和运行。已对服务器现有Cell Ranger 9.0.1、DNBC4tools\
+      \ 2.1.3、HISAT2 2.1.0的本机帮助逐项核对。\r\n\r\n默认`dry_run=True`返回`CommandPlan(argv,cwd,expected_outputs)`。`plan.command`用于阅读；`plan.run(dry_run=False)`才真实执行。实际执行使用参数列表、shell=False，日志可追加到文件；非零退出码抛出CalledProcessError。不会自动安装软件、连接SSH或提交Slurm。\r\
+      \n\r\nCell Ranger count明确传入create-bam与include-introns。FASTQ列表顺序保留，双端读段数量校验。DNBC4tools不传expectcells时沿用工具默认值，HISAT2输出为SAM。资源参数是调用参数，不代表任何固定机器配置。\r\
+      \n\r\n\r\n\r\n外部命令在默认模式下不检查远端文件是否存在；真实执行依赖所在主机的路径、软件和数据。DNBC4tools输出布局依版本决定，因此未硬编码expected_outputs。\r\n\r\n参数依据：[Cell\
+      \ Ranger 9官方命令参考](https://www.10xgenomics.com/support/software/cell-ranger/9.0/resources/cr-command-line-arguments)，以及已安装DNBC4tools/HISAT2的--help。"
+  - id: api
+    label: 函数参数
+    content: "## Python函数接口\r\n\r\n### `cellranger_count`\r\n\r\n`cellranger_count(run_id, transcriptome, fastqs, sample=None,\
+      \ cores=8, memory_gb=32, create_bam=True, include_introns=True, expect_cells=None, force_cells=None, output_dir=None,\
+      \ executable='cellranger', cwd=None, dry_run=True, log_file=None)`\r\n\r\nBuild/run Cell Ranger 9.x count. Explicitly\
+      \ includes required --create-bam.\r\n\r\nNo cell-number override is passed unless specified; expect_cells and force_cells\r\
+      \nare mutually exclusive. expected_outputs are relative to cwd unless absolute.\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- |\
+      \ --- | --- |\r\n| `run_id` | `必填` | Cell Ranger运行ID，1–64位字母、数字、下划线或连字符。 |\r\n| `transcriptome` | `必填` | Cell Ranger兼容参考目录。\
+      \ |\r\n| `fastqs` | `必填` | FASTQ目录或目录列表。 |\r\n| `sample` | `None` | FASTQ文件名前缀筛选；None不传此选项。 |\r\n| `cores` | `8` | Cell\
+      \ Ranger最大本地核数。 |\r\n| `memory_gb` | `32` | 内存上限，GB。 |\r\n| `create_bam` | `True` | 明确控制BAM生成；Cell Ranger 9要求传此参数。 |\r\
+      \n| `include_introns` | `True` | 是否纳入内含子读段；DNBC禁用时转为--no_introns。 |\r\n| `expect_cells` | `None` | 可选预期细胞数；与force_cells互斥。\
+      \ |\r\n| `force_cells` | `None` | 可选强制细胞数；Cell Ranger要求至少10，与expect_cells互斥。 |\r\n| `output_dir` | `None` | 输出目录；Cell\
+      \ Ranger中对应--output-dir。 |\r\n| `executable` | `'cellranger'` | 可执行文件名或完整路径；不固定服务器安装路径。 |\r\n| `cwd` | `None` | 运行工作目录；真实执行时必须已存在。\
+      \ |\r\n| `dry_run` | `True` | True只返回命令计划；False才执行。 |\r\n| `log_file` | `None` | 真实执行时可选日志文件，合并标准输出和错误并追加。 |\r\n\r\n\
+      返回值与注意事项见该函数说明及下方模块约定。\r\n### `cellranger_mkref`\r\n\r\n`cellranger_mkref(genome, fasta, gtf, threads=8, memory_gb=32,\
+      \ executable='cellranger', cwd=None, dry_run=True, log_file=None)`\r\n\r\nBuild/run a single-genome Cell Ranger reference;\
+      \ FASTA and GTF are explicit inputs.\r\n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `genome` | `必填` | Cell Ranger参考名称，同运行ID字符约束。\
+      \ |\r\n| `fasta` | `必填` | 参考基因组FASTA文件。 |\r\n| `gtf` | `必填` | 匹配的GTF注释文件。 |\r\n| `threads` | `8` | 线程数，正整数。 |\r\n| `memory_gb`\
+      \ | `32` | 内存上限，GB。 |\r\n| `executable` | `'cellranger'` | 可执行文件名或完整路径；不固定服务器安装路径。 |\r\n| `cwd` | `None` | 运行工作目录；真实执行时必须已存在。\
+      \ |\r\n| `dry_run` | `True` | True只返回命令计划；False才执行。 |\r\n| `log_file` | `None` | 真实执行时可选日志文件，合并标准输出和错误并追加。 |\r\n\r\n\
+      返回值与注意事项见该函数说明及下方模块约定。\r\n### `dnbc_rna_run`\r\n\r\n`dnbc_rna_run(name, cdna_r1, cdna_r2, oligo_r1, oligo_r2, genome_dir,\
+      \ outdir=None, threads=8, expect_cells=None, force_cells=None, include_introns=True, executable='dnbc4tools', cwd=None,\
+      \ dry_run=True, log_file=None)`\r\n\r\nBuild/run DNBC4tools 2.1.3 rna run; preserve ordered FASTQ lists in each library.\r\
+      \n\r\n| 参数 | 默认值 | 说明 |\r\n| --- | --- | --- |\r\n| `name` | `必填` | DNBC4tools样本名称。 |\r\n| `cdna_r1` | `必填` | cDNA R1\
+      \ FASTQ或有序列表。 |\r\n| `cdna_r2` | `必填` | cDNA R2 FASTQ或有序列表，与cDNA R1数量对应。 |\r\n| `oligo_r1` | `必填` | oligo R1 FASTQ或有序列表。\
+      \ |\r\n| `oligo_r2` | `必填` | oligo R2 FASTQ或有序列表，与oligo R1数量对应。 |\r\n| `genome_dir` | `必填` | DNBC4tools参考目录，传给--genomeDir。\
+      \ |\r\n| `outdir` | `None` | DNBC4tools输出目录；None不传--outdir，沿用工具当前工作目录默认值。 |\r\n| `threads` | `8` | 线程数，正整数。 |\r\n| `expect_cells`\
+      \ | `None` | 可选预期细胞数；与force_cells互斥。 |\r\n| `force_cells` | `None` | 可选强制细胞数；Cell Ranger要求至少10，与expect_cells互斥。 |\r\n\
+      | `include_introns` | `True` | 是否纳入内含子读段；DNBC禁用时转为--no_introns。 |\r\n| `executable` | `'dnbc4tools'` | 可执行文件名或完整路径；不固定服务器安装路径。\
+      \ |\r\n| `cwd` | `None` | 运行工作目录；真实执行时必须已存在。 |\r\n| `dry_run` | `True` | True只返回命令计划；False才执行。 |\r\n| `log_file` | `None`\
+      \ | 真实执行时可选日志文件，合并标准输出和错误并追加。 |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。\r\n### `hisat2_align`\r\n\r\n`hisat2_align(index, reads1,\
+      \ sam, reads2=None, threads=8, strandness=None, dta=False, executable='hisat2', cwd=None, dry_run=True, log_file=None)`\r\
+      \n\r\nBuild/run HISAT2 2.1.0 alignment; writes SAM, without automatic BAM conversion.\r\n\r\n| 参数 | 默认值 | 说明 |\r\n|\
+      \ --- | --- | --- |\r\n| `index` | `必填` | HISAT2索引前缀，不含.1.ht2等后缀。 |\r\n| `reads1` | `必填` | 单端读段，或双端第一端文件/列表。 |\r\n|\
+      \ `sam` | `必填` | 输出SAM路径。 |\r\n| `reads2` | `None` | 双端第二端文件/列表；None表示单端。 |\r\n| `threads` | `8` | 线程数，正整数。 |\r\n| `strandness`\
+      \ | `None` | 单端F/R，双端FR/RF；None使用工具默认。 |\r\n| `dta` | `False` | 是否添加HISAT2 --dta选项。 |\r\n| `executable` | `'hisat2'`\
+      \ | 可执行文件名或完整路径；不固定服务器安装路径。 |\r\n| `cwd` | `None` | 运行工作目录；真实执行时必须已存在。 |\r\n| `dry_run` | `True` | True只返回命令计划；False才执行。\
+      \ |\r\n| `log_file` | `None` | 真实执行时可选日志文件，合并标准输出和错误并追加。 |\r\n\r\n返回值与注意事项见该函数说明及下方模块约定。"
+  - id: examples
+    label: 使用示例
+    content: '## 先生成命令计划
+
+
+      ```python
+
+      from whispersbio import cellranger_count
+
+      plan = cellranger_count("sample01", "reference", "fastqs", cores=8, memory_gb=32)
+
+      print(plan.command)
+
+      ```
+
+
+      ## 显式执行并保存日志
+
+
+      准备好输入路径、工作目录和可执行文件后，再使用：
+
+
+      ```python
+
+      plan.run(dry_run=False, log_file="sample01.log")
+
+      ```
+
+
+      这只是调用方式；本页演示运行的是默认命令预览。
+
+      '
+  - id: demo
+    label: 演示结果
+    content: '## 生成的命令
+
+
+      ```bash
+
+      cellranger count --id sample01 --transcriptome reference --fastqs fastqs --create-bam true --include-introns true --localcores
+      8 --localmem 32
+
+      ```
+
+
+      默认模式返回命令计划；本示例没有启动Cell Ranger，也没有提交服务器任务。
+
+
+      下载：[命令参数JSON](/assets/examples/whispersbio/0.1.0/cellranger_plan.json)
+
+
+      后续Bash代码包将作为单独语言分类加入，当前命令预览来自Python接口。'

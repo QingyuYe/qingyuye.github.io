@@ -1,0 +1,4 @@
+ID,Description,pvalue,p.adjust,qvalue,category,subcategory,ONTOLOGY,Count
+demo01,DNA repair,0.0001,0.002,0.001,Genetic information,Repair,BP,12
+demo02,Protein processing,0.001,0.01,0.008,Genetic information,Folding,BP,9
+demo03,Cell adhesion,0.004,0.03,0.02,Cellular processes,Cell communication,CC,8

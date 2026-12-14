@@ -1,0 +1,4 @@
+# Teaching example, not research data
+chr1	demo	gene	1	100	.	+	.	gene_id "g1"; gene_name "GENE_A";
+chr1	demo	exon	1	40	.	+	.	gene_id "g1"; transcript_id "t1";
+chr2	demo	gene	201	350	.	-	.	gene_id "g2"; gene_name "GENE_B";

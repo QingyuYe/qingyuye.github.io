@@ -1,0 +1,14 @@
+---
+layout: post
+---
+{% include whispersbio_module_nav.html %}
+{% assign module = site.data.whispersbio_modules[page.tools_module] %}
+<div class="doc-tabs" data-tab-group="{{ page.tools_module }}">
+  <div class="doc-tab-list" role="tablist" aria-label="模块内容">
+    {% for tab in module.tabs %}<button type="button" role="tab" id="tab-{{ page.tools_module }}-{{ tab.id }}" data-tab-target="panel-{{ page.tools_module }}-{{ tab.id }}" aria-controls="panel-{{ page.tools_module }}-{{ tab.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">{{ tab.label | escape }}</button>{% endfor %}
+  </div>
+  {% for tab in module.tabs %}
+    <section class="doc-tab-panel" role="tabpanel" id="panel-{{ page.tools_module }}-{{ tab.id }}" aria-labelledby="tab-{{ page.tools_module }}-{{ tab.id }}" tabindex="0">{{ tab.content | markdownify }}</section>
+  {% endfor %}
+</div>
+{% include whispersbio_module_nav.html %}

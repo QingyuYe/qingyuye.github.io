@@ -1,0 +1,3 @@
+input,kind,status,selected,output,error
+results/demo.All.GO.list.txt,GO,ok,3,plots/demo/GO,
+results/demo.All.KEGG.list.to.symbl.txt,KEGG,ok,3,plots/demo/KEGG,
