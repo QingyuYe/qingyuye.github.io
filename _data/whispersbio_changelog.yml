@@ -1,22 +1,18 @@
-entries:
-- id: 2026-12-14-doc-tabs
+r:
+- version: 0.2.0
   date: '2026-12-14'
-  version: 0.1.0
-  title: 文档与导航更新
-  scope: 网站文档
-  added:
-  - 导航页增加按版本维护的更新日志。
-  - 模块页面增加功能说明、函数参数、使用示例和演示结果四个选项卡。
-  - 补充可下载的教学输入、输出表、分类图和命令预览。
-  - 增加R、Python、Bash分类，Bash模块暂待加入。
-  changed:
-  - 文档调整独立记录；本次R/Python安装包版本保持0.1.0。
-- id: 2026-12-14-v010
+  description: 新增按任务归并的298个函数变体；增加函数查询、详情和精确版本加载；保留原生GO/KEGG接口。
+- version: 0.1.0
   date: '2026-12-14'
-  version: 0.1.0
-  title: WhispersBio首次发布
-  scope: R · Python
-  added:
-  - 发布WhispersBioR与whispersbio两个安装包。
-  - 开放GTF、ID转换、富集计算、结果整理、绘图、批处理及外部工具七个模块。
-  - 在资源页提供安装包、使用指南和SHA256校验值。
+  description: 建立注释映射、富集计算、结果处理和批量分析接口。
+python:
+- version: 0.2.0
+  date: '2026-12-14'
+  description: 新增139个函数变体和8个任务域；支持显式上下文、路径配置和同名版本选择。
+- version: 0.1.0
+  date: '2026-12-14'
+  description: 建立GTF解析、映射、结果绘图、目录批处理和上游调用接口。
+bash:
+- version: 0.2.0
+  date: '2026-12-14'
+  description: 首次提供Bash包：Cell Ranger、DNBC4tools、CellBender、HISAT2、Conda、Slurm及校验清单。

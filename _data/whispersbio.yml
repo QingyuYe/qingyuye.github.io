@@ -1,81 +1,143 @@
-version: 0.1.0
+version: 0.2.0
 released: '2026-12-14'
 packages:
 - name: WhispersBioR
   language: R
-  version: 0.1.0
-  filename: WhispersBioR_0.1.0.tar.gz
-  url: /assets/resources/WhispersBioR_0.1.0.tar.gz
-  guide: /tools/#install-r
-  description: 注释映射、GO/KEGG富集、结果处理和批量分析
-  sha256: 10b78269f5782a5bf3d1afb2e50aabda0981113e91fe1738cbc1faa84afd332b
-  size: 7.5 KB
+  version: 0.2.0
+  filename: WhispersBioR_0.2.0.tar.gz
+  url: /assets/resources/WhispersBioR_0.2.0.tar.gz
+  guide: /tools/r/
+  description: 注释映射、富集计算与单细胞分析辅助函数
+  sha256: b77700d88d45076fbdc9ceb71ccd69c6c576d1023cb7b2cd790256e34961f049
+  size: 178.2 KB
 - name: whispersbio
   language: Python
-  version: 0.1.0
-  filename: whispersbio-0.1.0-py3-none-any.whl
-  url: /assets/resources/whispersbio-0.1.0-py3-none-any.whl
-  guide: /tools/#install-python
-  description: GTF与ID处理、富集可视化、批处理及外部工具接口
-  sha256: c05c24a94aaf32a0b59b06f52dd80e5efd509ee49904e5a6651cbdfed2c24e0b
-  size: 13.0 KB
+  version: 0.2.0
+  filename: whispersbio-0.2.0-py3-none-any.whl
+  url: /assets/resources/whispersbio-0.2.0-py3-none-any.whl
+  guide: /tools/python/
+  description: 注释表处理、表型统计、结果展示及上游接口
+  sha256: 82f07db15ee7b863c45e6e6db310a39c50933a4db3fa60ba5357275bf588495e
+  size: 97.2 KB
+- name: whispersbio-bash
+  language: Bash
+  version: 0.2.0
+  filename: whispersbio-bash-0.2.0.tar.gz
+  url: /assets/resources/whispersbio-bash-0.2.0.tar.gz
+  guide: /tools/bash/
+  description: 上游软件调用、Conda运行、Slurm提交及文件校验
+  sha256: e8ced8e65255e9118c248a5265d8b33b908c08a1a66f54fd8904584935de1b3c
+  size: 2.4 KB
 modules:
-- title: GTF注释解析模块
-  slug: gtf
-  url: /tools/gtf/
-  language: Python
-  summary: GTF/GTF.gz解析、属性展开和特征筛选
-  languages:
-  - python
-- title: 基因标识转换模块
-  slug: mapping
-  url: /tools/mapping/
-  language: R · Python
-  summary: Symbol、Ensembl、Entrez映射与重复基因处理
-  languages:
-  - r
-  - python
-- title: 富集计算模块
+- language: r
+  slug: catalog
+  title: 函数目录与版本选择
+  url: /tools/r/catalog/
+  count: 3
+  summary: 查询扩展函数、查看完整参数，按稳定ID选定一个实现并加载调用。
+- language: r
   slug: enrichment
-  url: /tools/enrichment/
-  language: R
-  summary: GO/KEGG富集、背景集合及输入映射
-  languages:
-  - r
-- title: 富集结果整理模块
-  slug: results
-  url: /tools/results/
-  language: R · Python
-  summary: 结果读取、统计阈值筛选与分类选取
-  languages:
-  - r
-  - python
-- title: 富集分类绘图模块
-  slug: plotting
-  url: /tools/plotting/
-  language: R · Python
-  summary: GO/KEGG分类图及可继续编辑的图形对象
-  languages:
-  - r
-  - python
-- title: 批量任务模块
-  slug: batch
-  url: /tools/batch/
-  language: R · Python
-  summary: 基因集或结果文件批处理与任务清单
-  languages:
-  - r
-  - python
-- title: 外部软件调用模块
-  slug: external
-  url: /tools/external/
-  language: Python
-  summary: Cell Ranger、DNBC4tools、HISAT2命令接口
-  languages:
-  - python
+  title: 富集分析
+  url: /tools/r/enrichment/
+  count: 80
+  summary: 围绕基因列表和背景集合，完成富集计算、筛选、分类展示和批量导出。
+- language: r
+  slug: genome
+  title: 基因组信息提取与注释
+  url: /tools/r/genome/
+  count: 7
+  summary: 从基因组注释提取信息、整理标识映射，衔接表达矩阵与下游统计。
+- language: r
+  slug: networks
+  title: 细胞通讯与调控
+  url: /tools/r/networks/
+  count: 66
+  summary: 提取和展示细胞通讯、转录调控网络、调控子及模拟扰动结果。
+- language: r
+  slug: singlecell
+  title: 单细胞数据处理
+  url: /tools/r/singlecell/
+  count: 25
+  summary: 围绕单细胞对象，处理输入、质量检查、细胞注释和结果提取。
+- language: r
+  slug: trajectory
+  title: 发育轨迹分析
+  url: /tools/r/trajectory/
+  count: 27
+  summary: 沿发育轨迹整理细胞与基因信号，进行拟时序分箱和阶段比较。
+- language: r
+  slug: upstream
+  title: 上游计算与任务管理
+  url: /tools/r/upstream/
+  count: 22
+  summary: 构建上游软件命令，组织环境运行、任务提交及文件校验。
+- language: r
+  slug: visualization
+  title: 通用绘图与数据整理
+  url: /tools/r/visualization/
+  count: 80
+  summary: 整理通用数据结构并绘图，作为多个分析任务的辅助函数。
+- language: python
+  slug: catalog
+  title: 函数目录与版本选择
+  url: /tools/python/catalog/
+  count: 3
+  summary: 查询扩展函数、查看完整参数，按稳定ID选定一个实现并加载调用。
+- language: python
+  slug: enrichment
+  title: 富集分析
+  url: /tools/python/enrichment/
+  count: 25
+  summary: 围绕基因列表和背景集合，完成富集计算、筛选、分类展示和批量导出。
+- language: python
+  slug: genome
+  title: 基因组信息提取与注释
+  url: /tools/python/genome/
+  count: 6
+  summary: 从基因组注释提取信息、整理标识映射，衔接表达矩阵与下游统计。
+- language: python
+  slug: networks
+  title: 细胞通讯与调控
+  url: /tools/python/networks/
+  count: 11
+  summary: 提取和展示细胞通讯、转录调控网络、调控子及模拟扰动结果。
+- language: python
+  slug: singlecell
+  title: 单细胞数据处理
+  url: /tools/python/singlecell/
+  count: 3
+  summary: 围绕单细胞对象，处理输入、质量检查、细胞注释和结果提取。
+- language: python
+  slug: statistics
+  title: 统计与纵向表型
+  url: /tools/python/statistics/
+  count: 78
+  summary: 整理表型与纵向数据，执行分组比较、效应量、多重校正和结果展示。
+- language: python
+  slug: trajectory
+  title: 发育轨迹分析
+  url: /tools/python/trajectory/
+  count: 2
+  summary: 沿发育轨迹整理细胞与基因信号，进行拟时序分箱和阶段比较。
+- language: python
+  slug: upstream
+  title: 上游计算与任务管理
+  url: /tools/python/upstream/
+  count: 12
+  summary: 构建上游软件命令，组织环境运行、任务提交及文件校验。
+- language: python
+  slug: visualization
+  title: 通用绘图与数据整理
+  url: /tools/python/visualization/
+  count: 19
+  summary: 整理通用数据结构并绘图，作为多个分析任务的辅助函数。
+- language: bash
+  slug: upstream
+  title: 上游计算与任务管理
+  url: /tools/bash/upstream/
+  count: 10
+  summary: 构建上游软件命令，组织环境运行、任务提交及文件校验。
 languages:
-- id: all
-  label: 全部模块
 - id: r
   label: R
 - id: python
