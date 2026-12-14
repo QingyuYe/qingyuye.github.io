@@ -1,0 +1,15 @@
+<div class="software-download-grid">
+{% for package in site.data.whispersbio.packages %}
+  <article class="software-card">
+    <div class="software-card-meta">{{ package.language | escape }} · v{{ package.version | escape }}</div>
+    <h3>{{ package.name | escape }}</h3>
+    <p>{{ package.description | escape }}</p>
+    <div class="software-card-actions">
+      <a class="software-download" href="{{ package.url | relative_url }}" download>下载安装包 · {{ package.size | escape }}</a>
+      <a href="{{ package.guide | relative_url }}">安装与使用 →</a>
+    </div>
+    <p class="software-filename">{{ package.filename | escape }}</p>
+    <details class="software-checksum"><summary>SHA256校验值</summary><code>{{ package.sha256 }}</code></details>
+  </article>
+{% endfor %}
+</div>

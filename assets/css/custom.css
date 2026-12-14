@@ -584,3 +584,28 @@ img {
     gap: 6px;
   }
 }
+
+/* ===== WhispersBio module navigation and package resources ===== */
+.top-nav { flex-wrap: wrap; gap: 12px 22px; }
+.tools-intro { padding: 22px 24px; background: var(--soft); border: 1px solid var(--line); border-radius: 7px; margin-bottom: 32px; }
+.tools-intro p { margin: 12px 0; }
+.tools-quick-links { display: flex; flex-wrap: wrap; gap: 9px 22px; font-size: 13px; }
+.tools-module-grid, .software-download-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; margin: 24px 0 36px; }
+.tools-module-card, .software-card { display: block; padding: 22px 24px; border: 1px solid var(--line); border-radius: 7px; background: #fbfcfa; min-width: 0; }
+.markdown-body .tools-module-card h3, .markdown-body .software-card h3 { margin: 7px 0 10px; font-size: 19px; }
+.tools-module-card p, .software-card p { color: #65736a; font-size: 13px; line-height: 1.85; margin: 10px 0; }
+.tools-module-card:hover { text-decoration: none; border-color: #a9bcae; background: var(--soft); }
+.tools-card-more, .software-card-meta { font-size: 11px; color: var(--muted); }
+.software-card-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin: 20px 0 12px; font-size: 12px; }
+.software-download { display: inline-block; padding: 7px 12px; background: var(--accent); color: white; border-radius: 4px; }
+.software-download:hover { background: #35543f; text-decoration: none; color: white; }
+.software-card .software-filename { font-size: 11px; overflow-wrap: anywhere; }
+.software-checksum { font-size: 11px; color: var(--muted); }
+.software-checksum summary { cursor: pointer; }
+.software-checksum code { display: block; margin-top: 8px; overflow-wrap: anywhere; white-space: normal; }
+.tools-module-nav { padding: 16px 18px; background: var(--soft); border: 1px solid var(--line); border-radius: 5px; margin: 22px 0 30px; }
+.tools-index-link { font-size: 13px; font-weight: 600; }
+.tools-module-links { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; margin-top: 10px; }
+.tools-module-links a[aria-current="page"] { color: #26372b; text-decoration: underline; text-underline-offset: 4px; }
+.sidebar-tools { margin: -6px 0 22px; font-size: 12px; }
+@media(max-width:600px) { .tools-module-grid, .software-download-grid { grid-template-columns: 1fr; } .tools-intro, .tools-module-card, .software-card { padding: 18px; } .top-nav { gap: 10px 18px; } }

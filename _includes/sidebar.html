@@ -6,6 +6,15 @@
     <a href="{{ '/resources/' | relative_url }}">RESOURCES</a>
   </h2>
 
+  <div class="sidebar-tools">
+    <a href="{{ '/tools/' | relative_url }}">WhispersBio · 安装与函数导航</a>
+    <ul class="tag-post-list">
+      {% for package in site.data.whispersbio.packages %}
+        <li><a href="{{ package.url | relative_url }}" download>{{ package.name | escape }} · v{{ package.version | escape }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+
   {% if resource_files.size > 0 %}
     <ul class="tag-post-list">
       {% for file in resource_files %}

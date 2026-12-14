@@ -43,6 +43,11 @@
           TAGS
         </a>
 
+        <a href="{{ '/tools/' | relative_url }}"
+           {% if page.url contains '/tools/' %}aria-current="page"{% endif %}>
+          TOOLS
+        </a>
+
         <a href="{{ '/resources/' | relative_url }}"
            {% if page.url == '/resources/' %}aria-current="page"{% endif %}>
           RESOURCES

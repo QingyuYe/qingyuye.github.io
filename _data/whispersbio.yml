@@ -1,0 +1,57 @@
+version: 0.1.0
+released: '2026-12-14'
+packages:
+- name: WhispersBioR
+  language: R
+  version: 0.1.0
+  filename: WhispersBioR_0.1.0.tar.gz
+  url: /assets/resources/WhispersBioR_0.1.0.tar.gz
+  guide: /tools/#install-r
+  description: 注释映射、GO/KEGG富集、结果处理和批量分析
+  sha256: 10b78269f5782a5bf3d1afb2e50aabda0981113e91fe1738cbc1faa84afd332b
+  size: 7.5 KB
+- name: whispersbio
+  language: Python
+  version: 0.1.0
+  filename: whispersbio-0.1.0-py3-none-any.whl
+  url: /assets/resources/whispersbio-0.1.0-py3-none-any.whl
+  guide: /tools/#install-python
+  description: GTF与ID处理、富集可视化、批处理及外部工具接口
+  sha256: c05c24a94aaf32a0b59b06f52dd80e5efd509ee49904e5a6651cbdfed2c24e0b
+  size: 13.0 KB
+modules:
+- title: GTF注释解析模块
+  slug: gtf
+  url: /tools/gtf/
+  language: Python
+  summary: GTF/GTF.gz解析、属性展开和特征筛选
+- title: 基因标识转换模块
+  slug: mapping
+  url: /tools/mapping/
+  language: R · Python
+  summary: Symbol、Ensembl、Entrez映射与重复基因处理
+- title: 富集计算模块
+  slug: enrichment
+  url: /tools/enrichment/
+  language: R
+  summary: GO/KEGG富集、背景集合及输入映射
+- title: 富集结果整理模块
+  slug: results
+  url: /tools/results/
+  language: R · Python
+  summary: 结果读取、统计阈值筛选与分类选取
+- title: 富集分类绘图模块
+  slug: plotting
+  url: /tools/plotting/
+  language: R · Python
+  summary: GO/KEGG分类图及可继续编辑的图形对象
+- title: 批量任务模块
+  slug: batch
+  url: /tools/batch/
+  language: R · Python
+  summary: 基因集或结果文件批处理与任务清单
+- title: 外部软件调用模块
+  slug: external
+  url: /tools/external/
+  language: Python
+  summary: Cell Ranger、DNBC4tools、HISAT2命令接口

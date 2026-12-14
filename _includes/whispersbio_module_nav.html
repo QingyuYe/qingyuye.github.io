@@ -1,0 +1,9 @@
+<nav class="tools-module-nav" aria-label="WhispersBio modules">
+  <a class="tools-index-link" href="{{ '/tools/' | relative_url }}">WhispersBio · 使用导航</a>
+  <div class="tools-module-links">
+    {% for module in site.data.whispersbio.modules %}
+      <a href="{{ module.url | relative_url }}"{% if page.tools_module == module.slug %} aria-current="page"{% endif %}>{{ module.title | escape }}</a>
+    {% endfor %}
+    <a href="{{ '/resources/#whispersbio' | relative_url }}">软件包下载</a>
+  </div>
+</nav>
