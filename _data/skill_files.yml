@@ -1,4 +1,4 @@
-# 文件始终随所属Skill维护；同名辅助脚本通过父级Skill区分，不混入软件区。
+# 单文件始终按所属Skill展示，note为可见的作用注释。
 research-to-site:
 - path: SKILL.md
   url: /assets/resources/skills/research-to-site/SKILL.md
@@ -52,3 +52,46 @@ publish-jekyll-site:
 - path: tests/test_release.py
   url: /assets/resources/skills/publish-jekyll-site/tests/test_release.py
   note: 使用隔离样例验证发布工具的行为。
+maintain-qingyuye-site:
+- path: agents/openai.yaml
+  url: /assets/resources/skills/maintain-qingyuye-site/agents/openai.yaml
+  note: AI客户端的中文显示名称、简介和调用提示。
+- path: assets/config.snapshot.yml
+  url: /assets/resources/skills/maintain-qingyuye-site/assets/config.snapshot.yml
+  note: 网站公开配置快照；用于比较字段，不作为整站覆盖文件。
+- path: assets/function-module-template.html
+  url: /assets/resources/skills/maintain-qingyuye-site/assets/function-module-template.html
+  note: 完整函数概览、全参数、输入输出、示例与折叠选项卡模板。
+- path: assets/post-template.md
+  url: /assets/resources/skills/maintain-qingyuye-site/assets/post-template.md
+  note: 可复制的博客frontmatter与正文结构。
+- path: assets/site-map.yml
+  url: /assets/resources/skills/maintain-qingyuye-site/assets/site-map.yml
+  note: 页面、布局、数据索引与脚本之间的实际路径映射。
+- path: assets/skill-metadata.example.yml
+  url: /assets/resources/skills/maintain-qingyuye-site/assets/skill-metadata.example.yml
+  note: Skill索引记录示例和辅助文件归属说明。
+- path: assets/static-page-template.md
+  url: /assets/resources/skills/maintain-qingyuye-site/assets/static-page-template.md
+  note: HTML include静态页面的frontmatter示例。
+- path: references/downloads-and-release.md
+  url: /assets/resources/skills/maintain-qingyuye-site/references/downloads-and-release.md
+  note: Skill原文路由、固定版本ZIP与发布后的下载校验。
+- path: references/posts-and-pages.md
+  url: /assets/resources/skills/maintain-qingyuye-site/references/posts-and-pages.md
+  note: 博客及静态页元数据，类型、分类、标签和图片格式。
+- path: references/resource-sections.md
+  url: /assets/resources/skills/maintain-qingyuye-site/references/resource-sections.md
+  note: 五个资源分区及Skill、环境、博客文件的索引字段。
+- path: references/site-config.md
+  url: /assets/resources/skills/maintain-qingyuye-site/references/site-config.md
+  note: 全站配置字段、布局链、导航、视觉参数和Pages构建。
+- path: references/tools-modules.md
+  url: /assets/resources/skills/maintain-qingyuye-site/references/tools-modules.md
+  note: 三语言手册、模块顺序、完整参数、折叠与选项卡格式。
+- path: scripts/check_content.py
+  url: /assets/resources/skills/maintain-qingyuye-site/scripts/check_content.py
+  note: 只读检查frontmatter、路由、tab ID、资源数据与Skill文件归属。
+- path: SKILL.md
+  url: /assets/resources/skills/maintain-qingyuye-site/SKILL.md
+  note: 入口规则：按全站、文章、Tools或资源任务读取对应规范。

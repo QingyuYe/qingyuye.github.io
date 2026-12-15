@@ -1,0 +1,14 @@
+# 将此记录合并到ai_skills.yml；sha256使用实际ZIP校验值，数量据实际文件更新。
+id: example-skill
+name: 示例任务的中文名称
+group: 网站维护
+version: 1.0.0
+updated: '2026-12-15'
+description: 简要说明这个Skill负责的任务。
+url: /resources/skills/example-skill/
+download: /assets/resources/skills/example-skill-1.0.0.zip
+entry_download: /assets/resources/skills/example-skill/SKILL.md
+file_count: 1
+sha256: ''
+
+# skill_files.yml中另以example-skill为键，列出每个文件的path、url、note。

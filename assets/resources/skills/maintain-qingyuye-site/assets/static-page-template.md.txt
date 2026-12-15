@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /assets/resources/skills/maintain-qingyuye-site/assets/static-page-template.md
+---
+{% include maintain_qingyuye_site_assets_static_page_template_md_raw.txt %}

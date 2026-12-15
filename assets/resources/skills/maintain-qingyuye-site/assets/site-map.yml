@@ -1,0 +1,39 @@
+website: https://qingyuye.github.io
+repository: QingyuYe/qingyuye.github.io
+branch: master
+baseline_commit: 041e13c3b935973d97ec24516b746389bb96fa26
+snapshot_date: '2026-12-15'
+global:
+  config: _config.yml
+  navigation: _layouts/default.html
+  styles: assets/css/custom.css
+  pages_workflow: .github/workflows/jekyll.yml
+posts:
+  source: _posts/YYYY-MM-DD-标题.md
+  layout: _layouts/post.html
+  category_field: categories
+  badge_field: type
+  tags_page: tags.md
+tools:
+  overview: tools.md
+  languages:
+  - tools-r.md
+  - tools-python.md
+  - tools-bash.md
+  layout: _layouts/whispersbio_document.html
+  includes: _includes/whispersbio_documents/
+  registry: _data/whispersbio.yml
+  changelog: _data/whispersbio_changelog.yml
+resources:
+  overview: resources.md
+  sections: _data/resource_sections.yml
+  files: _data/resource_files.yml
+  skills: _data/ai_skills.yml
+  skill_files: _data/skill_files.yml
+  environments: _data/conda_environments.yml
+  active_sections:
+  - documents
+  - skills
+  - software
+  - environments
+  - other

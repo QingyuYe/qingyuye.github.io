@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /assets/resources/skills/maintain-qingyuye-site/SKILL.md
+---
+{% include maintain_qingyuye_site_raw_skill.txt %}

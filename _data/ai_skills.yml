@@ -1,23 +1,34 @@
-# id为稳定目录名；name为中文显示名；group标明职责归属。文件与注释见skill_files.yml。
+# id是稳定英文目录；name为中文名称；group说明职责。三个Skill分别负责格式、内容与发布。
+- id: maintain-qingyuye-site
+  name: 个人网站配置与版式维护
+  group: 网站规范
+  version: 1.0.0
+  updated: '2026-12-15'
+  description: 记录全站配置、博客和静态页格式、Tools模块与资源区规则，附模板和内容检查脚本。
+  url: /resources/skills/maintain-qingyuye-site/
+  entry_download: /assets/resources/skills/maintain-qingyuye-site/SKILL.md
+  download: /assets/resources/skills/maintain-qingyuye-site-1.0.0.zip
+  file_count: 14
+  sha256: afe54e795caf87251e3d9bcf9eb7f02e431b8f4815ca3866dc774152a9c7feb9
 - id: research-to-site
   name: 研究内容与工具文档整理
-  version: 1.0.0
+  version: 1.1.0
   updated: '2026-12-15'
   description: 整理研究主线、方法、工具模块与参考资料，形成可发布的文档。
   url: /resources/skills/research-to-site/
-  download: /assets/resources/skills/research-to-site-1.0.0.zip
+  download: /assets/resources/skills/research-to-site-1.1.0.zip
   entry_download: /assets/resources/skills/research-to-site/SKILL.md
   file_count: 10
-  sha256: c958071826fa6530aaf123cc445508e060efbf9cbd4e57613ec17ee5aca2ccd3
+  sha256: cf49a7796a57ae58b7ca2209371cc7fcc7050c3a454c4b2c4bb5bdc18bd9bfd8
   group: 研究整理
 - id: publish-jekyll-site
   name: Jekyll网站发布与校验
-  version: 1.0.0
+  version: 1.1.0
   updated: '2026-12-15'
   description: 将已准备的文档和资源发布到Jekyll网站，核对部署与下载结果。
   url: /resources/skills/publish-jekyll-site/
-  download: /assets/resources/skills/publish-jekyll-site-1.0.0.zip
+  download: /assets/resources/skills/publish-jekyll-site-1.1.0.zip
   entry_download: /assets/resources/skills/publish-jekyll-site/SKILL.md
   file_count: 7
-  sha256: 6bf9e7a314f6fbed929e22620b9e1f2942bf3b7c7afa1dbf11db3ab054257157
+  sha256: e0ea7016303adbe00be99e6246b96098873ca01706b46033cdee20e0ec19d0df
   group: 网站维护

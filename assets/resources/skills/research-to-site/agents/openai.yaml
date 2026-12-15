@@ -1,4 +1,4 @@
 interface:
-  display_name: "Research to Site"
-  short_description: "Document research and publish modular bioinformatics resources"
-  default_prompt: "Use $research-to-site to organize my research, reusable tools, and reference resources for my Jekyll website."
+  display_name: "研究内容与工具文档整理"
+  short_description: "将研究资料整理为主线、方法与函数文档，并遵循网站当前资源分区"
+  default_prompt: "使用 $research-to-site 整理已有研究和可复用函数，分清主线、方法与资源归属，按当前任务完成交付。"

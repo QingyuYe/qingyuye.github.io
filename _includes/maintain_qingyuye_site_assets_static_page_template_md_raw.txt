@@ -1,0 +1,8 @@
+---
+layout: whispersbio_document
+title: 页面示例
+permalink: /example-page/
+hide_sidebar: true
+tools_index: true
+document_include: whispersbio_documents/example-page.html
+---

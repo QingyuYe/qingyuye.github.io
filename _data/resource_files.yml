@@ -260,3 +260,15 @@
   title: 生信分析环境：YAML创建与包版本说明
   category: documents
   article_url: /conda-environment-catalog/
+/assets/resources/skills/maintain-qingyuye-site-1.0.0.zip:
+  title: 个人网站配置与版式维护 · 完整Skill
+  category: skills
+  version: 1.0.0
+/assets/resources/skills/research-to-site-1.1.0.zip:
+  title: 研究内容与工具文档整理 · 完整Skill
+  category: skills
+  version: 1.1.0
+/assets/resources/skills/publish-jekyll-site-1.1.0.zip:
+  title: Jekyll网站发布与校验 · 完整Skill
+  category: skills
+  version: 1.1.0

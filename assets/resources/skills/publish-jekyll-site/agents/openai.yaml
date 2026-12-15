@@ -1,4 +1,4 @@
 interface:
-  display_name: "Publish Jekyll Site"
-  short_description: "将博客、脚本与Skill以可核对的原子提交发布到GitHub Pages个人网站"
+  display_name: "Jekyll网站发布与校验"
+  short_description: "按可审阅计划发布网站内容，校验部署结果、Skill原文与资源下载"
   default_prompt: "使用 $publish-jekyll-site 将已准备的文章和资源发布到现有个人网站，并验证部署和下载。"

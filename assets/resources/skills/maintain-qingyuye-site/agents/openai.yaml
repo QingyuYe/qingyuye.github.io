@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人网站配置与版式维护"
+  short_description: "维护个人网站的全站配置、文章版式、Tools函数模块和资源分区格式"
+  default_prompt: "使用 $maintain-qingyuye-site 按当前网站配置和各分区格式准备内容，核对页面与下载，再完成本次已授权的更新。"

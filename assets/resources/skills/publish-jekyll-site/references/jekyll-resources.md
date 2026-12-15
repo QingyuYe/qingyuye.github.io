@@ -19,3 +19,9 @@ Jekyll会消费Markdown开头的YAML前言，直接转换后的HTML不能作为�
 避免Git的行尾转换破坏校验值。对版本资源目录可使用局部.gitattributes保留原始字节，或统一在打包、提交前规范行尾。提交后应核对Git存储字节，不能只校验工作目录副本。
 
 ZIP以明确文件清单生成，跳过node_modules、虚拟环境、.git、缓存、实际连接配置、运行日志及数据库。模板只能有占位值。递归扫描ZIP成员名与内容，保留上游LICENSE。压缩包的SHA-256记录在资源索引；逐文件清单一般不将其自身哈希写入自身。
+
+## QingyuYe网站当前资源规范
+
+当前资源区采用文档、AI Skills、软件与代码、运行环境、其他文件五个分区。文档页直接列文件；正式R/Python/Bash包保留在Tools，资源软件区只列博客配套代码。Skill索引还包括group，skill_files.yml按Skill id列出path/url/note，说明页只显示所属文件。资源总览不重复加入某篇博客的整段介绍。
+
+运行环境上传YAML和包版本表，页面开头提供conda env create与conda run示例；R内安装/升级的版本另附表。全站配置和格式详见maintain-qingyuye-site Skill，若未安装则以远端最新文件为准。
