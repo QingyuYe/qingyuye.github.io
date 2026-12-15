@@ -29,4 +29,6 @@
 
 ## 部署
 
-`.github/workflows/jekyll.yml`监听master push及手动触发，使用Ruby 3.4、Bundler和`bundle exec jekyll build --baseurl ...`，经Pages artifact部署。Gemfile保留GFM解析及当前运行依赖。修改工作流时保留`on`键的原意，避免用YAML 1.1解析后往返写入造成键名变化；无需改部署时保持工作流不变。
+仓库的`.github/workflows/jekyll.yml`监听master push及手动触发，声明Ruby 3.4、Bundler和`bundle exec jekyll build --baseurl ...`。但截至本快照，GitHub Pages设置实际为`build_type: legacy`，来源是`master`分支根目录；最近实际运行的是内置`dynamic/pages/pages-build-deployment`，日志为GitHub Pages 232/Jekyll 3.10.0。以Pages设置和本次提交的实际workflow run判断部署链，不能仅凭仓库存在工作流就认定其生效。
+
+Gemfile保留GFM解析及当前运行依赖。修改工作流时保留`on`键的原意，避免用YAML 1.1解析后往返写入造成键名变化；无需改部署时保持工作流和Pages来源设置不变。

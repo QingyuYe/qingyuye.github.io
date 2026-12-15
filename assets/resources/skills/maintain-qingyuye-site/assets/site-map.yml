@@ -7,7 +7,13 @@ global:
   config: _config.yml
   navigation: _layouts/default.html
   styles: assets/css/custom.css
-  pages_workflow: .github/workflows/jekyll.yml
+  workflow_file: .github/workflows/jekyll.yml
+  active_pages:
+    build_type: legacy
+    source_branch: master
+    source_path: /
+    workflow_path: dynamic/pages/pages-build-deployment
+    observed_jekyll: 3.10.0
 posts:
   source: _posts/YYYY-MM-DD-标题.md
   layout: _layouts/post.html

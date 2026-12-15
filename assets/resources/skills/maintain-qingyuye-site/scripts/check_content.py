@@ -64,6 +64,10 @@ def check(root,paths,complete=False):
                         target=tab.get('data-tab-target');panel=markup.panels.get(target,{})
                         if not target or tab.get('aria-controls')!=target or panel.get('aria-labelledby')!=tab.get('id'):fail(rel,'tab/panel target or aria link mismatch: '+str(tab.get('id')))
                     if any(not item for item in markup.function_ids):fail(rel,'function details requires a stable ID')
+                if complete:
+                    rendered=re.sub(r'{%-?\s*raw\s*-?%}.*?{%-?\s*endraw\s*-?%}','',text,flags=re.S)
+                    for target in re.findall(r'{%-?\s*include\s+([A-Za-z0-9_./-]+)',rendered):
+                        if not (root/'_includes'/target).is_file():fail(rel,'unresolved static Liquid include: '+target)
         except (ValueError,KeyError,TypeError,yaml.YAMLError,UnicodeError) as error:fail(rel,str(error))
     return {'checked_files':count,'routes':len(routes),'warnings':warnings,'errors':errors}
 

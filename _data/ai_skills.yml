@@ -9,7 +9,7 @@
   entry_download: /assets/resources/skills/maintain-qingyuye-site/SKILL.md
   download: /assets/resources/skills/maintain-qingyuye-site-1.0.0.zip
   file_count: 14
-  sha256: afe54e795caf87251e3d9bcf9eb7f02e431b8f4815ca3866dc774152a9c7feb9
+  sha256: 9c668126f0137c448edccef82b3c7a66185cbc22e5c76f3acbebafc1086036d6
 - id: research-to-site
   name: 研究内容与工具文档整理
   version: 1.1.0

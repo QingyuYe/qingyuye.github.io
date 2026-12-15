@@ -10,6 +10,7 @@ Jekyll会处理SKILL.md的YAML前言。网站采用三个配套位置提供原�
 
 路由页内容形如：
 
+{% raw %}
 ```liquid
 ---
 layout: null
@@ -17,8 +18,11 @@ permalink: /assets/resources/skills/example-skill/SKILL.md
 ---
 {% include example_skill_raw_skill.txt %}
 ```
+{% endraw %}
 
 直接把SKILL.md或改后缀的文件放进Jekyll目录，不代表自动保留原始字节。带frontmatter的博客和静态页模板也应通过原文include路由下载，避免样例permalink或不存在的include参与网站构建。以HTTP下载结果与ZIP成员逐字节比较为准，注意路由include后不附加额外换行。
+
+当前Pages内置插件也可能渲染没有frontmatter的Markdown。Liquid在Markdown代码围栏之前处理；参考文档中的字面Liquid示例应使用raw区块包裹，例如本段前面的完整路由示例，避免示例include被执行。检查时把这些文档也纳入渲染范围。
 
 ## 版本化文件
 
