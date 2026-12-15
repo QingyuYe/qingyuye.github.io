@@ -1,0 +1,187 @@
+# 每条记录对应一份可由Conda读取的YAML；R版本表记录R内安装/升级的实际版本。
+- name: cellbender
+  group: 单细胞预处理
+  purpose: 液滴背景RNA去除
+  highlights: CellBender 0.3.2；PyTorch 1.13.1
+  python: 3.7.16
+  r: ''
+  yaml_url: /assets/resources/environments/2026-12-15/cellbender.environment.yml
+  conda_dependencies: 54
+  pip_dependencies: 133
+- name: sc_CellDTAnalysis
+  group: 单细胞综合分析
+  purpose: Seurat、Scanpy及调控与轨迹工具
+  highlights: Seurat 4.3.0.1；Scanpy 1.10.3；pySCENIC 0.12.1
+  python: 3.9.23
+  r: 4.3.1
+  yaml_url: /assets/resources/environments/2026-12-15/sc_CellDTAnalysis.environment.yml
+  conda_dependencies: 848
+  pip_dependencies: 89
+  r_packages_url: /assets/resources/environments/2026-12-15/sc_CellDTAnalysis.R_packages.tsv
+  r_packages: 552
+- name: tools_Enrichanalysis
+  group: 富集与注释
+  purpose: 基因集富集分析
+  highlights: clusterProfiler 4.2.0
+  python: 3.14.0
+  r: 4.1.3
+  yaml_url: /assets/resources/environments/2026-12-15/tools_Enrichanalysis.environment.yml
+  conda_dependencies: 406
+  pip_dependencies: 0
+  r_packages_url: /assets/resources/environments/2026-12-15/tools_Enrichanalysis.R_packages.tsv
+  r_packages: 194
+- name: tools_Maestro
+  group: 单细胞综合分析
+  purpose: MAESTRO与单细胞多组学处理
+  highlights: MAESTRO 1.5.0；Seurat 4.1.1；Signac 1.1.1
+  python: 3.8.12
+  r: 4.0.5
+  yaml_url: /assets/resources/environments/2026-12-15/tools_Maestro.environment.yml
+  conda_dependencies: 741
+  pip_dependencies: 2
+  r_packages_url: /assets/resources/environments/2026-12-15/tools_Maestro.R_packages.tsv
+  r_packages: 355
+- name: tools_meme
+  group: 序列与基序
+  purpose: 序列基序分析
+  highlights: MEME 5.5.8
+  python: 3.7.12
+  r: ''
+  yaml_url: /assets/resources/environments/2026-12-15/tools_meme.environment.yml
+  conda_dependencies: 121
+  pip_dependencies: 0
+- name: tools_monocle2
+  group: 基础依赖
+  purpose: 历史R基础环境
+  highlights: R 4.3.1；未检出monocle包
+  python: 3.13.5
+  r: 4.3.1
+  yaml_url: /assets/resources/environments/2026-12-15/tools_monocle2.environment.yml
+  conda_dependencies: 84
+  pip_dependencies: 0
+  r_packages_url: /assets/resources/environments/2026-12-15/tools_monocle2.R_packages.tsv
+  r_packages: 15
+- name: tools_sceasy
+  group: 对象转换
+  purpose: Seurat/AnnData对象转换
+  highlights: sceasy 0.0.7；Seurat 5.3.0
+  python: 3.13.7
+  r: 4.4.3
+  yaml_url: /assets/resources/environments/2026-12-15/tools_sceasy.environment.yml
+  conda_dependencies: 503
+  pip_dependencies: 8
+  r_packages_url: /assets/resources/environments/2026-12-15/tools_sceasy.R_packages.tsv
+  r_packages: 287
+- name: zc_BulkRNAseq
+  group: 转录组分析
+  purpose: Bulk RNA-seq差异表达分析
+  highlights: DESeq2 1.38.0
+  python: 3.8.20
+  r: 4.2.3
+  yaml_url: /assets/resources/environments/2026-12-15/zc_BulkRNAseq.environment.yml
+  conda_dependencies: 454
+  pip_dependencies: 0
+  r_packages_url: /assets/resources/environments/2026-12-15/zc_BulkRNAseq.R_packages.tsv
+  r_packages: 213
+- name: zc_OrthoFinder
+  group: 序列与基序
+  purpose: 同源基因与基因家族分析
+  highlights: OrthoFinder 3.1.5
+  python: 3.14.0
+  r: ''
+  yaml_url: /assets/resources/environments/2026-12-15/zc_OrthoFinder.environment.yml
+  conda_dependencies: 128
+  pip_dependencies: 0
+- name: zc_SCENIC
+  group: 基础依赖
+  purpose: 调控分析的R/Python基础依赖
+  highlights: R 4.5.3；未检出SCENIC或pySCENIC主程序
+  python: 3.9.23
+  r: 4.5.3
+  yaml_url: /assets/resources/environments/2026-12-15/zc_SCENIC.environment.yml
+  conda_dependencies: 95
+  pip_dependencies: 0
+  r_packages_url: /assets/resources/environments/2026-12-15/zc_SCENIC.R_packages.tsv
+  r_packages: 108
+- name: zc_protein_prep
+  group: 基础依赖
+  purpose: 蛋白预处理脚本的Python基础依赖
+  highlights: Python 3.9.23
+  python: 3.9.23
+  r: ''
+  yaml_url: /assets/resources/environments/2026-12-15/zc_protein_prep.environment.yml
+  conda_dependencies: 36
+  pip_dependencies: 5
+- name: zc_pytorch_3_11
+  group: 机器学习
+  purpose: CPU版PyTorch计算
+  highlights: PyTorch 2.6.0+cpu
+  python: 3.11.13
+  r: ''
+  yaml_url: /assets/resources/environments/2026-12-15/zc_pytorch_3_11.environment.yml
+  conda_dependencies: 209
+  pip_dependencies: 20
+- name: zc_scATAC
+  group: 染色质可及性
+  purpose: 单细胞ATAC分析
+  highlights: Signac 1.8.0；Seurat 4.3.0
+  python: 3.10.18
+  r: 4.1.3
+  yaml_url: /assets/resources/environments/2026-12-15/zc_scATAC.environment.yml
+  conda_dependencies: 507
+  pip_dependencies: 2
+  r_packages_url: /assets/resources/environments/2026-12-15/zc_scATAC.R_packages.tsv
+  r_packages: 336
+- name: zc_scanpy
+  group: 单细胞综合分析
+  purpose: 单细胞表达与RNA velocity
+  highlights: Scanpy 1.11.2；scVelo 0.2.5
+  python: 3.11.13
+  r: ''
+  yaml_url: /assets/resources/environments/2026-12-15/zc_scanpy.environment.yml
+  conda_dependencies: 269
+  pip_dependencies: 28
+- name: zc_sccustomize
+  group: 结果展示
+  purpose: 单细胞对象整理与绘图
+  highlights: scCustomize 3.2.0；Seurat 5.3.0
+  python: 3.14.2
+  r: 4.3.1
+  yaml_url: /assets/resources/environments/2026-12-15/zc_sccustomize.environment.yml
+  conda_dependencies: 299
+  pip_dependencies: 97
+  r_packages_url: /assets/resources/environments/2026-12-15/zc_sccustomize.R_packages.tsv
+  r_packages: 206
+- name: zc_scmonocle2
+  group: 发育轨迹
+  purpose: Monocle 2轨迹分析
+  highlights: monocle 2.26.0；Seurat 5.1.0
+  python: 3.14.0
+  r: 4.2.3
+  yaml_url: /assets/resources/environments/2026-12-15/zc_scmonocle2.environment.yml
+  conda_dependencies: 418
+  pip_dependencies: 0
+  r_packages_url: /assets/resources/environments/2026-12-15/zc_scmonocle2.R_packages.tsv
+  r_packages: 247
+- name: zc_scmonocle3
+  group: 发育轨迹
+  purpose: Monocle 3轨迹分析
+  highlights: monocle3 1.4.26；Seurat 5.5.0
+  python: 3.14.4
+  r: 4.4.3
+  yaml_url: /assets/resources/environments/2026-12-15/zc_scmonocle3.environment.yml
+  conda_dependencies: 529
+  pip_dependencies: 0
+  r_packages_url: /assets/resources/environments/2026-12-15/zc_scmonocle3.R_packages.tsv
+  r_packages: 286
+- name: zc_seuratv4_1
+  group: 单细胞综合分析
+  purpose: Seurat 4系列分析
+  highlights: 实际Seurat 4.3.0；SeuratObject 4.1.3
+  python: 3.10.20
+  r: 4.1.3
+  yaml_url: /assets/resources/environments/2026-12-15/zc_seuratv4_1.environment.yml
+  conda_dependencies: 497
+  pip_dependencies: 0
+  r_packages_url: /assets/resources/environments/2026-12-15/zc_seuratv4_1.R_packages.tsv
+  r_packages: 307

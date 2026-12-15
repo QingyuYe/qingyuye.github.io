@@ -1,20 +1,23 @@
+# id为稳定目录名；name为中文显示名；group标明职责归属。文件与注释见skill_files.yml。
 - id: research-to-site
-  name: Research to Site
+  name: 研究内容与工具文档整理
   version: 1.0.0
   updated: '2026-12-15'
-  description: 将研究结果、详细方法、R/Python/Bash工具文档与参考资源整理成可维护的个人网站内容。
+  description: 整理研究主线、方法、工具模块与参考资料，形成可发布的文档。
   url: /resources/skills/research-to-site/
   download: /assets/resources/skills/research-to-site-1.0.0.zip
   entry_download: /assets/resources/skills/research-to-site/SKILL.md
   file_count: 10
   sha256: c958071826fa6530aaf123cc445508e060efbf9cbd4e57613ec17ee5aca2ccd3
+  group: 研究整理
 - id: publish-jekyll-site
-  name: Publish Jekyll Site
+  name: Jekyll网站发布与校验
   version: 1.0.0
   updated: '2026-12-15'
-  description: 将已准备的博客、脚本资源与Skill原子提交到Jekyll个人网站，并验证Pages部署和公开下载。
+  description: 将已准备的文档和资源发布到Jekyll网站，核对部署与下载结果。
   url: /resources/skills/publish-jekyll-site/
   download: /assets/resources/skills/publish-jekyll-site-1.0.0.zip
   entry_download: /assets/resources/skills/publish-jekyll-site/SKILL.md
   file_count: 7
   sha256: 6bf9e7a314f6fbed929e22620b9e1f2942bf3b7c7afa1dbf11db3ab054257157
+  group: 网站维护

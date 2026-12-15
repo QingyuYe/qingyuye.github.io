@@ -1,0 +1,16 @@
+Package	Version	Source
+base	4.3.1	R/base或其他来源
+compiler	4.3.1	R/base或其他来源
+datasets	4.3.1	R/base或其他来源
+graphics	4.3.1	R/base或其他来源
+grDevices	4.3.1	R/base或其他来源
+grid	4.3.1	R/base或其他来源
+methods	4.3.1	R/base或其他来源
+parallel	4.3.1	R/base或其他来源
+splines	4.3.1	R/base或其他来源
+stats	4.3.1	R/base或其他来源
+stats4	4.3.1	R/base或其他来源
+tcltk	4.3.1	R/base或其他来源
+tools	4.3.1	R/base或其他来源
+translations	4.3.1	R/base或其他来源
+utils	4.3.1	R/base或其他来源

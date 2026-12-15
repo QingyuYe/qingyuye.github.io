@@ -1,0 +1,1 @@
+<div class="wb-table-wrap"><table><thead><tr><th>Skill内路径</th><th>作用与注释</th><th>下载</th></tr></thead><tbody>{% for file in site.data.skill_files[include.skill_id] %}<tr><td><code>{{ file.path | escape }}</code></td><td>{{ file.note | escape }}</td><td><a href="{{ file.url | relative_url }}" download>单独下载</a></td></tr>{% endfor %}</tbody></table></div>

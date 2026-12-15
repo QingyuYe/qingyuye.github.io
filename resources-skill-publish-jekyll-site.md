@@ -1,6 +1,6 @@
 ---
 layout: whispersbio_document
-title: Publish Jekyll Site · 发布 Skill
+title: Jekyll网站发布与校验 · AI Skill
 permalink: /resources/skills/publish-jekyll-site/
 hide_sidebar: true
 resource_index: true

@@ -5,24 +5,19 @@
   empty: 尚未收录文档。
 - id: skills
   title: AI Skills
-  description: 可下载的AI工作流、Skill入口、参考文件与辅助脚本。
+  description: 按职责归属整理的AI Skills，提供完整包、入口与辅助文件下载。
   url: /resources/skills/
   empty: 尚未收录Skill。
 - id: software
   title: 软件与代码
-  description: R、Python、Bash安装包、代码工具与历史版本。
+  description: 博客引用的配套脚本、独立工具与迁移文件。正式R/Python/Bash软件包见Tools。
   url: /resources/software/
   empty: 尚未收录软件或代码。
-- id: data
-  title: 数据与参考配置
-  description: 参考库目录、数据清单、注释表、配置及云盘资源入口。
-  url: /resources/data/
-  empty: 尚未收录数据或配置。
 - id: environments
   title: 运行环境
-  description: Conda环境归档、环境描述、锁定文件及恢复说明。
+  description: Conda YAML环境定义、包版本清单与创建方法。
   url: /resources/environments/
-  empty: 尚未上传环境文件。之后的Conda环境归档将放在这里，提供下载与恢复说明。
+  empty: 暂无环境定义。
 - id: other
   title: 其他文件
   description: 图像、音视频及暂不归入上述用途的其他文件。

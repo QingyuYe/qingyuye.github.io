@@ -1,9 +1,5 @@
 ---
-layout: whispersbio_document
-title: 数据与参考配置
+layout: null
 permalink: /resources/data/
-hide_sidebar: true
-resource_index: true
-document_include: resource_section.html
-resource_category: data
 ---
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/resources/"><title>资源总览</title><a href="/resources/">前往资源总览</a></html>

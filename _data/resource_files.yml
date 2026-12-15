@@ -256,3 +256,7 @@
   category: skills
   version: 1.0.0
   article_url: /resources/skills/publish-jekyll-site/
+/assets/resources/documents/conda-environment-guide.md:
+  title: 生信分析环境：YAML创建与包版本说明
+  category: documents
+  article_url: /conda-environment-catalog/
