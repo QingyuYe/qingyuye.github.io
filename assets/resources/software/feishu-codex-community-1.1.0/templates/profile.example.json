@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "activeProfile": "codex",
+  "preferences": {},
+  "migrations": {
+    "permissionDefaultsV1": [
+      "codex"
+    ]
+  },
+  "profiles": {
+    "codex": {
+      "schemaVersion": 2,
+      "agentKind": "codex",
+      "mode": "personal",
+      "accounts": {
+        "app": {
+          "id": "cli_REPLACE_ME",
+          "secret": {
+            "source": "exec",
+            "provider": "windows-dpapi",
+            "id": "app-cli_REPLACE_ME"
+          },
+          "tenant": "feishu"
+        }
+      },
+      "secrets": {
+        "providers": {
+          "windows-dpapi": {
+            "source": "exec",
+            "command": "C:\\Tools\\feishu-codex-community-1.1.0\\work\\feishu-venv\\Scripts\\python.exe",
+            "args": [
+              "C:/Tools/feishu-codex-community-1.1.0/outputs/feishu-codex/dpapi_provider.py"
+            ],
+            "passEnv": [
+              "SYSTEMROOT",
+              "WINDIR",
+              "USERPROFILE",
+              "APPDATA",
+              "LOCALAPPDATA",
+              "PATH",
+              "COMSPEC",
+              "TEMP",
+              "TMP"
+            ],
+            "noOutputTimeoutMs": 15000,
+            "maxOutputBytes": 65536
+          }
+        }
+      },
+      "preferences": {
+        "messageReply": "card",
+        "messageReplyMigrated": true,
+        "showToolCalls": true,
+        "cotMessages": "off",
+        "maxConcurrentRuns": 1,
+        "runIdleTimeoutMinutes": 0
+      },
+      "access": {
+        "allowedUsers": [
+          "ou_REPLACE_ME"
+        ],
+        "allowedChats": [],
+        "admins": [
+          "ou_REPLACE_ME"
+        ],
+        "requireMentionInGroup": true
+      },
+      "workspaces": {
+        "default": "C:\\Tools\\feishu-codex-community-1.1.0\\workspace"
+      },
+      "permissions": {
+        "defaultAccess": "workspace",
+        "maxAccess": "workspace"
+      },
+      "codex": {
+        "binaryPath": "C:\\Tools\\Codex\\codex.exe",
+        "inheritCodexHome": true,
+        "ignoreUserConfig": false,
+        "ignoreRules": false
+      },
+      "comments": {},
+      "meeting": {
+        "enabled": false
+      },
+      "larkCli": {
+        "identityPreset": "bot-only"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /assets/resources/skills/publish-jekyll-site/SKILL.md
+---
+{% include publish_jekyll_site_raw_skill.txt %}

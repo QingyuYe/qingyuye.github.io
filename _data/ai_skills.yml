@@ -8,3 +8,13 @@
   entry_download: /assets/resources/skills/research-to-site/SKILL.md
   file_count: 10
   sha256: c958071826fa6530aaf123cc445508e060efbf9cbd4e57613ec17ee5aca2ccd3
+- id: publish-jekyll-site
+  name: Publish Jekyll Site
+  version: 1.0.0
+  updated: '2026-12-15'
+  description: 将已准备的博客、脚本资源与Skill原子提交到Jekyll个人网站，并验证Pages部署和公开下载。
+  url: /resources/skills/publish-jekyll-site/
+  download: /assets/resources/skills/publish-jekyll-site-1.0.0.zip
+  entry_download: /assets/resources/skills/publish-jekyll-site/SKILL.md
+  file_count: 7
+  sha256: 6bf9e7a314f6fbed929e22620b9e1f2942bf3b7c7afa1dbf11db3ab054257157

@@ -1,0 +1,7 @@
+{
+  "repository": "OWNER/REPOSITORY",
+  "branch": "main",
+  "stage": "stage",
+  "message": "Publish prepared article and resources",
+  "files": ["_posts/2026-01-01-example.md", "assets/resources/documents/example.md"]
+}

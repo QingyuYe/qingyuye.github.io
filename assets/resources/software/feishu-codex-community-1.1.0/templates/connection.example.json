@@ -1,0 +1,7 @@
+{
+  "app_id": "cli_REPLACE_ME",
+  "allowed_open_id": "ou_REPLACE_ME",
+  "timeout": 600,
+  "progress_after": 300,
+  "progress_every": 300
+}

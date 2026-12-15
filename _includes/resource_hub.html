@@ -1,5 +1,6 @@
 <div class="resource-intro"><span class="resource-eyebrow">Research Resources</span><p>文档、AI工作流、软件、参考配置与运行环境分区维护。按用途进入对应分区，文件提供适合其类型的预览或下载。</p></div>
 {% include resource_nav.html %}<div class="resource-section-grid">{% for section in site.data.resource_sections %}<a class="resource-section-card" href="{{ section.url | relative_url }}"><h2>{{ section.title | escape }}</h2><p>{{ section.description | escape }}</p><span>进入分区 →</span></a>{% endfor %}</div>
+{% include feishu_codex_resources.html %}
 <h2>AI工作流</h2>{% include ai_skill_cards.html %}
 <h2>参考库与构建说明</h2>{% include resource_collection_cards.html %}
 <h2 id="whispersbio">软件安装包</h2>{% include software_downloads.html %}<p><a href="{{ '/resources/software/' | relative_url }}">查看软件、源码与历史版本 →</a></p>

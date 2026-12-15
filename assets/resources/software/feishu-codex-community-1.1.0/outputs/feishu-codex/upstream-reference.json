@@ -1,0 +1,7 @@
+{
+  "package": "lark-channel-bridge",
+  "version": "0.7.1",
+  "repository": "https://github.com/zarazhangrui/lark-coding-agent-bridge",
+  "cli_sha256": "e9cdeed0c5e09c8e5155d00d11240152ef37b261daf88cbc56e4a02e244c5601",
+  "license": "MIT"
+}

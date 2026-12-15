@@ -16,3 +16,243 @@
   title: SKILL.md · Skill原文
   category: skills
   download_name: SKILL.md
+/assets/resources/software/feishu-codex-1.0.0.zip:
+  title: 历史 Python 桥接 · 飞书连接 Codex · Windows 完整迁移包
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/documents/feishu-codex-guide.md:
+  title: 飞书连接 Codex · 新电脑部署与操作说明
+  category: documents
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-1.0.0/CHANGELOG.md:
+  title: 历史 Python 桥接 · 发布整理修改记录
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-1.0.0/README.md:
+  title: 历史 Python 桥接 · 资源包使用说明
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-1.0.0/SHA256SUMS.txt:
+  title: 历史 Python 桥接 · 资源包文件校验清单
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-1.0.0/Start-Feishu.cmd:
+  title: 历史 Python 桥接 · Windows 一行启动入口
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-1.0.0/outputs/feishu-codex/bridge.py:
+  title: 历史 Python 桥接 · 完整桥接源码
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-1.0.0/outputs/feishu-codex/connection.example.json:
+  title: 历史 Python 桥接 · 非敏感连接配置示例
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-1.0.0/outputs/feishu-codex/launch.py:
+  title: 历史 Python 桥接 · DPAPI 一行启动器源码
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-1.0.0/outputs/feishu-codex/persona.md:
+  title: 历史 Python 桥接 · 通用人设示例
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-1.0.0/outputs/feishu-codex/requirements.txt:
+  title: 历史 Python 桥接 · SDK 依赖版本
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-1.0.0/setup.py:
+  title: 历史 Python 桥接 · 独立环境安装与配置工具
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-1.0.0/tests/test_feishu_bridge.py:
+  title: 历史 Python 桥接 · test_feishu_bridge.py
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-1.0.0/tests/test_feishu_launcher.py:
+  title: 历史 Python 桥接 · test_feishu_launcher.py
+  category: software
+  version: 1.0.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0.zip:
+  title: 社区版飞书连接 Codex · 完整迁移包
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/documents/feishu-codex-community-guide.md:
+  title: 社区版飞书连接 Codex · 配置与新电脑操作说明
+  category: documents
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/bootstrap.py:
+  title: bootstrap.py
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/CHANGELOG.md:
+  title: CHANGELOG.md
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/LICENSE-lark-channel-bridge.txt:
+  title: LICENSE-lark-channel-bridge.txt
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/NOTICE.md:
+  title: NOTICE.md
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/outputs/feishu-codex/apply_community_patch.py:
+  title: outputs/feishu-codex/apply_community_patch.py
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/outputs/feishu-codex/community-patch/cli.js:
+  title: outputs/feishu-codex/community-patch/cli.js
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/outputs/feishu-codex/community-patch/guxi-progress-stream.mjs:
+  title: outputs/feishu-codex/community-patch/guxi-progress-stream.mjs
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/outputs/feishu-codex/community_launch.py:
+  title: outputs/feishu-codex/community_launch.py
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/outputs/feishu-codex/dpapi_provider.py:
+  title: outputs/feishu-codex/dpapi_provider.py
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/outputs/feishu-codex/launch.py:
+  title: outputs/feishu-codex/launch.py
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/outputs/feishu-codex/progress_stream.mjs:
+  title: outputs/feishu-codex/progress_stream.mjs
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/outputs/feishu-codex/upstream-reference.json:
+  title: outputs/feishu-codex/upstream-reference.json
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/README.md:
+  title: README.md
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/runtime-lock/package-lock.json:
+  title: runtime-lock/package-lock.json
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/runtime-lock/package.json:
+  title: runtime-lock/package.json
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/Start-Feishu.cmd:
+  title: Start-Feishu.cmd
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/templates/AGENTS.md:
+  title: templates/AGENTS.md
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/templates/connection.example.json:
+  title: templates/connection.example.json
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/templates/persona.md:
+  title: templates/persona.md
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/templates/profile.example.json:
+  title: templates/profile.example.json
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/tests/test_configuration.py:
+  title: tests/test_configuration.py
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/tests/test_progress.mjs:
+  title: tests/test_progress.mjs
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/VALIDATION.md:
+  title: VALIDATION.md
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/software/feishu-codex-community-1.1.0/SHA256SUMS.txt:
+  title: SHA256SUMS.txt
+  category: software
+  version: 1.1.0
+  article_url: /feishu-codex-setup/
+/assets/resources/skills/publish-jekyll-site-1.0.0.zip:
+  title: Publish Jekyll Site · 完整发布Skill
+  category: skills
+  version: 1.0.0
+  article_url: /resources/skills/publish-jekyll-site/
+/assets/resources/skills/publish-jekyll-site/agents/openai.yaml:
+  title: Publish Jekyll Site · agents/openai.yaml
+  category: skills
+  version: 1.0.0
+  article_url: /resources/skills/publish-jekyll-site/
+/assets/resources/skills/publish-jekyll-site/assets/release.example.json:
+  title: Publish Jekyll Site · assets/release.example.json
+  category: skills
+  version: 1.0.0
+  article_url: /resources/skills/publish-jekyll-site/
+/assets/resources/skills/publish-jekyll-site/references/atomic-publish.md:
+  title: Publish Jekyll Site · references/atomic-publish.md
+  category: skills
+  version: 1.0.0
+  article_url: /resources/skills/publish-jekyll-site/
+/assets/resources/skills/publish-jekyll-site/references/jekyll-resources.md:
+  title: Publish Jekyll Site · references/jekyll-resources.md
+  category: skills
+  version: 1.0.0
+  article_url: /resources/skills/publish-jekyll-site/
+/assets/resources/skills/publish-jekyll-site/scripts/site_release.py:
+  title: Publish Jekyll Site · scripts/site_release.py
+  category: skills
+  version: 1.0.0
+  article_url: /resources/skills/publish-jekyll-site/
+/assets/resources/skills/publish-jekyll-site/SKILL.md:
+  title: Publish Jekyll Site · SKILL.md
+  category: skills
+  version: 1.0.0
+  article_url: /resources/skills/publish-jekyll-site/
+/assets/resources/skills/publish-jekyll-site/tests/test_release.py:
+  title: Publish Jekyll Site · tests/test_release.py
+  category: skills
+  version: 1.0.0
+  article_url: /resources/skills/publish-jekyll-site/

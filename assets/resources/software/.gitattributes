@@ -1,0 +1,3 @@
+# Preserve release bytes so standalone resources match the ZIP checksum list.
+feishu-codex-1.0.0/** -text whitespace=cr-at-eol
+feishu-codex-community-1.1.0/** -text whitespace=cr-at-eol

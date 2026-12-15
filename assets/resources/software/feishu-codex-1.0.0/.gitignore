@@ -1,0 +1,8 @@
+work/
+outputs/feishu-codex/connection.json
+__pycache__/
+*.pyc
+.env
+*.dpapi
+*.sqlite3
+*.log

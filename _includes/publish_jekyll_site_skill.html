@@ -1,0 +1,8 @@
+<p>把准备好的博客、脚本、资源与Skill提交到现有Jekyll网站，完成远端内容、GitHub Pages构建和公开下载验证。</p>
+<p><a href="{{ '/assets/resources/skills/publish-jekyll-site-1.0.0.zip' | relative_url }}" download>下载完整Skill · v1.0.0</a> · <a href="{{ '/assets/resources/skills/publish-jekyll-site/SKILL.md' | relative_url }}" download="SKILL.md">下载SKILL.md原文</a> · <a href="{{ '/resources/skills/' | relative_url }}">返回AI Skills</a></p>
+<h2>什么时候使用</h2><p>文章和资源已整理好，需要上传现有个人网站，或需要更新资源入口、发布计划和下载包时使用。保留网站既有布局及无关文件，不代替写作或新建网站。</p>
+<h2>工作流程</h2><ol><li>确认项目发布约定、仓库分支与内容基线，建立本次文件白名单。</li><li>检查文稿、资源关联、ZIP内容及公开隐私；生成可审阅的plan。</li><li>重新核对本地字节与远端head，以一次原子提交更新指定路径，不强推。</li><li>确认该提交的Pages构建成功，再核对文章、Skill原文与下载文件SHA-256。</li></ol>
+<h2>使用示例</h2><pre><code>使用 $publish-jekyll-site 将已准备的文章和资源发布到现有个人网站，并验证部署和下载。</code></pre>
+<p>解压完整ZIP后保留目录结构，交给支持Skill的工具使用。包含SKILL.md、UI元数据、两篇流程参考、发布脚本、模板及6项离线行为测试。认证值由用户当前执行环境或任务已授权的本机适配器提供，包内只有通用接口和占位示例。</p>
+<h2>验证与边界</h2><p>Skill结构验证与6项离线行为测试通过，覆盖无关文件保留、并行修改中止、staged内容变化、过期基线和ZIP内隐私检查。提交成功与网站上线分开核验；发布权限取决于实际执行环境。</p>
+<p>示例文章：<a href="{{ '/feishu-codex-setup/' | relative_url }}">飞书连接本机Codex：社区桥接与新电脑迁移</a>。完整原文可从资源区预览和下载；公开资料不包含真实凭据、本机认证位置或运行日志。</p>

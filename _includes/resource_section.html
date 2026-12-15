@@ -1,5 +1,6 @@
 {% assign resource_section = site.data.resource_sections | where: "id", page.resource_category | first %}{% include resource_nav.html %}<p>{{ resource_section.description | escape }}</p>
-{% if page.resource_category == "software" %}{% include software_downloads.html %}<h2>全部软件与代码文件</h2>
+{% if page.resource_category == "software" %}{% include feishu_codex_resources.html %}{% include software_downloads.html %}<h2>全部软件与代码文件</h2>
+{% elsif page.resource_category == "documents" %}{% include feishu_codex_resources.html %}<h2>全部文档与教程</h2>
 {% elsif page.resource_category == "skills" %}{% include ai_skill_cards.html %}<h2>Skill包与单文件下载</h2><p>Skill的脚本、参考和配置跟随Skill一起维护。完整ZIP解压后保留目录结构。</p>
 {% elsif page.resource_category == "data" %}{% include resource_collection_cards.html %}<h2>目录清单与配置文件</h2>
 {% elsif page.resource_category == "environments" %}<p>环境归档下载后在目标环境中解包并按配套说明恢复；环境描述与锁定文件可先文本预览。</p>
