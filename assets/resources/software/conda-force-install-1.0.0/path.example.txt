@@ -1,0 +1,2 @@
+_libgcc_mutex conda-forge/linux-64::_libgcc_mutex-0.1-conda_forge
+curl pkgs/main/linux-64::curl-8.15.0-h14366f7_0

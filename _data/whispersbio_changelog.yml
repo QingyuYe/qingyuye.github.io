@@ -13,6 +13,9 @@ python:
   date: '2026-12-14'
   description: 建立GTF解析、映射、结果绘图、目录批处理和上游调用接口。
 bash:
+- version: 0.3.0
+  date: '2026-12-16'
+  description: 新增环境下载与本地安装模块：计划解析、两种包格式下载、归档校验和指定环境安装；支持defaults实际子频道、长包名、R/Python优先顺序与失败返回。
 - version: 0.2.0
   date: '2026-12-14'
   description: 首次提供11个Bash函数：上游工具、Conda、Slurm、校验清单、路径与文本行数；count/to_abs分别归为wb_count_lines/wb_abspath。

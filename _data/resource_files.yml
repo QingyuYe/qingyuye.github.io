@@ -272,3 +272,42 @@
   title: Jekyll网站发布与校验 · 完整Skill
   category: skills
   version: 1.1.0
+/assets/resources/documents/conda-force-download-guide.md:
+  title: Conda强制下载与本地安装：方法与示例
+  category: documents
+  article_url: /conda-force-download/
+/assets/resources/software/conda-force-install-1.0.0.zip:
+  title: Conda强制下载与本地安装 · 独立完整代码
+  category: software
+  version: 1.0.0
+  article_url: /conda-force-download/
+/assets/resources/software/conda-force-install-1.0.0/conda-force.sh:
+  title: Conda强制下载 · CLI入口：plan、download、verify、install
+  category: software
+  version: 1.0.0
+  article_url: /conda-force-download/
+/assets/resources/software/conda-force-install-1.0.0/common.sh:
+  title: Conda强制下载 · 参数检查与命令预览辅助函数
+  category: software
+  version: 1.0.0
+  article_url: /conda-force-download/
+/assets/resources/software/conda-force-install-1.0.0/conda.sh:
+  title: Conda强制下载 · 计划、下载、校验、安装的完整函数代码
+  category: software
+  version: 1.0.0
+  article_url: /conda-force-download/
+/assets/resources/software/conda-force-install-1.0.0/README.md:
+  title: Conda强制下载 · 独立代码使用说明
+  category: software
+  version: 1.0.0
+  article_url: /conda-force-download/
+/assets/resources/software/conda-force-install-1.0.0/path.example.txt:
+  title: Conda强制下载 · Conda安装计划格式示例
+  category: software
+  version: 1.0.0
+  article_url: /conda-force-download/
+/assets/resources/software/conda-force-install-1.0.0/SHA256SUMS.txt:
+  title: Conda强制下载 · 代码文件SHA256清单
+  category: software
+  version: 1.0.0
+  article_url: /conda-force-download/
